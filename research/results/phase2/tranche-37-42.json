@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-tranche-37-42-validation",
+  "manifest": {
+    "input_model": "final finite regression and source preservation checks for logical37-42",
+    "planned_count": 6,
+    "checks": [
+      "release_ctest33",
+      "phase1_sanitizer29",
+      "phase2_sanitizer4",
+      "phase2_smoke4",
+      "library_only_build",
+      "normative_sources_unchanged"
+    ],
+    "options": {
+      "research_options": "phase1/bench/phase2 ON for release tests; all OFF for library-only",
+      "ASAN_OPTIONS": "detect_leaks=0",
+      "UBSAN_OPTIONS": "halt_on_error=1"
+    }
+  },
+  "manifest_hash": "55b866cf8d5555c50959700ab21ffe5c92d7b17f9b6d0b44e6bc212539bb530e",
+  "git_sha": "eb437acf85e7d7d11426fd52117071383769fa82",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "b2ad9ba7872906d6b5746767662069d9b141d6e11d982cf6baf772ca52925f1a",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "final finite regression and source preservation checks for logical37-42",
+  "dataset_id": "final-tranche-validation-v1",
+  "seed": "0x4357504832303236",
+  "planned_count": 6,
+  "completed_count": 6,
+  "query_count": null,
+  "status": "complete",
+  "stop_reason": "all six validation groups completed",
+  "elapsed_seconds": null,
+  "peak_memory_bytes": null,
+  "compiler_or_solver_version": {
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "cmake": "cmake version 4.5.1",
+    "python": "3.12.16",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026"
+  },
+  "options": {
+    "research_options": "phase1/bench/phase2 ON for release tests; all OFF for library-only",
+    "ASAN_OPTIONS": "detect_leaks=0",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "counts_or_witness": {
+    "release_ctest": 33,
+    "phase1_asan_ubsan_ctest": 29,
+    "phase2_asan_ubsan_ctest": 4,
+    "smoke_components": 4,
+    "production_library_only": true,
+    "normative_sources_unchanged": true,
+    "p2_certificate_manifest_hash": "84f5c015859fa47b0e3860e87b113175970d3e99910300e5d3f16e862259c2b1",
+    "paired_actual_statuses": [
+      "sat",
+      "unsat",
+      "sat",
+      "sat",
+      "timeout"
+    ],
+    "existing_commits": 39,
+    "new_logical_steps": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "additional_fix_commits": 1,
+    "expected_history_count_after_commit": 46
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "logs_sha256": {
+    "cw-p2-san-ctest.log": "3fa0a07be6827844c411d60ba74af74422871128a37c24d509c2f277933e9418",
+    "cw-p2-final-ctest.log": "80e98b7304a23072cc56b0dffddb0a58444e8105f7401e97263febc40f601b21",
+    "cw-library-build.log": "16dea22e8ca4f740e11691df48ab15616cfd99ceb95cfc2f88e295847ff168dc",
+    "cw-p2-smoke.log": "9f16b09d3b2741f92ad5822d92d761edad76d1b1d794c24def9d595f194574b3"
+  },
+  "limitations": [
+    "No new full phase2 campaign: steps43-68 remain pending",
+    "Local sanitizer tests exclude LSan because of ptrace; default-leak CI is separate",
+    "Phase2 solver/worker multi-platform CI is not yet integrated (planned step66)",
+    "Whole-tranche wall time and process-tree peak memory were not monitored; component records retain measured times",
+    "git_sha records execution parent; core/tool fingerprints identify the tested uncommitted sources"
+  ]
+}

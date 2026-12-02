@@ -45,7 +45,7 @@ vectors/contracts/corpora, research smoke and benchmark correctness smoke.
 See the [CI workflow](.github/workflows/ci.yml) and its matching commit's
 [Actions run](https://github.com/Koreapanda4444/CrossWeave-P384/actions/workflows/ci.yml).
 
-For the production library alone, set `BUILD_TESTING=OFF` and leave the two
+For the production library alone, set `BUILD_TESTING=OFF` and leave the optional
 research/benchmark options OFF. On single-configuration Unix builds the result
 is `build/libcrossweave.a`; Windows uses the normal CMake configuration output.
 Windows multi-configuration commands use `--config Release` and CTest `-C Release`.
@@ -100,10 +100,16 @@ The follow-up plan continues the existing history; it does not change the normat
 algorithm or public API. The current work covers logical steps 37–42 of the full
 37–68 plan. See [execution specification](docs/phase2_spec_ko.md),
 [research record](docs/phase2_research_ko.md), and [progress](docs/progress_ko.md).
-The candidate exact P2 probability is a validation target until its proof and replay
-checks have actually completed.
+Steps 37–42 are complete: the exact P2 projected XOR probability is
+`279168614401 / 562949953421312` for uniform full-state input, input difference
+E383 and output bit1. Shared-carry integer counts for all eight initial conditions,
+exact BV64 path checks and rare full-state replay support this narrow result.
+It does not establish a P12/P16 or AEAD attack; E383 lies in the fixed IV area.
 
 The optional exact BV64 model requires the pinned dependency in
 `research/phase2/requirements.txt`. Enable `CRYPTO_BUILD_PHASE2_RESEARCH=ON`
 and build `phase2-model-check` for the C/Python/Z3 interval and inverse comparison.
+`phase2-local-check`, `phase2-paired-check` and `phase2-certify-p2` check the shared
+identities, bounded SAT witnesses and exact P2 result. `phase2-smoke` runs all four;
+CTest includes four extra phase2 entries only when this option is enabled.
 This option defaults to OFF and does not add a solver dependency to the C library.

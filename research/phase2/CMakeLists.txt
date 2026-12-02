@@ -28,3 +28,14 @@ if(BUILD_TESTING)
     $<TARGET_FILE:phase2_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/paired-check.json)
   set_tests_properties(phase2_paired PROPERTIES LABELS phase2 TIMEOUT 90)
 endif()
+add_custom_target(phase2-certify-p2
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/certify_p2.py $<TARGET_FILE:phase2_worker>
+    --output ${CMAKE_CURRENT_BINARY_DIR}/p2-certificate.json
+  DEPENDS phase2_worker VERBATIM)
+add_custom_target(phase2-smoke
+  DEPENDS phase2-model-check phase2-local-check phase2-paired-check phase2-certify-p2)
+if(BUILD_TESTING)
+  add_test(NAME phase2_p2_certificate COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/certify_p2.py
+    $<TARGET_FILE:phase2_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/p2-certificate.json)
+  set_tests_properties(phase2_p2_certificate PROPERTIES LABELS phase2 TIMEOUT 120)
+endif()

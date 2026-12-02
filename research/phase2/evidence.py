@@ -24,7 +24,7 @@ def digest_files(paths):
 
 
 def tool_fingerprint():
-    return digest_files(list((ROOT/'research'/'phase2').glob('*.py')) + list((ROOT/'research'/'phase2').glob('*.c')) + [ROOT/'research'/'phase2'/'requirements.txt', ROOT/'tests'/'reference.py'])
+    return digest_files(list((ROOT/'research'/'phase2').glob('*.py')) + list((ROOT/'research'/'phase2').glob('*.c')) + [ROOT/'research'/'phase2'/'requirements.txt', ROOT/'research'/'phase2'/'CMakeLists.txt', ROOT/'CMakeLists.txt', ROOT/'tests'/'reference.py'])
 
 
 def record(experiment, manifest, counts, begun, *, queries=0, limitations=(), solver=None):
@@ -43,7 +43,7 @@ def record(experiment, manifest, counts, begun, *, queries=0, limitations=(), so
                 input_model=manifest['input_model'], dataset_id=manifest.get('dataset_id'), seed=hex(SEED),
                 planned_count=manifest['planned_count'], completed_count=manifest['planned_count'], query_count=queries,
                 status='complete', stop_reason='finite manifest completed', elapsed_seconds=time.monotonic()-begun,
-                peak_memory_bytes=peak, compiler_or_solver_version=solver or platform.python_version(),
+                peak_memory_bytes=peak, compiler_or_solver_version=dict(solver=solver,python=platform.python_version()),
                 options=manifest.get('options',{}), counts_or_witness=counts, statistical_family=None, log_p=None,
                 limitations=list(limitations)+['Peak memory measures this Python process, not child C processes; unavailable on Windows',
                                               'No full-round security or AEAD attack claim'])
