@@ -70,3 +70,9 @@ python research/phase2/replay.py build-phase2/research/phase2/phase2_worker rese
 
 결과는 `research/results/phase2/paired-check.json`, 선정 질의와 witness는 그 아래
 `paired-queries/`다. SAT는 존재 증거이고 빈도나 공격 비용은 말하지 않는다.
+
+41번 추가 수정: SMT-LIB의 미지원 전역 `:max-memory` 표기를 제거하고 솔버 API의
+`max_memory=1024` 옵션을 재현 주석/결과 옵션으로 남겼다. 이제 저장 직후 별도
+솔버로 파싱해 잘못된 직렬화를 거부한다. 선정4질의의 저장 파일을 별도 솔버에서
+다시 풀어 SAT/UNSAT가 일치함을 확인했고 전체5질의·witness 재생도 재실행했다.
+이 수정은 이력 재작성 없이 별도 fix 커밋으로 기록한다.

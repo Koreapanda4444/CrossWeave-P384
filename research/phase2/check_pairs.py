@@ -38,8 +38,11 @@ def solve(query, directory, worker):
     solver=z3.Solver();solver.set(timeout=query['timeout_ms'],random_seed=0,max_memory=1024)
     solver.add(*link,condition)
     # SMT-LIB includes the exact query and effective per-query options.
-    smt=f'(set-option :timeout {query["timeout_ms"]})\n(set-option :random-seed 0)\n(set-option :max-memory 1024)\n'+solver.to_smt2()
+    smt=f'(set-option :timeout {query["timeout_ms"]})\n(set-option :random-seed 0)\n; API replay: solver.set(max_memory=1024) in MiB\n'+solver.to_smt2()
     path=directory/(query['id']+'.smt2');path.write_text(smt)
+    # Reject non-portable or invalid option serialization before accepting a result.
+    parsed=z3.Solver();parsed.set(timeout=query['timeout_ms'],random_seed=0,max_memory=1024)
+    parsed.from_string(smt)
     begun=time.monotonic()
     try:
         result=solver.check();reason=solver.reason_unknown() if result==z3.unknown else None
@@ -49,7 +52,7 @@ def solve(query, directory, worker):
             raise
         result=z3.unknown;verdict='memory_limit';reason=str(exc)
     row=dict(query=query,solver_result=verdict,reason_unknown=reason,elapsed_seconds=time.monotonic()-begun,
-             smt_file=path.name,smt_sha256=hashlib.sha256(smt.encode()).hexdigest(),witness_file=None)
+             smt_reparsed=True,smt_file=path.name,smt_sha256=hashlib.sha256(smt.encode()).hexdigest(),witness_file=None)
     if result==z3.sat:
         m=solver.model()
         def pack(expr):

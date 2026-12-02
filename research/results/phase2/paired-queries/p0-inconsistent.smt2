@@ -1,6 +1,6 @@
 (set-option :timeout 5000)
 (set-option :random-seed 0)
-(set-option :max-memory 1024)
+; API replay: solver.set(max_memory=1024) in MiB
 ; benchmark generated from python API
 (set-info :status unknown)
 (declare-fun x_0 () (_ BitVec 64))

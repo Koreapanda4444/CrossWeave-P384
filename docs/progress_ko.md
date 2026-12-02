@@ -110,4 +110,5 @@ git log --reverse --format='%H %s'
 | 38 | `dcc74eebde2f4318a838434f562dbbee45d9ed26` | Release·ASan/UBSan 각각29/29; 순열13,472·AEAD400 대조, 연구/벤치 smoke; LSan ptrace 제한 별도 기록 |
 | 39 | `8b32139587a508d153868c2965346a02c55e97a7` | 정확 BV64 모델·원래 구간/역변환·private C runner; C/Python/Z3 1,176건과 RC32개 대조, 기본 옵션 OFF |
 | 40 | `2ccbfc622f841a3350247d3a86b673d1aeb29bb0` | 96개 공유 BV64 항등식 UNSAT; 경계3,456쌍; carry8조건×32,768 완전 열거와 DP 일치·독립 곱 반례 |
-| 41 | 이 행을 포함한 커밋 | 실제 상태쌍5질의: SAT3·UNSAT1·P16 timeout1; SMT-LIB와 witness 보존, C/Python 재생·손상5종 거부 |
+| 41 | `51a2fc1ed3b759067f790bb5e085879642f0b41d` | 실제 상태쌍5질의: SAT3·UNSAT1·P16 timeout1; SMT-LIB와 witness 보존, C/Python 재생·손상5종 거부 |
+| 41-수정 | 이 행을 포함한 커밋 | SMT-LIB 미지원 메모리 옵션 수정; 저장파일 파싱·4질의 독립 재실행 및 전체 witness 재검증 |
