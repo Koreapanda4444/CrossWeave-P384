@@ -41,3 +41,14 @@ ctest --test-dir build-phase2 -L phase2 --output-on-failure
 
 기록은 `research/results/phase2/model-check.json`이다. 결과의 git_sha는 도구 실행
 당시 부모 커밋이며, 이번 변경 도구의 정확한 내용은 tool_fingerprint로 구분한다.
+
+40번에서는 같은 a,b를 유지하는 MSB 차분 항등식을 96개 (r,i) 모두에서
+정확 BV64 UNSAT로 확인했다(질의별2초, seed0). 실제 폭 경계3,456쌍은 독립 Python
+식으로도 대조했다. `carry_dp.py`는 세 공유 입력 bit를 한 번만 열거하며 두 덧셈의
+원본/짝 carry 네 개를 함께 전이한다. 각 층의 정수 총량은 8^k로 검사한다.
+축소5bit에서는 초기 carry8조건 × 32,768입력 = 262,144건을 carry 재귀를 쓰지 않는
+정수 덧셈 완전 열거와 대조했다. B,C 결합 계수는 주변확률 곱과 다르다.
+이 반례를 포함해 공유 사건을 독립으로 곱하는 모델을 사용하지 않는다.
+축소 폭은 계수기 검증용이며 실제 P2 정확 확률 인증은42번에서 수행한다.
+`cmake --build build-phase2 --target phase2-local-check`로 재현하며, 결과는
+`research/results/phase2/local-check.json`에 있다.

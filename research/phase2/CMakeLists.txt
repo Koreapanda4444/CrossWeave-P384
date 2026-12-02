@@ -11,3 +11,11 @@ if(BUILD_TESTING)
     $<TARGET_FILE:phase2_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/model-check.json)
   set_tests_properties(phase2_model PROPERTIES LABELS phase2 TIMEOUT 240)
 endif()
+add_custom_target(phase2-local-check
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_local.py
+    --output ${CMAKE_CURRENT_BINARY_DIR}/local-check.json VERBATIM)
+if(BUILD_TESTING)
+  add_test(NAME phase2_local COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_local.py
+    --output ${CMAKE_CURRENT_BINARY_DIR}/local-check.json)
+  set_tests_properties(phase2_local PROPERTIES LABELS phase2 TIMEOUT 240)
+endif()

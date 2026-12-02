@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-shared-local",
+  "manifest_hash": "a452a87467ca50351af028554b32651da68bfc7be0d5fc69758ac9b7f34be22b",
+  "manifest": {
+    "input_model": "shared BV64 a,b; reduced 5-bit three-word exhaustive carry validation",
+    "dataset_id": "local-carry-v1",
+    "round_start": null,
+    "round_count": null,
+    "planned_count": 104,
+    "options": {
+      "timeout_ms": 2000,
+      "random_seed": 0,
+      "reduced_width": 5,
+      "reduced_positions": {
+        "Z": 1,
+        "B": 2,
+        "A": 3,
+        "C": 5
+      }
+    }
+  },
+  "git_sha": "8b32139587a508d153868c2965346a02c55e97a7",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "2d4d3467d5373312c89b4ce01cee6b9604bfdf8aeded807347f3e771350c6409",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "shared BV64 a,b; reduced 5-bit three-word exhaustive carry validation",
+  "dataset_id": "local-carry-v1",
+  "seed": "0x4357504832303236",
+  "planned_count": 104,
+  "completed_count": 104,
+  "query_count": 96,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 1.078115297000295,
+  "peak_memory_bytes": 67964928,
+  "compiler_or_solver_version": "5.4.1.0",
+  "options": {
+    "timeout_ms": 2000,
+    "random_seed": 0,
+    "reduced_width": 5,
+    "reduced_positions": {
+      "Z": 1,
+      "B": 2,
+      "A": 3,
+      "C": 5
+    }
+  },
+  "counts_or_witness": {
+    "local_unsat": 96,
+    "boundary_pairs": 3456,
+    "reduced_conditions": [
+      {
+        "initial": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      },
+      {
+        "initial": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      },
+      {
+        "initial": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      },
+      {
+        "initial": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      },
+      {
+        "initial": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      },
+      {
+        "initial": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      },
+      {
+        "initial": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      },
+      {
+        "initial": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "enumerated_inputs": 32768,
+        "probability": "77/256"
+      }
+    ],
+    "reduced_assignments": 262144,
+    "dependence_counterexample": {
+      "initial": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "Pr_B": "1/4",
+      "Pr_C": "1/32",
+      "Pr_BC": "1/32",
+      "independent_product": "1/128"
+    }
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Each UNSAT applies only to the stated one-update MSB identity",
+    "Reduced-width counts validate the automaton, not 64-bit probabilities; full P2 certification is separate",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ]
+}
