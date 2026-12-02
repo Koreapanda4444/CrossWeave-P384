@@ -1,0 +1,2 @@
+# Optional research environment; no dependency of the production C library.
+z3-solver==5.4.1.0

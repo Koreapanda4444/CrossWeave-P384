@@ -20,3 +20,24 @@ Release CTest29/29, ASan/UBSan29/29, 순열13,472 대조·AEAD400건, research-s
 benchmark correctness smoke5종을 재실행했다. 결과는 research/results/phase2/baseline.json이다.
 기본 LSan 실행은 ptrace 제한으로 실패했으며 detect_leaks=0에서 ASan/UBSan을 완료했다.
 Windows/macOS/Clang 결과와 전체 성능·연구 캠페인을 이 로컬 재현 결과로 대신하지 않는다.
+
+39번 정확 모델은 `research/phase2/model.py`에 있다. `BitVec(64)`, `RotateLeft`,
+modulo 덧셈, 0·2·4·1·3·5의 순차 갱신, SHAKE RC와 마지막 재배열을 그대로 모델링한다.
+시작/개수와 역방향은 명시적이며, r12..15는 원래 상수·회전 인덱스로 계산한다.
+private C worker는 정상 C 코어를 호출하고 역변환만 연구용으로 구현한다.
+양방향 1,176개 상태를 독립 Python·Z3·C로 대조했고 RC32개와 잘못된 구간·짧은
+입력 거부도 확인했다. 이는 유한 구현 대조이며 보편적 순열 동치 증명은 아니다.
+실제 폭의 zero/ff·각 lane의 단일 bit/긴 carry·결정적 난수 입력을 포함한다.
+모듈러 wrap/unsigned 비교/회전 의미는 별도로 확인했다.
+
+재현은 Python 환경에 `python -m pip install -r research/phase2/requirements.txt`로
+검증한 Z3를 설치한 뒤 다음 명령으로 실행한다. 기본 빌드에는 솔버가 필요 없다.
+
+```sh
+cmake -S . -B build-phase2 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON
+cmake --build build-phase2 --target phase2-model-check
+ctest --test-dir build-phase2 -L phase2 --output-on-failure
+```
+
+기록은 `research/results/phase2/model-check.json`이다. 결과의 git_sha는 도구 실행
+당시 부모 커밋이며, 이번 변경 도구의 정확한 내용은 tool_fingerprint로 구분한다.

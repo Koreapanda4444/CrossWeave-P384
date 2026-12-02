@@ -107,4 +107,5 @@ git log --reverse --format='%H %s'
 | 계획 | 원격 SHA | 검증 |
 | ---: | --- | --- |
 | 37 | `651f43064812a3d29821683b71ff4004b1396b80` | 출발827f068·기존39개 이력 확인;37–68 연속성·규범/공개헤더/벡터/코어지문 보존·현재범위37–42 기록 |
-| 38 | 이 행을 포함한 커밋 | Release·ASan/UBSan 각각29/29; 순열13,472·AEAD400 대조, 연구/벤치 smoke; LSan ptrace 제한 별도 기록 |
+| 38 | `dcc74eebde2f4318a838434f562dbbee45d9ed26` | Release·ASan/UBSan 각각29/29; 순열13,472·AEAD400 대조, 연구/벤치 smoke; LSan ptrace 제한 별도 기록 |
+| 39 | 이 행을 포함한 커밋 | 정확 BV64 모델·원래 구간/역변환·private C runner; C/Python/Z3 1,176건과 RC32개 대조, 기본 옵션 OFF |

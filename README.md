@@ -102,3 +102,8 @@ algorithm or public API. The current work covers logical steps 37–42 of the fu
 [research record](docs/phase2_research_ko.md), and [progress](docs/progress_ko.md).
 The candidate exact P2 probability is a validation target until its proof and replay
 checks have actually completed.
+
+The optional exact BV64 model requires the pinned dependency in
+`research/phase2/requirements.txt`. Enable `CRYPTO_BUILD_PHASE2_RESEARCH=ON`
+and build `phase2-model-check` for the C/Python/Z3 interval and inverse comparison.
+This option defaults to OFF and does not add a solver dependency to the C library.

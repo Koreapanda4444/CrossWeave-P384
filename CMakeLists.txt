@@ -230,3 +230,9 @@ if(CRYPTO_BUILD_BENCHMARKS)
     COMMAND $<TARGET_FILE:crossweave_benchmark> ChaCha20-Poly1305 32 16
     DEPENDS crossweave_benchmark VERBATIM)
 endif()
+
+# Solver-based research stays separate from the production library and phase1 tools.
+option(CRYPTO_BUILD_PHASE2_RESEARCH "Build optional second-phase exact research tools" OFF)
+if(CRYPTO_BUILD_PHASE2_RESEARCH)
+  add_subdirectory(research/phase2)
+endif()
