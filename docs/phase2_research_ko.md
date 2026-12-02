@@ -14,3 +14,9 @@
 
 추후43–68의 대량 표본·추가 공격면·모드 분석·부채널/성능 캠페인은 이번 완료 주장에
 포함하지 않는다. 정확 성질·SAT 존재·표본 추정·실행 미완료를 각각 구분한다.
+
+38번 기준 재현: Linux GCC14.2 / Python3.12.16 / CMake4.5.1 / OpenSSL3.5.9에서
+Release CTest29/29, ASan/UBSan29/29, 순열13,472 대조·AEAD400건, research-smoke,
+benchmark correctness smoke5종을 재실행했다. 결과는 research/results/phase2/baseline.json이다.
+기본 LSan 실행은 ptrace 제한으로 실패했으며 detect_leaks=0에서 ASan/UBSan을 완료했다.
+Windows/macOS/Clang 결과와 전체 성능·연구 캠페인을 이 로컬 재현 결과로 대신하지 않는다.

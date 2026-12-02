@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-baseline-reproduction",
+  "manifest_hash": "48f07fb16a42f229602426e3e0a8d56a4b4d3b6f2ca50213ab1291378679ee8e",
+  "manifest": {
+    "input_model": "existing phase1 deterministic tests and smoke manifests",
+    "planned_count": 29,
+    "targets": [
+      "check-differential",
+      "research-smoke",
+      "benchmark-smoke"
+    ],
+    "release_options": [
+      "BUILD_TESTING=ON",
+      "CRYPTO_BUILD_RESEARCH=ON",
+      "CRYPTO_BUILD_BENCHMARKS=ON"
+    ],
+    "sanitizer_options": [
+      "CRYPTO_ENABLE_SANITIZERS=ON",
+      "ASAN_OPTIONS=detect_leaks=0",
+      "UBSAN_OPTIONS=halt_on_error=1"
+    ]
+  },
+  "git_sha": "651f43064812a3d29821683b71ff4004b1396b80",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "969556c493b2a899de9d20ce3dc02827b4bd8244235a7ee7f8d078568cd7fe2d",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "existing phase1 deterministic tests and smoke manifests",
+  "dataset_id": "phase1-baseline-reexecution",
+  "seed": "0x43574e4f56303926",
+  "planned_count": 29,
+  "completed_count": 29,
+  "query_count": null,
+  "status": "complete",
+  "stop_reason": "all required local baseline commands completed",
+  "elapsed_seconds": {
+    "release": 14.51,
+    "sanitizer": 35.91
+  },
+  "peak_memory_bytes": null,
+  "compiler_or_solver_version": {
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "cmake": "cmake version 4.5.1",
+    "python": "3.12.16",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026"
+  },
+  "options": {
+    "input_model": "existing phase1 deterministic tests and smoke manifests",
+    "planned_count": 29,
+    "targets": [
+      "check-differential",
+      "research-smoke",
+      "benchmark-smoke"
+    ],
+    "release_options": [
+      "BUILD_TESTING=ON",
+      "CRYPTO_BUILD_RESEARCH=ON",
+      "CRYPTO_BUILD_BENCHMARKS=ON"
+    ],
+    "sanitizer_options": [
+      "CRYPTO_ENABLE_SANITIZERS=ON",
+      "ASAN_OPTIONS=detect_leaks=0",
+      "UBSAN_OPTIONS=halt_on_error=1"
+    ]
+  },
+  "counts_or_witness": {
+    "release_ctest": 29,
+    "asan_ubsan_ctest": 29,
+    "permutation_checks": 13472,
+    "aead_cases": 400,
+    "research_smoke_status": "complete",
+    "benchmark_correctness_smoke": 5,
+    "initial_default_lsan": "failed: LeakSanitizer does not work under ptrace",
+    "normative_spec_and_header_unchanged": true
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "logs_sha256": {
+    "release": "0aa286c8069deb24ca5312e18c0584a5ccd11897607b817c8196fcaf8d3b6162",
+    "sanitizer": "c0322778d24eb88e1863b22f0c450c68eb562aea3524f49d1ebce498f4b1a041",
+    "initial_lsan": "3178ca8d3354194826b3b950d7a5f1e4782868d99b6057aa9a217e3586dc9e00",
+    "extra": "fc8c4a495f6c82df9f11eb99f11a40dd477f5231af70a1fcb3a74b019bbc9da8"
+  },
+  "limitations": [
+    "Linux GCC local execution only; no new macOS/Windows/Clang result claimed",
+    "Local LeakSanitizer unavailable under ptrace; ASan and UBSan rerun with detect_leaks=0; CI keeps default leak detection",
+    "No new full research or full performance campaign",
+    "Peak memory not measured for baseline CTest process tree"
+  ]
+}
