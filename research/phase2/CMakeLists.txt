@@ -19,3 +19,12 @@ if(BUILD_TESTING)
     --output ${CMAKE_CURRENT_BINARY_DIR}/local-check.json)
   set_tests_properties(phase2_local PROPERTIES LABELS phase2 TIMEOUT 240)
 endif()
+add_custom_target(phase2-paired-check
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_pairs.py $<TARGET_FILE:phase2_worker>
+    --output ${CMAKE_CURRENT_BINARY_DIR}/paired-check.json
+  DEPENDS phase2_worker VERBATIM)
+if(BUILD_TESTING)
+  add_test(NAME phase2_paired COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_pairs.py
+    $<TARGET_FILE:phase2_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/paired-check.json)
+  set_tests_properties(phase2_paired PROPERTIES LABELS phase2 TIMEOUT 90)
+endif()

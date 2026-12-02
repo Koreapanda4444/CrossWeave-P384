@@ -1,0 +1,15 @@
+{
+  "input_model": "xor_pair",
+  "round_start": 0,
+  "round_count": 2,
+  "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+  "input_hex": "4755d051022602005baed9cb9f18efbf961b5091dc1a00008bcc1df821fe1150e76b2c0aca40011478ba3aa436fc6114",
+  "input_prime_hex": "4755d051022602005baed9cb9f18efbf961b5091dc1a00008bcc1df821fe1150e76b2c0aca40011478ba3aa436fc6194",
+  "output_hex": "bf1e72309f77cf178dc4a0417fbd06a40138c3b61a3e760193706b0d9fd58e1da3854a66ab78844f437534662f4cdf91",
+  "output_prime_hex": "bfce727cdde78c57cae510bdf3d7de58a37bb5fe3060b180ca086b0d9b34ac39650c436f6b60a6ce6f110d855f782f89",
+  "condition": {
+    "kind": "output_xor_bit",
+    "bit": 1,
+    "value": 0
+  }
+}

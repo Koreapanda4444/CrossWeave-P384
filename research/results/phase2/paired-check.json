@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-paired-replay",
+  "manifest_hash": "f651e44d304c0e9fe6a06f6666c1ee26e9a7a6d70188e1eb21a2b66522e68b2a",
+  "manifest": {
+    "input_model": "six shared BV64 inputs plus explicitly XOR-linked six primed inputs",
+    "dataset_id": "paired-query-v1",
+    "round_start": null,
+    "round_count": null,
+    "planned_count": 5,
+    "queries": [
+      {
+        "id": "p0-consistent",
+        "round_start": 0,
+        "round_count": 0,
+        "delta_bit": 0,
+        "output_bit": 0,
+        "value": 1,
+        "timeout_ms": 5000
+      },
+      {
+        "id": "p0-inconsistent",
+        "round_start": 0,
+        "round_count": 0,
+        "delta_bit": 0,
+        "output_bit": 0,
+        "value": 0,
+        "timeout_ms": 5000
+      },
+      {
+        "id": "p2-bit1-zero",
+        "round_start": 0,
+        "round_count": 2,
+        "delta_bit": 383,
+        "output_bit": 1,
+        "value": 0,
+        "timeout_ms": 5000
+      },
+      {
+        "id": "p2-bit1-one",
+        "round_start": 0,
+        "round_count": 2,
+        "delta_bit": 383,
+        "output_bit": 1,
+        "value": 1,
+        "timeout_ms": 5000
+      },
+      {
+        "id": "p16-bounded-probe",
+        "round_start": 0,
+        "round_count": 16,
+        "delta_bit": 383,
+        "output_bit": 1,
+        "value": 1,
+        "timeout_ms": 1
+      }
+    ],
+    "options": {
+      "random_seed": 0,
+      "max_memory_mib": 1024,
+      "timeout": "per query; final probe 1ms"
+    }
+  },
+  "git_sha": "2ccbfc622f841a3350247d3a86b673d1aeb29bb0",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "138a111528eb92ab98bf9e07add317a803e91f051d4ceed913b0f3d6a18b3ce3",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "six shared BV64 inputs plus explicitly XOR-linked six primed inputs",
+  "dataset_id": "paired-query-v1",
+  "seed": "0x4357504832303236",
+  "planned_count": 5,
+  "completed_count": 5,
+  "query_count": 5,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 18.445304118999957,
+  "peak_memory_bytes": 326565888,
+  "compiler_or_solver_version": "5.4.1.0",
+  "options": {
+    "random_seed": 0,
+    "max_memory_mib": 1024,
+    "timeout": "per query; final probe 1ms"
+  },
+  "counts_or_witness": {
+    "queries": [
+      {
+        "query": {
+          "id": "p0-consistent",
+          "round_start": 0,
+          "round_count": 0,
+          "delta_bit": 0,
+          "output_bit": 0,
+          "value": 1,
+          "timeout_ms": 5000
+        },
+        "solver_result": "sat",
+        "reason_unknown": null,
+        "elapsed_seconds": 0.0018600849998620106,
+        "smt_file": "p0-consistent.smt2",
+        "smt_sha256": "4e294d90e239f95ea1c52a56d8ef129f5dc8e1e83e6947dd7beeb6c81ad67230",
+        "witness_file": "p0-consistent.witness.json",
+        "replay": {
+          "status": "accepted",
+          "round_start": 0,
+          "round_count": 0,
+          "observed_bit": 1,
+          "independent_python": true,
+          "production_c": true
+        }
+      },
+      {
+        "query": {
+          "id": "p0-inconsistent",
+          "round_start": 0,
+          "round_count": 0,
+          "delta_bit": 0,
+          "output_bit": 0,
+          "value": 0,
+          "timeout_ms": 5000
+        },
+        "solver_result": "unsat",
+        "reason_unknown": null,
+        "elapsed_seconds": 0.0011226990000068326,
+        "smt_file": "p0-inconsistent.smt2",
+        "smt_sha256": "dcfd0f3c11c0b8c41f2f0368d22cf5f88d2ad4c42dece05afa05cf0e84fafcb0",
+        "witness_file": null
+      },
+      {
+        "query": {
+          "id": "p2-bit1-zero",
+          "round_start": 0,
+          "round_count": 2,
+          "delta_bit": 383,
+          "output_bit": 1,
+          "value": 0,
+          "timeout_ms": 5000
+        },
+        "solver_result": "sat",
+        "reason_unknown": null,
+        "elapsed_seconds": 0.06816804700065404,
+        "smt_file": "p2-bit1-zero.smt2",
+        "smt_sha256": "d3fb8c09b0edad62915e3bcafa274e436f9539a429076a83557fdfce98e039e1",
+        "witness_file": "p2-bit1-zero.witness.json",
+        "replay": {
+          "status": "accepted",
+          "round_start": 0,
+          "round_count": 2,
+          "observed_bit": 0,
+          "independent_python": true,
+          "production_c": true
+        }
+      },
+      {
+        "query": {
+          "id": "p2-bit1-one",
+          "round_start": 0,
+          "round_count": 2,
+          "delta_bit": 383,
+          "output_bit": 1,
+          "value": 1,
+          "timeout_ms": 5000
+        },
+        "solver_result": "sat",
+        "reason_unknown": null,
+        "elapsed_seconds": 0.06276343900026404,
+        "smt_file": "p2-bit1-one.smt2",
+        "smt_sha256": "4695afd0ed4c54ca12e6bc00d6cb8eddf38eab84e6ee4642979e8c3657f59733",
+        "witness_file": "p2-bit1-one.witness.json",
+        "replay": {
+          "status": "accepted",
+          "round_start": 0,
+          "round_count": 2,
+          "observed_bit": 1,
+          "independent_python": true,
+          "production_c": true
+        }
+      },
+      {
+        "query": {
+          "id": "p16-bounded-probe",
+          "round_start": 0,
+          "round_count": 16,
+          "delta_bit": 383,
+          "output_bit": 1,
+          "value": 1,
+          "timeout_ms": 1
+        },
+        "solver_result": "timeout",
+        "reason_unknown": "timeout",
+        "elapsed_seconds": 0.003193442000338109,
+        "smt_file": "p16-bounded-probe.smt2",
+        "smt_sha256": "67bd16a68e40df4047848d058bbcf3317d8aa57f8abb5091331c41299b005894",
+        "witness_file": null
+      }
+    ],
+    "rejected_mutations": 5
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "SAT proves existence, not frequency or attack cost",
+    "P0 UNSAT applies only to that contradictory bit condition; unresolved bounded probe is not evidence of security",
+    "Z3 max_memory=1024 MiB is solver-local; peak excludes child processes and external allocator overhead",
+    "Classification parser tests are synthetic; query rows are actual solver results",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ]
+}

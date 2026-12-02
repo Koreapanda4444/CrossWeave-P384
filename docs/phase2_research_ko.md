@@ -52,3 +52,21 @@ ctest --test-dir build-phase2 -L phase2 --output-on-failure
 축소 폭은 계수기 검증용이며 실제 P2 정확 확률 인증은42번에서 수행한다.
 `cmake --build build-phase2 --target phase2-local-check`로 재현하며, 결과는
 `research/results/phase2/local-check.json`에 있다.
+
+41번에서는 X'의 여섯 lane을 별도 변수로 만들고 각각 X XOR Δ와 동일하다는 제약을
+명시했다. 존재 질의5개와 SMT-LIB·옵션·seed·버전·질의별 예산을 보존했다.
+P0의 올바른 bit 조건은 SAT, 반대 조건은 UNSAT였고, P2의 bit1=0/1 양쪽은 SAT였다.
+SAT3개 모두 입력 XOR와 조건을 검사하고 독립 Python·정상 C에서 전체 구간을 재생했다.
+입력쌍/출력/조건/길이/구간을 손상한 witness5개는 모두 거부했다.
+P16의1ms 탐침은 실제 timeout으로 남겼으며 안전성이나 공격 부재로 해석하지 않는다.
+솔버 판정과 finite manifest의 실행 완료를 별도로 기록한다. parser의 unknown/memory
+분류 시험은 합성 시험이며 실제 질의 결과와 구분했다. 현재 질의는 각5초(마지막1ms),
+솔버 메모리1,024MiB로 제한한다. 전체 장기 캠페인 예산과는 별도다.
+
+```sh
+cmake --build build-phase2 --target phase2-paired-check
+python research/phase2/replay.py build-phase2/research/phase2/phase2_worker research/results/phase2/paired-queries/p2-bit1-one.witness.json
+```
+
+결과는 `research/results/phase2/paired-check.json`, 선정 질의와 witness는 그 아래
+`paired-queries/`다. SAT는 존재 증거이고 빈도나 공격 비용은 말하지 않는다.
