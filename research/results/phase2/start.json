@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-start",
+  "status": "complete",
+  "git_sha": "827f068d9854af0bffabc0e515dd632d35449d0b",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "normative_spec_sha256": "3a3fc8d9e2a522be8e28e1c7caa5e1d52fb148c23f8bbe5596eab7d96abcf069",
+  "public_header_sha256": "c5a3a6be76924c1f21ecd7f7ff1a95ebb3095c48fb079126dc3da10349ee017b",
+  "vectors_sha256": "e0b02fe475e9fab2b80a60e33be64536e406b65de73087289ffffdeb4b115580",
+  "phase2_spec_sha256": "5edcb0025c68cbdce0037806bebded0d30d6784646db915823b9fc6bc1994d56",
+  "scope": [
+    37,
+    42
+  ],
+  "phase1_commit_count": 39,
+  "scope_status": "Only scope setup verified; no new cryptanalytic result certified yet",
+  "limitations": [
+    "Baseline re-execution belongs to step38",
+    "P2 exact formula remains a verification target until step42"
+  ]
+}

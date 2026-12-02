@@ -93,3 +93,12 @@ Source and Git history were written anew. No owner-selected distribution license
 has been declared. OpenSSL 3 is an external Apache-2.0-licensed dependency; its
 [license](https://github.com/openssl/openssl/blob/master/LICENSE.txt) is separate
 from this project's licensing. No OpenSSL implementation is vendored here.
+
+## Second-phase research
+
+The follow-up plan continues the existing history; it does not change the normative
+algorithm or public API. The current work covers logical steps 37–42 of the full
+37–68 plan. See [execution specification](docs/phase2_spec_ko.md),
+[research record](docs/phase2_research_ko.md), and [progress](docs/progress_ko.md).
+The candidate exact P2 probability is a validation target until its proof and replay
+checks have actually completed.
