@@ -1,0 +1,791 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-cube-derivatives",
+  "manifest_hash": "fae9696f59498992cbbdfc840ce4923735cc841b5303bdde29117123ec6736c7",
+  "manifest": {
+    "input_model": "cube on low d bits of one lane, other coordinates fixed; normalized bases",
+    "planned_count": 1048320,
+    "base_rule": "canonical SHAKE cube/base/lane-i/d-d, dataset0..3, round fields zero",
+    "rounds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16
+    ],
+    "dimensions": [
+      4,
+      8,
+      12
+    ],
+    "bases": [
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "base_hex": "d0e2df7a12e24472b2498269173462304ef66f863ec87485fc3fcbe936d5fcadbebd9bd31d99a377fb12771a8a33d2d8"
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 1,
+        "base_hex": "d0203e8243a6d7d3e17fafd6c57a1962e3b60455881120b85c7b6312776a55e849f8a69ebb78e29e405c8c46b72ed1d0"
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 2,
+        "base_hex": "e0c5aa6bb4ad7b972ccb041b7c0797cbb12d25a00d117a5c7f7e6d0fa56f538889e2c906f0f5c5200ee9749efe6b18f8"
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 3,
+        "base_hex": "d0ef35aa921f2df336918d784388497f8e3cb25e84dbd43077610839ef82f7782366bd582e10ce63846a5fc14f69ecb7"
+      },
+      {
+        "lane": 0,
+        "d": 8,
+        "dataset": 0,
+        "base_hex": "005119a401f49266ec869974c34ada9767ba7671d33f64bc10bb7b409cd2e6c1424f497341c4b1761e02d9c2b29221dd"
+      },
+      {
+        "lane": 0,
+        "d": 8,
+        "dataset": 1,
+        "base_hex": "00aed35f780b5859191976b50e05de5588c868dc56196ec9afa8ce85fb5e9c33f5f2d507b33da7c0b3fe1f1f4c357440"
+      },
+      {
+        "lane": 0,
+        "d": 8,
+        "dataset": 2,
+        "base_hex": "00ac337541f6fd37ecd25ac8195e53f6f250a65c8ab11d8b3fa347214f742cd2125a57c23326aa901ecae59cb3488a1e"
+      },
+      {
+        "lane": 0,
+        "d": 8,
+        "dataset": 3,
+        "base_hex": "00048e7a4436656dbfdbbe22430f5dc5650c34f605aa089e3b2cc99f62d6e8d9be3c358826c24c93db3b8627a8e24d62"
+      },
+      {
+        "lane": 0,
+        "d": 12,
+        "dataset": 0,
+        "base_hex": "002074cbaca34c625683bab63501790c22effa1fdd72784332eb8530e736c91f5d13a19f7046f7cdbb290fde5c50924c"
+      },
+      {
+        "lane": 0,
+        "d": 12,
+        "dataset": 1,
+        "base_hex": "002091dea402b84bc82aacca7acb57ae211a575eeb589742d90ba9cd52438729275663b60532ceaf9acc1bfc18f62e5d"
+      },
+      {
+        "lane": 0,
+        "d": 12,
+        "dataset": 2,
+        "base_hex": "00c0de72885176b700f76699c101431bc96fa387a14ae97aad192446c770394adadde34c5b558499d4a873c9cfa994ee"
+      },
+      {
+        "lane": 0,
+        "d": 12,
+        "dataset": 3,
+        "base_hex": "00101f395faee88e0dee28656a0cbc57939efbd4b2c30c936f021b286e55c3f2964a6c3233b94c7cc84582c17ed01919"
+      },
+      {
+        "lane": 1,
+        "d": 4,
+        "dataset": 0,
+        "base_hex": "232380b9072239997086e63ef0dc1944620e3985ae7c35ae0ae8f07b0ddcba39587f22da361cb7ba11f701c9fdeba6cb"
+      },
+      {
+        "lane": 1,
+        "d": 4,
+        "dataset": 1,
+        "base_hex": "f8a2b8977d4dd41920e04d43b7f4049075c6aacc89ce68a4514313348c22713ac63e42df6ce28133b2a34f3cc789eb41"
+      },
+      {
+        "lane": 1,
+        "d": 4,
+        "dataset": 2,
+        "base_hex": "6826544eee6f02a5e0f30602e17b17f96831f5a0d96582194fc33caa992eace4d566cc23ea331edf5753645e757df548"
+      },
+      {
+        "lane": 1,
+        "d": 4,
+        "dataset": 3,
+        "base_hex": "3cef213075824a7440ded4211c703ebe2101cff681175bdda7c00ae6f81707b33c77efa920bd3ac1eec4862aba1ca2dc"
+      },
+      {
+        "lane": 1,
+        "d": 8,
+        "dataset": 0,
+        "base_hex": "8933aee54bc5aa5900d6ab821cb1d917ae5aad51e2c9b0676c324b08c1e36643a20266f7e0b0233aa665e27056eec1c9"
+      },
+      {
+        "lane": 1,
+        "d": 8,
+        "dataset": 1,
+        "base_hex": "d7dcfdda6fbede6800d5542aec6109ad8b9f4dd791fab106f7051f769e966cfec629d71b81ebb71c6917d350939ddb0f"
+      },
+      {
+        "lane": 1,
+        "d": 8,
+        "dataset": 2,
+        "base_hex": "9d4b591ef856eb8a005a36ccdefc234732ac8760140c382544abd3e8092aa6460aae14971b37f928e023636f7f3d5673"
+      },
+      {
+        "lane": 1,
+        "d": 8,
+        "dataset": 3,
+        "base_hex": "7ebd2bd0c040b1f0009773ad2dcaadfa3ac245649b1cf3fb9a2b57cc8ab029661b498eca4008fd48f46a8ecf6a2bfa93"
+      },
+      {
+        "lane": 1,
+        "d": 12,
+        "dataset": 0,
+        "base_hex": "79fec91518a1932600f0377ef0a54df3c847ea9611f3bb78443b3ce377022b107a302edb3bcdbd3b7ed1bc01cda5d4b3"
+      },
+      {
+        "lane": 1,
+        "d": 12,
+        "dataset": 1,
+        "base_hex": "372ce025d64507c700f0ae0fb790992e172b35e4b1c688e89d1bdfa5b1bb568acbc09eb272be1f3912075c638efe5807"
+      },
+      {
+        "lane": 1,
+        "d": 12,
+        "dataset": 2,
+        "base_hex": "c14eda22dd6ed85600904a5fcbd616ce3d48902cef96e6a0e8a1bc23a9a11635d28c7b78c2a130ef410502bd9daa68f8"
+      },
+      {
+        "lane": 1,
+        "d": 12,
+        "dataset": 3,
+        "base_hex": "80897b799829954e00708da09ff142121e47602dd901d91ae222e2d8cfc279ee01a15e018c62958f5a54411147937403"
+      },
+      {
+        "lane": 2,
+        "d": 4,
+        "dataset": 0,
+        "base_hex": "800363ccf03b2baaec1aed8902ecc58b90711f7517f34ad4f10c90d1d77a630d41d30c584177cb946bb8970b13df3550"
+      },
+      {
+        "lane": 2,
+        "d": 4,
+        "dataset": 1,
+        "base_hex": "d15f4571fecac74666c316cdd7cb2547e0f0f399cb2dc77d1055dcd8bf57402f9507aea637eafc017c603de565c75870"
+      },
+      {
+        "lane": 2,
+        "d": 4,
+        "dataset": 2,
+        "base_hex": "57e7ec6399efd0999adde99315e0d9290012c6dfb02788eca2054a03d6c6be88df84fcfd29451106f2446e15eff58484"
+      },
+      {
+        "lane": 2,
+        "d": 4,
+        "dataset": 3,
+        "base_hex": "5f39febf3f2e7f1d0fc85e1f6e2c382340894d3843e4346e47806cd030c7d7abc542a028ec18c3b149a80a19df003d2d"
+      },
+      {
+        "lane": 2,
+        "d": 8,
+        "dataset": 0,
+        "base_hex": "eedadd686ec6332e5917a216a687724d009536d112d27b2715fb5db3bd6a772bf468bbc8d56b708f2cebea2b65ef52ca"
+      },
+      {
+        "lane": 2,
+        "d": 8,
+        "dataset": 1,
+        "base_hex": "78a67bbe4aee7d0b147c272b9bc841910020aeb73f80860c6d27da4e9fa937c9de215b7bacdc4d3d5dcb6840bcf202de"
+      },
+      {
+        "lane": 2,
+        "d": 8,
+        "dataset": 2,
+        "base_hex": "310b5e2040546a047e17212491f2a1ed00789d04391d8ba7cd5da1f733251ac20e3a10ba05dcd97ed67280c977756101"
+      },
+      {
+        "lane": 2,
+        "d": 8,
+        "dataset": 3,
+        "base_hex": "ff93d473ebc3c7c97ee955f36de7ef7e00066eb8f47c7f2ad3e1866afb6cefa2c58d7882d03bb194022df7a8e27d12fb"
+      },
+      {
+        "lane": 2,
+        "d": 12,
+        "dataset": 0,
+        "base_hex": "28e70f005dcb97495a6f941eeb34979600d00423f0ddd0174d2aeaed3134bb0396d5ef6d41e26418dd4fbf974f20a711"
+      },
+      {
+        "lane": 2,
+        "d": 12,
+        "dataset": 1,
+        "base_hex": "fd760988b2c981fe4da36a233e0a17a2000035eb4b893b1e400534fa675f0bef4ed6cd51dd6590a43d04baaf81cc05f8"
+      },
+      {
+        "lane": 2,
+        "d": 12,
+        "dataset": 2,
+        "base_hex": "ed23afbc2b836a38a4502fc7af69e5ed005054b89720144f04f1f60763ffd1b40e5f4c01536de7ea6b5d95e87e5a95d5"
+      },
+      {
+        "lane": 2,
+        "d": 12,
+        "dataset": 3,
+        "base_hex": "6d2432845bf889f2d246347f9805a13400a06ba697c5e22a6d08cba0c7d960e298cee767dbe512dcb6a02be92d812acb"
+      },
+      {
+        "lane": 3,
+        "d": 4,
+        "dataset": 0,
+        "base_hex": "ec33b7ae6cf9be1431428119ba00cd1ea7b0ad00bfb3992580f003bde047953bf9ee27057068f4290c66f5e53af261d2"
+      },
+      {
+        "lane": 3,
+        "d": 4,
+        "dataset": 1,
+        "base_hex": "00c1b33aa0d79c982543f6ec36856094670c597020e16efa203bf50697511921d8894aedd3b3a3d1ebfdcc75ec56b341"
+      },
+      {
+        "lane": 3,
+        "d": 4,
+        "dataset": 2,
+        "base_hex": "50d7eb8edb472d8702b1bdc8d4e71057cf8dda878daec44bb03907ef6a5cdafcc309496f003b37816ed22aaef6dc4c01"
+      },
+      {
+        "lane": 3,
+        "d": 4,
+        "dataset": 3,
+        "base_hex": "9fac51e075666e7799718a82f347c70e2d4c73c12847bb62f0d29793fa31deefc0566550be2177067d0523c3ecc6a346"
+      },
+      {
+        "lane": 3,
+        "d": 8,
+        "dataset": 0,
+        "base_hex": "2737894abe7f9b3bf75a6767ef69a5858909532279b101d6009630e8674dc593e2fecf883fa76f076c37cb0d3601418c"
+      },
+      {
+        "lane": 3,
+        "d": 8,
+        "dataset": 1,
+        "base_hex": "193ae36dca0889fbbe73f8f9f707d3db2c754d185916811000ad2b2b8a05b3f61cebb513d870c840d44c90e7d34cd212"
+      },
+      {
+        "lane": 3,
+        "d": 8,
+        "dataset": 2,
+        "base_hex": "744ca75e075362e500408ea6eb68743cbb6b00d37a1ba70f00d849a0f40ac8b190af6b7f53035313c1865d94f426e2f3"
+      },
+      {
+        "lane": 3,
+        "d": 8,
+        "dataset": 3,
+        "base_hex": "b7284717dd0c8a58e816bb07c4e5a844d2421908407e40c70027d8da30e1ff1b3255db5d0f45f7ee1e92d8153a36dc87"
+      },
+      {
+        "lane": 3,
+        "d": 12,
+        "dataset": 0,
+        "base_hex": "4231454889727c83e98a1728b7625d261f2c263d121dd858008006ab4ef57b063e3dc0dfadb33400df26ca139de19047"
+      },
+      {
+        "lane": 3,
+        "d": 12,
+        "dataset": 1,
+        "base_hex": "23a70eb69f29b02d095a7b357dd9efbcd1b22c3515f393790030f3825ce017a134f547f68d0d37c24876fdf5d0943e75"
+      },
+      {
+        "lane": 3,
+        "d": 12,
+        "dataset": 2,
+        "base_hex": "1f8833fd3309616e41b75966a3e374080da4fb59a37d3a5200e093ec22ec885063d6892d7719e49c0cbc3c2b88da97d6"
+      },
+      {
+        "lane": 3,
+        "d": 12,
+        "dataset": 3,
+        "base_hex": "f8e894873b0b5bfdb960ceba1dde059863416fb464f25bcf00c06d0b5b7cbeb3a7bf6349cd46bf54cb5240731071e630"
+      },
+      {
+        "lane": 4,
+        "d": 4,
+        "dataset": 0,
+        "base_hex": "718cb3e03a64d331a4ffbedf55b5eeac08b5928ab71305f4900a4eccb1c011a9300abf15fbf553bec96b80e7195fd748"
+      },
+      {
+        "lane": 4,
+        "d": 4,
+        "dataset": 1,
+        "base_hex": "57a531973bee7f610e8419a1a8160ba3f97cf8d1b81fd19eea8c7665e6f31f3e50723790eb17fe239f505e68073e4a2c"
+      },
+      {
+        "lane": 4,
+        "d": 4,
+        "dataset": 2,
+        "base_hex": "eb4925286bad4ab4d9b14ec26604da88b449fcffae631bfe42af77bee830271b401386878cbef80e887926d3320ac4f4"
+      },
+      {
+        "lane": 4,
+        "d": 4,
+        "dataset": 3,
+        "base_hex": "e63e40a526aa41a5bc767159069dbab761f5df81cb223e9872068db9bed9ca95309a978e9a409d7ae0e2117095cf9b2b"
+      },
+      {
+        "lane": 4,
+        "d": 8,
+        "dataset": 0,
+        "base_hex": "873aaed67be944e6affb08558be5b274b17929c63dfd7350d4583c20abf2850a004a0b751434deda975c1b1154c1a292"
+      },
+      {
+        "lane": 4,
+        "d": 8,
+        "dataset": 1,
+        "base_hex": "3a48bbae31f8773b25625470f15e01ffc35779bf5d42b6bcc5d58a7c56d7e33b00b48a4fd58df9075c025cd599cc6912"
+      },
+      {
+        "lane": 4,
+        "d": 8,
+        "dataset": 2,
+        "base_hex": "928ec8447b3c8f5ee986c9f85b9b6ef06f18e5defb1f31410f8344841ec88928004e09209a648367cb0aae3fbb528b0f"
+      },
+      {
+        "lane": 4,
+        "d": 8,
+        "dataset": 3,
+        "base_hex": "10affdc3df8a4b855d68991124a957ba401343edf7b855ffebc5b4088ae75dd500f1d1ea7efedb1f494863bda1aad770"
+      },
+      {
+        "lane": 4,
+        "d": 12,
+        "dataset": 0,
+        "base_hex": "9e8529e9d3638893fb0ddf65422467a016d60d2e684b42cc68d406ca46d118a400603f8f78d2122c805fcda394046ab2"
+      },
+      {
+        "lane": 4,
+        "d": 12,
+        "dataset": 1,
+        "base_hex": "29178bef19bc05a4db560f60c5034793cea094622bc492824052aaf164663de50070b1888f8f92fe0955d02e65beeafe"
+      },
+      {
+        "lane": 4,
+        "d": 12,
+        "dataset": 2,
+        "base_hex": "d1fcf75f58b05d3bbc4b1559abbe1881fe3fb445b2c70bf20460bf213d947a5600f0be6f5ce793668de7a61ef5fb517f"
+      },
+      {
+        "lane": 4,
+        "d": 12,
+        "dataset": 3,
+        "base_hex": "05562675ca9c69c29c10e69ab791a23a31a071f8b98b0b05f2032570572e6d9c00a0e147b989ebfbce8fd262840621b0"
+      },
+      {
+        "lane": 5,
+        "d": 4,
+        "dataset": 0,
+        "base_hex": "19406ab700b68acab0d49d461531b9ffb798272eed4a899f21d6f4f538fa162b85787d9fe458e0876061aecd87980330"
+      },
+      {
+        "lane": 5,
+        "d": 4,
+        "dataset": 1,
+        "base_hex": "c3a6c72f64d9ab76fc00cea16195e03b83c8b7da7e22517714b7468d3729f6830a7c6516cfb75744f02fe31720a9a033"
+      },
+      {
+        "lane": 5,
+        "d": 4,
+        "dataset": 2,
+        "base_hex": "b9673e763ba7c51fbe6f8b46783a9974d7257c6d4df1f9542033113fedab991fb2a14ef6be5a6eb220a30b6619c6326d"
+      },
+      {
+        "lane": 5,
+        "d": 4,
+        "dataset": 3,
+        "base_hex": "fbb0dd04afc09766b902a3017f3a961a193f7be4097444f1d34b88b73986b5ce16d031a2657e6d03b0157db957dc6021"
+      },
+      {
+        "lane": 5,
+        "d": 8,
+        "dataset": 0,
+        "base_hex": "df7475492de3816ba418812bfee12d762b8f3675cdc7a84a37b998f362f62d5578acdf7d59b575490026da87c6fd7642"
+      },
+      {
+        "lane": 5,
+        "d": 8,
+        "dataset": 1,
+        "base_hex": "52f24d1f5eb45f68fe1a5a7dc5ed0cdc750104f5db0ff7067117aecf26bb4cf408be91a8f94e39970095485b971c662c"
+      },
+      {
+        "lane": 5,
+        "d": 8,
+        "dataset": 2,
+        "base_hex": "e1dc3784c3379886a5f65457862ad21dd6ed757004e6774c5152fa1d1dbd711e057dd85ceace6d7d0044ce5c17327035"
+      },
+      {
+        "lane": 5,
+        "d": 8,
+        "dataset": 3,
+        "base_hex": "9204bd3a2d0c64c50756b0268fd6220285f3c0b473a5be60d8e79156e1ebe27d4a3efddb93a30272006d3afe5c6da4f0"
+      },
+      {
+        "lane": 5,
+        "d": 12,
+        "dataset": 0,
+        "base_hex": "b3e11dd24fb9da4d3c6d1f86a3b52631ac215885141710ef6f5f72a39c6db145d2e07fb694b9262900a02e8009094856"
+      },
+      {
+        "lane": 5,
+        "d": 12,
+        "dataset": 1,
+        "base_hex": "8058aa121593f99bf6c63889998240537cb35876558f9c3c18b9f8ba920c8c65853f812f1c5ffe7c00007e57f3674d7f"
+      },
+      {
+        "lane": 5,
+        "d": 12,
+        "dataset": 2,
+        "base_hex": "ca4b6db14b4b1bff040cb875ea7584d8573285ea199addffea29f3e9ee79636dbd8dc3e89ff85ad00050cb7a363488a3"
+      },
+      {
+        "lane": 5,
+        "d": 12,
+        "dataset": 3,
+        "base_hex": "adb284618cb63e802ffdde7a4cee66a4c9fa7d4bbe68dc250cb3a5a72e297d71899301b4c6fbe10d00307f4e783c8247"
+      }
+    ],
+    "options": {
+      "budget_seconds": 300
+    }
+  },
+  "git_sha": "ba35ea5b7469110100a960385ab5c0d541ea261c",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "49b2ce0c1d805cadb91ef5993ab3d1827c516aec4efd976b708572ce30ace037",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "cube on low d bits of one lane, other coordinates fixed; normalized bases",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 1048320,
+  "completed_count": 1048320,
+  "query_count": 1048320,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 2.7357401089998348,
+  "peak_memory_bytes": 13160448,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {
+    "budget_seconds": 300
+  },
+  "counts_or_witness": {
+    "summary": [
+      {
+        "round_count": 1,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 21
+      },
+      {
+        "round_count": 1,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 18
+      },
+      {
+        "round_count": 1,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 23
+      },
+      {
+        "round_count": 2,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 2,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 2,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 3,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 3,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 3,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 4,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 4,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 4,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 5,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 5,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 5,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 6,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 6,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 6,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 7,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 7,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 7,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 8,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 8,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 8,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 12,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 12,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 12,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 16,
+        "d": 4,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 16,
+        "d": 8,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      },
+      {
+        "round_count": 16,
+        "d": 12,
+        "completed_cubes": 24,
+        "planned_cubes": 24,
+        "nonzero": 24
+      }
+    ],
+    "nonzero_examples": [
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 1,
+        "derivative_hex": "000000000000000000180000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 2,
+        "derivative_hex": "01000000000000c030e0dbe01000406c002806ba1818061910000010300c00000000001c0000c00dd79eb16200139a80",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 3,
+        "derivative_hex": "21199993556d2b2ce785fe8104ba578f4ce1f00ddcb2ecd87939aa16cc48dcc7e61b27189f384532c7f8dfd03406a576",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 4,
+        "derivative_hex": "f66196ecec574ced58666cbbccec532cd9353ad4f57265af6e5e7943b27af0622bb4d1524bdee1ca15e6d2496c1cf3a3",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 5,
+        "derivative_hex": "b22f6347f7c6ee9ad1598ca3c8164e7872d84bd448615c1c00dfa20cd4f096dfd05c2e205016c86352d5a3a5a6c39496",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 6,
+        "derivative_hex": "9de35b9f5979f1e7da277999ec0ae8e7d58720523b199e82a69934515697603a651c3fe7bed6d33608fa772d5aba3f97",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 7,
+        "derivative_hex": "7540d4e350fbe112de49bd5f26a827601413698676507504cb57fcfcf3ac3d729bd271e3b65be86ea293fdc219546ab8",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 8,
+        "derivative_hex": "6ad2f62e3f59661f7d2a98fbed5a5b0457bacb1c317c71463cc0bf680f06b30348949a571b1ec4ae1c0889827159b06a",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 12,
+        "derivative_hex": "6c7ec8370e0eec7341541a368307bf6015b9a5aa9d452c6ba3b8a2372fefbd0030a09d441c97ed2b1e392e1216954b5e",
+        "nonzero": true
+      },
+      {
+        "lane": 0,
+        "d": 4,
+        "dataset": 0,
+        "round_count": 16,
+        "derivative_hex": "90174d33673a107d1aa9f8b7bf2fae8424bc9df48825337c32aec7ad7308765627feb130cefbe6adad00d901dcd96fb5",
+        "nonzero": true
+      }
+    ]
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "A nonzero derivative certifies degree at least d for some output coordinate; all-zero tested cubes give no global upper bound",
+    "No integral or full-round attack follows from the tested cubes",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ],
+  "raw_result_location": "build-continue/cube-51.json"
+}
