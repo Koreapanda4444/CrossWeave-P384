@@ -135,4 +135,5 @@ git log --reverse --format='%H %s'
 | 61 | `3eb2456ae5bb9ad902ad8870cac2968ccec7c4d7` | Linux GCC14.2/Clang22.1.8 Release 실제 object/disassembly·옵션/hash·key/tag/출력/정리 경로 검토; public분기·외부감사 한계 명시 |
 | 62 | `d7db0f9530aea5826cbeaa39d47da679e181959e` | 고정 공개 입력 timing2×2^20 완료·Welch/관측수/환경·binary hash·음성관측 한계; 정확제약112개 모두timeout으로 종료 보존 |
 | 63 | `491b73d3cfb6afbdd5dcd0a2fe016c8508e7027b` | 전체AEAD8조건 실제 P12/P16·할당/검증/정리 횟수와 inclusive 비용 계측; serialization/clean 중첩·계측 overhead 한계 명시 |
-| 64 | 이 행을 포함한 커밋 | 공개 r/i 회전schedule scalar 후보1개·기본OFF·1,176 대조/799계약 통과; 9ABBA/8조건/99%구간/채택규칙 사전 동결 |
+| 64 | `de8444a21db33073c137bd5a438406bed6c81090` | 공개 r/i 회전schedule scalar 후보1개·기본OFF·1,176 대조/799계약 통과; 9ABBA/8조건/99%구간/채택규칙 사전 동결 |
+| 65 | 이 행을 포함한 커밋 | 후보 Release/ASan-UBSan34/34·독립대조 통과; 9ABBA 새 확인99%하한1.019<1.05로 기각·원래코어 유지·원시 측정/비교 보존 |

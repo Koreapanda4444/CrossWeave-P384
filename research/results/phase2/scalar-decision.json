@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "decision": "retain original production core",
+  "reason": "99% geometric-ratio lower bound below frozen1.05 threshold; no uncertainty-driven promotion",
+  "gate_passed": false,
+  "geometric_ratio": 1.0670091693623027,
+  "geometric_interval99": [
+    1.0191377324734412,
+    1.1056379204703886
+  ],
+  "object_text_bytes": {
+    "baseline": 4905,
+    "candidate": 3993
+  },
+  "validation": {
+    "candidate_release": {
+      "ctest": 34,
+      "log_sha256": "acb35a37a0b3e3d6bc42d781bcfe00c41b3c6493e55bad02343029b530ad4598"
+    },
+    "candidate_asan_ubsan": {
+      "ctest": 34,
+      "log_sha256": "5801f6c148af8aacbb88a324918d8e4b41d7a967df9da243c08299b1acfba9e4"
+    }
+  },
+  "permutation_checks": 13472,
+  "aead_cases": 400,
+  "total_candidate_measurement_seconds": 386.74184533000016,
+  "production_core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d"
+}

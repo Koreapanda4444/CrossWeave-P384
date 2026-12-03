@@ -1,0 +1,6124 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-scalar-paired-performance",
+  "manifest_hash": "9a9abf5de09edd94a13dc54d1d20f612a2e718b3f0ea24c48ff34b267623ea2a",
+  "manifest": {
+    "schema_version": 1,
+    "candidate": "public rotation-count schedules replacing repeated modulo arithmetic",
+    "blocks": 9,
+    "order_per_block": [
+      "baseline",
+      "candidate",
+      "candidate",
+      "baseline"
+    ],
+    "ad_bytes": 32,
+    "message_bytes": [
+      16,
+      1024,
+      16384,
+      1048576
+    ],
+    "operations": [
+      "encrypt",
+      "decrypt"
+    ],
+    "bootstrap_repetitions": 20000,
+    "bootstrap_seed": 4852448204954939958,
+    "interval": "paired-block percentile bootstrap99%; resample same block indices across all8 conditions; quantiles0.005/0.995",
+    "adoption": {
+      "geometric_mean_ratio_lower_bound": 1.05,
+      "each_condition_ratio_lower_bound": 0.97,
+      "max_object_text_ratio": 2.0
+    },
+    "budget_seconds": 900,
+    "samples_per_benchmark_invocation": 5,
+    "nonce_policy": "existing benchmark: fresh key per invocation; increasing encryption nonces outside timed loop",
+    "checksum_policy": "existing benchmark volatile checksum; decrypt/negative correctness in every invocation",
+    "warmup_calls_per_invocation": 8,
+    "limitations": [
+      "Nine blocks give limited uncertainty resolution; inconclusive means retain baseline",
+      "GNU size text includes read-only tables; same host/compiler/API boundary only"
+    ],
+    "input_model": "same host/compiler/API boundary; paired ABBA encryption and valid decryption",
+    "planned_count": 144
+  },
+  "git_sha": "de8444a21db33073c137bd5a438406bed6c81090",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "c2276366ef62f5addc56f9fdf31b34cba5658f6a602b578d10dcce55227a8364",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "same host/compiler/API boundary; paired ABBA encryption and valid decryption",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 144,
+  "completed_count": 144,
+  "query_count": 0,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 205.4918209729999,
+  "peak_memory_bytes": 21364736,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {},
+  "counts_or_witness": {
+    "conditions": [
+      {
+        "message_bytes": 16,
+        "operation": "encrypt",
+        "paired_ratios": [
+          0.9339966946233477,
+          1.047580234600093,
+          1.3602166536871911,
+          2.177276209661666,
+          0.5344896775478389,
+          0.9549818293819338,
+          1.6369686886279347,
+          1.0208322108990486,
+          1.2944119693692244
+        ],
+        "ratio_geometric_mean": 1.137934662112274,
+        "median": 1.047580234600093,
+        "log_ratio_variance": 0.15763346943081577,
+        "interval99": [
+          0.8237743118989339,
+          1.55631583130266
+        ]
+      },
+      {
+        "message_bytes": 16,
+        "operation": "decrypt",
+        "paired_ratios": [
+          0.9440445097929341,
+          1.0081050725403127,
+          1.2496851225436805,
+          2.3743399810651082,
+          0.5593095986280546,
+          0.8832697653447411,
+          1.7859424695927053,
+          0.9762808737573873,
+          1.2832005901892969
+        ],
+        "ratio_geometric_mean": 1.1348145938092526,
+        "median": 1.0081050725403127,
+        "log_ratio_variance": 0.17612156560641506,
+        "interval99": [
+          0.8233778037630227,
+          1.599287139784396
+        ]
+      },
+      {
+        "message_bytes": 1024,
+        "operation": "encrypt",
+        "paired_ratios": [
+          0.7919411616789463,
+          0.9685504194837382,
+          1.3490327316978432,
+          1.1994913220898606,
+          1.065953466312699,
+          1.162907382247502,
+          0.9404942884932728,
+          1.1679944068921253,
+          1.0990585598846454
+        ],
+        "ratio_geometric_mean": 1.0712276264649276,
+        "median": 1.0990585598846454,
+        "log_ratio_variance": 0.02490053877721058,
+        "interval99": [
+          0.9399473584620553,
+          1.2069082179370576
+        ]
+      },
+      {
+        "message_bytes": 1024,
+        "operation": "decrypt",
+        "paired_ratios": [
+          0.9296127163126885,
+          0.9899815466544329,
+          1.338042690677319,
+          1.1174582496290963,
+          1.0146820569699955,
+          1.3728104320252223,
+          0.8303332731425432,
+          1.101592973244221,
+          1.231896422922933
+        ],
+        "ratio_geometric_mean": 1.089325428608115,
+        "median": 1.101592973244221,
+        "log_ratio_variance": 0.028090085414868758,
+        "interval99": [
+          0.954930195146926,
+          1.2403159321138004
+        ]
+      },
+      {
+        "message_bytes": 16384,
+        "operation": "encrypt",
+        "paired_ratios": [
+          1.3008346367347232,
+          1.0659268106782116,
+          0.9615279456897129,
+          0.7309441160624137,
+          1.0337189612958204,
+          1.1002509652592094,
+          0.914462089406641,
+          1.1471078487686757,
+          1.1827496371552009
+        ],
+        "ratio_geometric_mean": 1.0360304248966672,
+        "median": 1.0659268106782116,
+        "log_ratio_variance": 0.02837152557903683,
+        "interval99": [
+          0.8922970638043812,
+          1.1666834200648344
+        ]
+      },
+      {
+        "message_bytes": 16384,
+        "operation": "decrypt",
+        "paired_ratios": [
+          1.1407402928380737,
+          1.392860540321537,
+          0.924070063088561,
+          0.7451214807310166,
+          1.024084245791751,
+          1.0953605419327128,
+          0.8714400849385079,
+          1.0893478235354361,
+          1.3669078524169773
+        ],
+        "ratio_geometric_mean": 1.053055816110282,
+        "median": 1.0893478235354361,
+        "log_ratio_variance": 0.04108630384024746,
+        "interval99": [
+          0.892367367062415,
+          1.2317390974599707
+        ]
+      },
+      {
+        "message_bytes": 1048576,
+        "operation": "encrypt",
+        "paired_ratios": [
+          1.219770606537823,
+          1.1088616818944879,
+          0.9498532844764839,
+          0.7327027712720527,
+          0.9980210543763615,
+          0.8481782480832216,
+          1.1368853850336067,
+          0.8045066606458524,
+          1.1847075451924334
+        ],
+        "ratio_geometric_mean": 0.983815820542863,
+        "median": 0.9980210543763615,
+        "log_ratio_variance": 0.033343718695120296,
+        "interval99": [
+          0.8462997648292272,
+          1.1283120424646134
+        ]
+      },
+      {
+        "message_bytes": 1048576,
+        "operation": "decrypt",
+        "paired_ratios": [
+          1.236958208172853,
+          1.0377452797044353,
+          0.9558494369711493,
+          0.6567171285271759,
+          1.0094354032599648,
+          0.8857635091387029,
+          1.0922254531049447,
+          0.8684216982067462,
+          1.1378255361739111
+        ],
+        "ratio_geometric_mean": 0.9724308560954955,
+        "median": 1.0094354032599648,
+        "log_ratio_variance": 0.03469774617828133,
+        "interval99": [
+          0.8225083141485591,
+          1.1087437652454373
+        ]
+      }
+    ],
+    "blocks": [
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 3091.5865,
+          "candidate_ns": 3310.0615,
+          "ratio": 0.9339966946233477
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 3099.857,
+          "candidate_ns": 3283.592,
+          "ratio": 0.9440445097929341
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 27985.555,
+          "candidate_ns": 35337.922000000006,
+          "ratio": 0.7919411616789463
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 30983.150999999998,
+          "candidate_ns": 33329.095499999996,
+          "ratio": 0.9296127163126885
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 606364.796,
+          "candidate_ns": 466135.1865,
+          "ratio": 1.3008346367347232
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 564070.3744999999,
+          "candidate_ns": 494477.4705,
+          "ratio": 1.1407402928380737
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 29933566.5,
+          "candidate_ns": 24540324.5,
+          "ratio": 1.219770606537823
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 30561821.0,
+          "candidate_ns": 24707238.125,
+          "ratio": 1.236958208172853
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 3223.429,
+          "candidate_ns": 3077.0235000000002,
+          "ratio": 1.047580234600093
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 3197.1135000000004,
+          "candidate_ns": 3171.4089999999997,
+          "ratio": 1.0081050725403127
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 28187.641499999998,
+          "candidate_ns": 29102.916,
+          "ratio": 0.9685504194837382
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 27966.6025,
+          "candidate_ns": 28249.62,
+          "ratio": 0.9899815466544329
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 458186.8195,
+          "candidate_ns": 429848.2925,
+          "ratio": 1.0659268106782116
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 609377.382,
+          "candidate_ns": 437500.64300000004,
+          "ratio": 1.392860540321537
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 26344906.625,
+          "candidate_ns": 23758514.75,
+          "ratio": 1.1088616818944879
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 24964469.25,
+          "candidate_ns": 24056451.75,
+          "ratio": 1.0377452797044353
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 4367.436,
+          "candidate_ns": 3210.8385,
+          "ratio": 1.3602166536871911
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 3800.6205,
+          "candidate_ns": 3041.2625,
+          "ratio": 1.2496851225436805
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 37891.0985,
+          "candidate_ns": 28087.605,
+          "ratio": 1.3490327316978432
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 36382.774999999994,
+          "candidate_ns": 27191.042,
+          "ratio": 1.338042690677319
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 395766.988,
+          "candidate_ns": 411602.169,
+          "ratio": 0.9615279456897129
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 389884.8765,
+          "candidate_ns": 421921.337,
+          "ratio": 0.924070063088561
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 25257306.0,
+          "candidate_ns": 26590744.5,
+          "ratio": 0.9498532844764839
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 24750796.625,
+          "candidate_ns": 25894032.75,
+          "ratio": 0.9558494369711493
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 5851.5365,
+          "candidate_ns": 2687.549,
+          "ratio": 2.177276209661666
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 6556.9025,
+          "candidate_ns": 2761.5685000000003,
+          "ratio": 2.3743399810651082
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 33495.0155,
+          "candidate_ns": 27924.35,
+          "ratio": 1.1994913220898606
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 32554.447999999997,
+          "candidate_ns": 29132.5855,
+          "ratio": 1.1174582496290963
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 388089.47250000003,
+          "candidate_ns": 530942.7409999999,
+          "ratio": 0.7309441160624137
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 394078.49,
+          "candidate_ns": 528878.1765000001,
+          "ratio": 0.7451214807310166
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 33214081.0,
+          "candidate_ns": 45330906.75,
+          "ratio": 0.7327027712720527
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 29638348.75,
+          "candidate_ns": 45131073.125,
+          "ratio": 0.6567171285271759
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 2942.8395,
+          "candidate_ns": 5505.8865000000005,
+          "ratio": 0.5344896775478389
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 2942.6075,
+          "candidate_ns": 5261.1425,
+          "ratio": 0.5593095986280546
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 32070.058,
+          "candidate_ns": 30085.7955,
+          "ratio": 1.065953466312699
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 30453.751,
+          "candidate_ns": 30013.097,
+          "ratio": 1.0146820569699955
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 445983.657,
+          "candidate_ns": 431436.08050000004,
+          "ratio": 1.0337189612958204
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 424683.24100000004,
+          "candidate_ns": 414695.61,
+          "ratio": 1.024084245791751
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 26724588.75,
+          "candidate_ns": 26777580.125,
+          "ratio": 0.9980210543763615
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 25459659.75,
+          "candidate_ns": 25221683.0,
+          "ratio": 1.0094354032599648
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 2737.7929999999997,
+          "candidate_ns": 2866.8535,
+          "ratio": 0.9549818293819338
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 2999.2105,
+          "candidate_ns": 3395.577,
+          "ratio": 0.8832697653447411
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 39792.5625,
+          "candidate_ns": 34218.17,
+          "ratio": 1.162907382247502
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 47215.932,
+          "candidate_ns": 34393.6285,
+          "ratio": 1.3728104320252223
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 404489.8295,
+          "candidate_ns": 367634.151,
+          "ratio": 1.1002509652592094
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 396971.72750000004,
+          "candidate_ns": 362411.92949999997,
+          "ratio": 1.0953605419327128
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 28743906.5,
+          "candidate_ns": 33888992.75,
+          "ratio": 0.8481782480832216
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 29382287.375,
+          "candidate_ns": 33171706.75,
+          "ratio": 0.8857635091387029
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 4728.5985,
+          "candidate_ns": 2888.6310000000003,
+          "ratio": 1.6369686886279347
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 4962.7305,
+          "candidate_ns": 2778.774,
+          "ratio": 1.7859424695927053
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 33550.075,
+          "candidate_ns": 35672.811,
+          "ratio": 0.9404942884932728
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 34650.796,
+          "candidate_ns": 41731.1905,
+          "ratio": 0.8303332731425432
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 392150.406,
+          "candidate_ns": 428831.7805,
+          "ratio": 0.914462089406641
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 391754.39,
+          "candidate_ns": 449548.2785,
+          "ratio": 0.8714400849385079
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 26471243.0,
+          "candidate_ns": 23284003.25,
+          "ratio": 1.1368853850336067
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 24975812.125,
+          "candidate_ns": 22866901.75,
+          "ratio": 1.0922254531049447
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 3012.6545,
+          "candidate_ns": 2951.175,
+          "ratio": 1.0208322108990486
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 3088.1165,
+          "candidate_ns": 3163.1435,
+          "ratio": 0.9762808737573873
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 33564.417,
+          "candidate_ns": 28736.796000000002,
+          "ratio": 1.1679944068921253
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 32237.1765,
+          "candidate_ns": 29264.145,
+          "ratio": 1.101592973244221
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 468070.502,
+          "candidate_ns": 408044.0235,
+          "ratio": 1.1471078487686757
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 413343.52,
+          "candidate_ns": 379441.2685,
+          "ratio": 1.0893478235354361
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 25117167.375,
+          "candidate_ns": 31220583.5,
+          "ratio": 0.8045066606458524
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 25240025.125,
+          "candidate_ns": 29064249.75,
+          "ratio": 0.8684216982067462
+        }
+      ],
+      [
+        {
+          "message_bytes": 16,
+          "operation": "encrypt",
+          "baseline_ns": 3546.4215,
+          "candidate_ns": 2739.7934999999998,
+          "ratio": 1.2944119693692244
+        },
+        {
+          "message_bytes": 16,
+          "operation": "decrypt",
+          "baseline_ns": 3546.5855,
+          "candidate_ns": 2763.8590000000004,
+          "ratio": 1.2832005901892969
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "encrypt",
+          "baseline_ns": 30714.074,
+          "candidate_ns": 27945.803,
+          "ratio": 1.0990585598846454
+        },
+        {
+          "message_bytes": 1024,
+          "operation": "decrypt",
+          "baseline_ns": 32267.225,
+          "candidate_ns": 26193.1315,
+          "ratio": 1.231896422922933
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "encrypt",
+          "baseline_ns": 484731.796,
+          "candidate_ns": 409834.6605,
+          "ratio": 1.1827496371552009
+        },
+        {
+          "message_bytes": 16384,
+          "operation": "decrypt",
+          "baseline_ns": 497540.971,
+          "candidate_ns": 363990.13300000003,
+          "ratio": 1.3669078524169773
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "encrypt",
+          "baseline_ns": 30140224.625,
+          "candidate_ns": 25441067.5,
+          "ratio": 1.1847075451924334
+        },
+        {
+          "message_bytes": 1048576,
+          "operation": "decrypt",
+          "baseline_ns": 29577243.875,
+          "candidate_ns": 25994533.375,
+          "ratio": 1.1378255361739111
+        }
+      ]
+    ],
+    "geometric_ratio": 1.0582414292641298,
+    "geometric_interval99": [
+      0.9787472320604338,
+      1.1296973307394869
+    ],
+    "object_text_bytes": {
+      "baseline": 4905,
+      "candidate": 3993
+    },
+    "performance_gate_passed": false,
+    "raw_invocations": [
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3001.293,
+            2737.831,
+            3213.845,
+            2534.646,
+            2957.98
+          ],
+          "decrypt_ns": [
+            2731.588,
+            2704.894,
+            2998.57,
+            3098.341,
+            3631.188
+          ],
+          "failure_ns": [
+            2581.864,
+            2953.319,
+            2717.606,
+            3036.741,
+            2667.991
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2828327
+        }
+      },
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            40572.848,
+            31497.157,
+            26874.787,
+            27652.681,
+            25737.843
+          ],
+          "decrypt_ns": [
+            33507.192,
+            27689.261,
+            31357.279,
+            32202.73,
+            30609.023
+          ],
+          "failure_ns": [
+            32559.085,
+            31828.128,
+            39359.012,
+            35200.492,
+            25550.413
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5290187
+        }
+      },
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            676735.839,
+            667502.592,
+            688786.435,
+            668153.275,
+            731326.408
+          ],
+          "decrypt_ns": [
+            672114.247,
+            668345.957,
+            660606.0,
+            655111.894,
+            889870.522
+          ],
+          "failure_ns": [
+            684678.282,
+            686821.871,
+            689200.733,
+            691492.149,
+            680436.851
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 656709
+        }
+      },
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            72556037.25,
+            31872037.25,
+            31347071.5,
+            31454131.25,
+            35902900.5
+          ],
+          "decrypt_ns": [
+            56671828.0,
+            55030315.25,
+            34541620.25,
+            31300263.0,
+            31429953.5
+          ],
+          "failure_ns": [
+            44091383.75,
+            31235475.5,
+            32191006.5,
+            33768426.5,
+            31882620.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10100
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            4100.105,
+            3313.208,
+            3487.014,
+            3484.492,
+            3306.915
+          ],
+          "decrypt_ns": [
+            3396.762,
+            3407.574,
+            4340.179,
+            3505.339,
+            3170.422
+          ],
+          "failure_ns": [
+            3261.906,
+            3430.349,
+            3981.418,
+            3401.378,
+            4072.49
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2845819
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            36282.195,
+            30654.171,
+            34863.677,
+            39448.443,
+            37415.426
+          ],
+          "decrypt_ns": [
+            30780.056,
+            31660.802,
+            30064.114,
+            34085.511,
+            29087.953
+          ],
+          "failure_ns": [
+            33149.619,
+            30736.431,
+            34406.656,
+            32675.465,
+            25034.671
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5308865
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            527646.816,
+            477970.157,
+            535031.341,
+            535720.329,
+            472411.204
+          ],
+          "decrypt_ns": [
+            521868.69,
+            518854.639,
+            514531.643,
+            558065.349,
+            518497.271
+          ],
+          "failure_ns": [
+            503060.769,
+            479799.255,
+            531622.553,
+            490476.318,
+            490342.706
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 657560
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            24113467.0,
+            26323198.25,
+            26482487.0,
+            26871474.5,
+            25380075.25
+          ],
+          "decrypt_ns": [
+            24002912.0,
+            28651161.75,
+            26805713.0,
+            26298868.25,
+            27272814.0
+          ],
+          "failure_ns": [
+            24829508.0,
+            26034707.25,
+            26036158.25,
+            26386965.75,
+            26921616.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10646
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3802.001,
+            2749.954,
+            2907.158,
+            2532.54,
+            2928.299
+          ],
+          "decrypt_ns": [
+            3585.968,
+            3050.719,
+            2928.069,
+            2705.737,
+            2653.522
+          ],
+          "failure_ns": [
+            2581.034,
+            4710.262,
+            2690.943,
+            2644.67,
+            3388.114
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2859974
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            32567.071,
+            32147.458,
+            35812.167,
+            32218.272,
+            37765.025
+          ],
+          "decrypt_ns": [
+            33625.695,
+            33032.496,
+            36476.13,
+            50768.015,
+            39731.127
+          ],
+          "failure_ns": [
+            34791.332,
+            33661.776,
+            33157.877,
+            33401.065,
+            33078.798
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5304832
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            408720.31,
+            459859.169,
+            430369.471,
+            424299.882,
+            426534.133
+          ],
+          "decrypt_ns": [
+            403005.973,
+            397390.0,
+            413228.529,
+            474423.298,
+            413783.471
+          ],
+          "failure_ns": [
+            469016.537,
+            662305.765,
+            407765.827,
+            401598.475,
+            510583.796
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 657350
+        }
+      },
+      {
+        "block": 0,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            23908815.5,
+            24967182.0,
+            22602729.25,
+            22777156.75,
+            22805529.0
+          ],
+          "decrypt_ns": [
+            22590364.0,
+            22472268.0,
+            22613223.25,
+            24368995.75,
+            25045480.5
+          ],
+          "failure_ns": [
+            33598931.5,
+            23769603.25,
+            23670997.5,
+            23583932.25,
+            23113851.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10424
+        }
+      },
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3075.432,
+            3146.234,
+            5167.255,
+            3107.741,
+            3171.774
+          ],
+          "decrypt_ns": [
+            3226.505,
+            3703.767,
+            4709.575,
+            3101.373,
+            2813.711
+          ],
+          "failure_ns": [
+            3059.46,
+            3007.326,
+            2943.016,
+            3177.902,
+            2781.018
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2837816
+        }
+      },
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            31162.891,
+            28318.429,
+            25505.449,
+            25532.012,
+            33690.335
+          ],
+          "decrypt_ns": [
+            47736.341,
+            26784.239,
+            28435.404,
+            25960.655,
+            37519.181
+          ],
+          "failure_ns": [
+            24488.895,
+            26021.901,
+            26339.744,
+            25538.93,
+            24797.401
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5297517
+        }
+      },
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            545227.0,
+            420326.694,
+            431490.192,
+            455507.733,
+            440128.29
+          ],
+          "decrypt_ns": [
+            473028.855,
+            422876.18,
+            445331.671,
+            426773.753,
+            418803.063
+          ],
+          "failure_ns": [
+            420026.776,
+            441053.275,
+            455584.271,
+            438295.447,
+            436565.906
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 662116
+        }
+      },
+      {
+        "block": 0,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            26546412.25,
+            28520061.5,
+            27473738.75,
+            27155648.25,
+            27790084.75
+          ],
+          "decrypt_ns": [
+            29823379.0,
+            27596349.0,
+            26320307.25,
+            29094356.75,
+            27210386.25
+          ],
+          "failure_ns": [
+            25907825.25,
+            29006836.75,
+            27998978.25,
+            26529141.25,
+            32137937.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9606
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3983.79,
+            3701.553,
+            3047.478,
+            2900.913,
+            3022.724
+          ],
+          "decrypt_ns": [
+            2835.531,
+            3288.401,
+            3044.102,
+            3173.188,
+            3221.039
+          ],
+          "failure_ns": [
+            3322.626,
+            2905.894,
+            3702.867,
+            3108.503,
+            3240.717
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2852188
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            29067.57,
+            27307.713,
+            31797.234,
+            25117.807,
+            31527.524
+          ],
+          "decrypt_ns": [
+            29365.446,
+            24343.478,
+            32672.099,
+            29004.767,
+            25144.986
+          ],
+          "failure_ns": [
+            25566.094,
+            26756.811,
+            25304.772,
+            25389.984,
+            27423.232
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5304044
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            438276.82,
+            423977.996,
+            1063661.871,
+            954928.573,
+            874749.388
+          ],
+          "decrypt_ns": [
+            423107.961,
+            621666.882,
+            1264396.294,
+            648280.49,
+            629715.549
+          ],
+          "failure_ns": [
+            432401.047,
+            646055.169,
+            1028825.871,
+            761564.471,
+            423995.439
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 667541
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            24885929.75,
+            24493910.0,
+            23971021.5,
+            23849679.25,
+            23689613.25
+          ],
+          "decrypt_ns": [
+            24901871.25,
+            24442409.0,
+            23968748.25,
+            24944087.0,
+            24363447.75
+          ],
+          "failure_ns": [
+            26030794.0,
+            24441264.25,
+            26132591.0,
+            23604880.0,
+            23573098.25
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10504
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2902.737,
+            3195.846,
+            3826.456,
+            3396.994,
+            2528.161
+          ],
+          "decrypt_ns": [
+            4449.087,
+            3897.454,
+            3596.339,
+            3043.461,
+            2982.999
+          ],
+          "failure_ns": [
+            3557.577,
+            3159.024,
+            3305.566,
+            2716.522,
+            2701.989
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2819138
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            35456.486,
+            48127.762,
+            29254.543,
+            38111.189,
+            31129.093
+          ],
+          "decrypt_ns": [
+            27320.533,
+            29178.707,
+            27264.165,
+            29520.056,
+            29967.986
+          ],
+          "failure_ns": [
+            30359.253,
+            26626.142,
+            28634.842,
+            26759.21,
+            28128.231
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5293186
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            416250.765,
+            404144.0,
+            406055.196,
+            580908.322,
+            412840.847
+          ],
+          "decrypt_ns": [
+            419826.141,
+            415718.392,
+            457680.357,
+            419350.847,
+            379498.514
+          ],
+          "failure_ns": [
+            515221.867,
+            436636.51,
+            445010.412,
+            407733.702,
+            418010.592
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 657086
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            23506593.0,
+            23009604.25,
+            24010436.5,
+            28934155.5,
+            22132086.75
+          ],
+          "decrypt_ns": [
+            24985863.5,
+            24333113.0,
+            23779790.5,
+            22434840.5,
+            24853238.25
+          ],
+          "failure_ns": [
+            22276300.75,
+            29991793.5,
+            29074576.25,
+            24392333.75,
+            23036810.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10775
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3259.849,
+            2621.839,
+            3228.005,
+            2958.201,
+            2722.893
+          ],
+          "decrypt_ns": [
+            3298.095,
+            3295.02,
+            3047.798,
+            2961.55,
+            2554.609
+          ],
+          "failure_ns": [
+            2952.668,
+            6696.672,
+            3044.499,
+            2721.856,
+            2434.679
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2827507
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            27308.226,
+            25071.918,
+            28951.289,
+            28496.352,
+            24210.204
+          ],
+          "decrypt_ns": [
+            25608.244,
+            24449.121,
+            34021.318,
+            24402.43,
+            32498.307
+          ],
+          "failure_ns": [
+            29785.312,
+            25827.25,
+            28851.271,
+            24151.435,
+            33775.593
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5306750
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            501607.902,
+            578405.275,
+            406906.078,
+            443445.82,
+            454627.706
+          ],
+          "decrypt_ns": [
+            431399.906,
+            443792.502,
+            551863.592,
+            443601.38,
+            473249.29
+          ],
+          "failure_ns": [
+            426345.831,
+            447942.149,
+            411665.576,
+            407240.494,
+            425772.263
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 654275
+        }
+      },
+      {
+        "block": 1,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            24782398.0,
+            24433984.5,
+            23367887.75,
+            22332598.75,
+            27490316.25
+          ],
+          "decrypt_ns": [
+            30173854.5,
+            22847159.25,
+            23074943.0,
+            22821251.25,
+            27918149.5
+          ],
+          "failure_ns": [
+            26545904.0,
+            23086095.25,
+            23127898.75,
+            24535988.0,
+            25374154.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9861
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3758.381,
+            3308.077,
+            3347.771,
+            2936.532,
+            3138.781
+          ],
+          "decrypt_ns": [
+            5087.637,
+            3386.63,
+            3132.637,
+            2707.435,
+            3278.791
+          ],
+          "failure_ns": [
+            4022.602,
+            3018.013,
+            2894.573,
+            2826.612,
+            2949.66
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2832851
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            32498.392,
+            29431.337,
+            24427.115,
+            26143.144,
+            26864.071
+          ],
+          "decrypt_ns": [
+            26928.438,
+            24956.818,
+            26663.123,
+            29106.764,
+            31753.589
+          ],
+          "failure_ns": [
+            24329.028,
+            29976.319,
+            26515.064,
+            25447.551,
+            27496.278
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5294256
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            445045.216,
+            433000.518,
+            470721.686,
+            809351.608,
+            445651.953
+          ],
+          "decrypt_ns": [
+            425171.882,
+            433151.251,
+            453040.431,
+            901922.933,
+            597087.882
+          ],
+          "failure_ns": [
+            426019.447,
+            446124.635,
+            469910.475,
+            600940.933,
+            430242.686
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 656563
+        }
+      },
+      {
+        "block": 1,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            29424336.25,
+            27803883.5,
+            29236581.0,
+            37511072.25,
+            31528092.25
+          ],
+          "decrypt_ns": [
+            28718204.25,
+            28126968.25,
+            27696262.0,
+            24984851.5,
+            30767638.25
+          ],
+          "failure_ns": [
+            28752504.75,
+            27973517.5,
+            33366264.25,
+            88780622.25,
+            52473679.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9733
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            6225.177,
+            3872.803,
+            2914.194,
+            8619.575,
+            3541.53
+          ],
+          "decrypt_ns": [
+            7640.358,
+            3211.561,
+            3732.345,
+            3703.012,
+            2813.05
+          ],
+          "failure_ns": [
+            4234.316,
+            3768.807,
+            4729.809,
+            4769.625,
+            3348.978
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2840441
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            156241.944,
+            26247.306,
+            42829.421,
+            33084.852,
+            31799.017
+          ],
+          "decrypt_ns": [
+            27240.679,
+            33513.742,
+            60030.265,
+            34603.816,
+            76983.749
+          ],
+          "failure_ns": [
+            32453.851,
+            31969.905,
+            28052.964,
+            26437.943,
+            100181.918
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5301962
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            550298.71,
+            428988.227,
+            411238.404,
+            379335.353,
+            379334.047
+          ],
+          "decrypt_ns": [
+            842158.898,
+            375411.275,
+            394548.847,
+            623821.722,
+            372049.42
+          ],
+          "failure_ns": [
+            470968.773,
+            381003.655,
+            388475.541,
+            521045.106,
+            379405.976
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 658773
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            26363439.25,
+            25090595.0,
+            51882749.75,
+            26303570.75,
+            25424017.0
+          ],
+          "decrypt_ns": [
+            24448083.25,
+            27597883.0,
+            26177994.75,
+            23966337.0,
+            24895922.25
+          ],
+          "failure_ns": [
+            27994571.0,
+            26349471.75,
+            25370760.25,
+            28994536.25,
+            25747630.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10794
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2479.779,
+            2932.699,
+            4637.424,
+            2859.408,
+            2885.829
+          ],
+          "decrypt_ns": [
+            2789.913,
+            3037.062,
+            3877.235,
+            3670.61,
+            2735.442
+          ],
+          "failure_ns": [
+            2907.392,
+            3001.502,
+            2996.997,
+            3721.901,
+            2487.342
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2823255
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            28275.45,
+            25957.603,
+            28949.436,
+            27899.76,
+            26036.422
+          ],
+          "decrypt_ns": [
+            36809.594,
+            26426.091,
+            25302.398,
+            22364.376,
+            25344.061
+          ],
+          "failure_ns": [
+            34689.679,
+            25382.502,
+            23265.436,
+            29217.503,
+            25961.644
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5310044
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            538022.714,
+            413084.118,
+            431553.392,
+            413599.29,
+            410120.22
+          ],
+          "decrypt_ns": [
+            424489.992,
+            434162.318,
+            457287.78,
+            419352.682,
+            397493.871
+          ],
+          "failure_ns": [
+            432890.016,
+            472485.0,
+            419191.314,
+            485798.514,
+            428219.914
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 658269
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            25742479.0,
+            27715709.75,
+            25833743.25,
+            25951904.25,
+            27368308.25
+          ],
+          "decrypt_ns": [
+            26263812.5,
+            26637414.75,
+            27814940.75,
+            25524253.0,
+            24539172.5
+          ],
+          "failure_ns": [
+            30828664.0,
+            27411165.5,
+            26549484.25,
+            29329760.0,
+            24942422.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9659
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3479.365,
+            3598.624,
+            3045.328,
+            3376.349,
+            3853.872
+          ],
+          "decrypt_ns": [
+            6800.259,
+            2823.841,
+            3045.463,
+            5800.174,
+            2838.765
+          ],
+          "failure_ns": [
+            4328.356,
+            2736.46,
+            3131.643,
+            6468.526,
+            2548.95
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2830188
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            26478.874,
+            29279.179,
+            29779.625,
+            29969.646,
+            26393.93
+          ],
+          "decrypt_ns": [
+            31349.526,
+            29028.311,
+            27343.2,
+            27038.884,
+            30005.171
+          ],
+          "failure_ns": [
+            26399.945,
+            27285.137,
+            33255.806,
+            29780.978,
+            28556.745
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5274519
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            398363.835,
+            401600.498,
+            431592.537,
+            396529.322,
+            359729.89
+          ],
+          "decrypt_ns": [
+            433665.345,
+            394616.298,
+            454856.388,
+            378695.051,
+            371239.4
+          ],
+          "failure_ns": [
+            409908.769,
+            426619.643,
+            413665.024,
+            354264.353,
+            351637.906
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 650413
+        }
+      },
+      {
+        "block": 2,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            30016118.5,
+            27229584.75,
+            27380774.5,
+            22765760.75,
+            24350525.75
+          ],
+          "decrypt_ns": [
+            30052864.0,
+            27097960.0,
+            23735186.75,
+            23637567.0,
+            23856966.75
+          ],
+          "failure_ns": [
+            27192343.0,
+            26701055.75,
+            23933438.0,
+            23692514.5,
+            24152998.25
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10266
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            4826.932,
+            4631.747,
+            3881.674,
+            4619.535,
+            4115.337
+          ],
+          "decrypt_ns": [
+            3786.328,
+            3814.913,
+            5794.221,
+            4538.664,
+            4474.26
+          ],
+          "failure_ns": [
+            4774.65,
+            4862.832,
+            3610.524,
+            3397.69,
+            3900.712
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2809063
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            44257.839,
+            40907.679,
+            37627.23,
+            38154.967,
+            34378.438
+          ],
+          "decrypt_ns": [
+            38965.481,
+            36995.039,
+            46037.875,
+            35770.511,
+            28888.181
+          ],
+          "failure_ns": [
+            42726.845,
+            38993.248,
+            39976.677,
+            33953.711,
+            28874.569
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5305047
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            395451.745,
+            393170.992,
+            557303.898,
+            388243.31,
+            396082.231
+          ],
+          "decrypt_ns": [
+            394673.651,
+            377670.69,
+            415342.675,
+            385220.906,
+            373857.647
+          ],
+          "failure_ns": [
+            402142.271,
+            428020.063,
+            381335.306,
+            375165.063,
+            455634.122
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 655815
+        }
+      },
+      {
+        "block": 2,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            24972695.0,
+            32786150.75,
+            24693201.75,
+            24373668.75,
+            24812133.5
+          ],
+          "decrypt_ns": [
+            23916683.75,
+            33272469.5,
+            24117396.5,
+            26473397.5,
+            24605671.0
+          ],
+          "failure_ns": [
+            24762572.5,
+            26906481.0,
+            25795557.25,
+            24368076.5,
+            24775107.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10823
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            4864.81,
+            4728.564,
+            4334.232,
+            4090.642,
+            4131.4
+          ],
+          "decrypt_ns": [
+            5040.873,
+            4704.216,
+            3002.271,
+            2933.414,
+            6413.779
+          ],
+          "failure_ns": [
+            3883.521,
+            3828.12,
+            39769.553,
+            5596.515,
+            4923.302
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2841188
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            34159.47,
+            30921.181,
+            32861.404,
+            61856.438,
+            60355.582
+          ],
+          "decrypt_ns": [
+            30603.283,
+            27673.231,
+            34880.644,
+            57107.604,
+            51756.041
+          ],
+          "failure_ns": [
+            28649.601,
+            33872.896,
+            50475.591,
+            58383.736,
+            38075.882
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5295229
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            612631.169,
+            391941.549,
+            381763.812,
+            376823.812,
+            507047.271
+          ],
+          "decrypt_ns": [
+            578518.929,
+            370083.322,
+            373401.596,
+            398252.396,
+            441245.973
+          ],
+          "failure_ns": [
+            590427.008,
+            379893.627,
+            378275.788,
+            388431.561,
+            398341.553
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 660237
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            33743877.5,
+            28802155.0,
+            32684284.5,
+            34593317.5,
+            29809689.75
+          ],
+          "decrypt_ns": [
+            27118587.5,
+            31406270.5,
+            36156639.0,
+            27651723.0,
+            29593791.25
+          ],
+          "failure_ns": [
+            29878333.25,
+            55042648.75,
+            36702878.75,
+            26970560.25,
+            49243200.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10345
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2860.576,
+            3245.883,
+            2733.154,
+            2617.14,
+            2706.524
+          ],
+          "decrypt_ns": [
+            2791.164,
+            2465.735,
+            2602.316,
+            2796.435,
+            2674.566
+          ],
+          "failure_ns": [
+            2756.133,
+            2660.498,
+            2468.399,
+            2580.455,
+            2851.285
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2829651
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            64004.958,
+            67912.408,
+            57182.663,
+            26421.872,
+            24898.828
+          ],
+          "decrypt_ns": [
+            43766.581,
+            66488.373,
+            61402.261,
+            26492.796,
+            24091.479
+          ],
+          "failure_ns": [
+            36179.385,
+            65734.124,
+            55142.661,
+            23323.348,
+            27027.94
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5296929
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            940753.945,
+            977774.627,
+            894068.522,
+            357402.871,
+            355647.439
+          ],
+          "decrypt_ns": [
+            782135.251,
+            816030.651,
+            933424.227,
+            425980.196,
+            364684.549
+          ],
+          "failure_ns": [
+            899232.035,
+            918995.965,
+            741564.627,
+            362551.039,
+            354329.651
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 660350
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            50940759.5,
+            49431833.5,
+            49789806.5,
+            48709707.25,
+            48114619.5
+          ],
+          "decrypt_ns": [
+            58001313.0,
+            47308528.0,
+            60866515.0,
+            42095221.0,
+            42953618.25
+          ],
+          "failure_ns": [
+            44858897.5,
+            46448426.0,
+            45132788.5,
+            36296681.5,
+            74373717.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10933
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2604.743,
+            3227.356,
+            2470.995,
+            2668.574,
+            2451.338
+          ],
+          "decrypt_ns": [
+            4342.609,
+            2978.844,
+            3207.465,
+            2640.523,
+            2731.973
+          ],
+          "failure_ns": [
+            3775.367,
+            2724.33,
+            2971.584,
+            2611.671,
+            2583.042
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2830140
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            26221.441,
+            29426.828,
+            44008.076,
+            26008.71,
+            24888.534
+          ],
+          "decrypt_ns": [
+            28967.135,
+            32438.286,
+            29298.036,
+            23943.784,
+            28671.782
+          ],
+          "failure_ns": [
+            32878.378,
+            44214.96,
+            26492.075,
+            25377.946,
+            23472.18
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5304333
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            729110.161,
+            454514.224,
+            529249.929,
+            532635.553,
+            524241.882
+          ],
+          "decrypt_ns": [
+            413019.012,
+            592163.722,
+            532864.671,
+            524891.682,
+            502861.275
+          ],
+          "failure_ns": [
+            453219.353,
+            513919.875,
+            557795.133,
+            525048.118,
+            549612.306
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 653906
+        }
+      },
+      {
+        "block": 3,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            33190578.0,
+            32294396.75,
+            39342899.5,
+            24475174.0,
+            42547194.0
+          ],
+          "decrypt_ns": [
+            33440811.75,
+            37614306.0,
+            49773413.75,
+            23756213.75,
+            51821402.25
+          ],
+          "failure_ns": [
+            33969773.25,
+            35009785.5,
+            29505100.5,
+            49744217.0,
+            58693300.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10440
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            6838.263,
+            7656.042,
+            7231.863,
+            8359.783,
+            8018.037
+          ],
+          "decrypt_ns": [
+            6700.026,
+            8669.386,
+            7259.927,
+            11037.597,
+            7149.394
+          ],
+          "failure_ns": [
+            9354.293,
+            10416.91,
+            10173.853,
+            7704.976,
+            6310.282
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2843306
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            39094.55,
+            34128.627,
+            28088.24,
+            27784.355,
+            25875.578
+          ],
+          "decrypt_ns": [
+            35327.813,
+            34505.613,
+            30080.754,
+            26592.87,
+            29831.772
+          ],
+          "failure_ns": [
+            33589.004,
+            32551.534,
+            27601.361,
+            27650.729,
+            26129.65
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5305222
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            384237.396,
+            493460.914,
+            458497.706,
+            378668.933,
+            367322.525
+          ],
+          "decrypt_ns": [
+            452628.62,
+            478744.765,
+            382973.643,
+            367780.945,
+            389904.584
+          ],
+          "failure_ns": [
+            563460.886,
+            489295.318,
+            375002.294,
+            360256.639,
+            385048.176
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 659804
+        }
+      },
+      {
+        "block": 3,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            30141261.5,
+            54690682.0,
+            38763197.25,
+            27445812.25,
+            64374071.25
+          ],
+          "decrypt_ns": [
+            29505041.0,
+            57211429.0,
+            27947156.0,
+            29682906.25,
+            70140443.0
+          ],
+          "failure_ns": [
+            34710629.75,
+            48208697.5,
+            28902487.0,
+            44083662.5,
+            58060992.25
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10248
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2924.57,
+            2950.209,
+            2593.894,
+            3786.121,
+            3056.917
+          ],
+          "decrypt_ns": [
+            3042.039,
+            2912.307,
+            2764.691,
+            3043.391,
+            2774.86
+          ],
+          "failure_ns": [
+            2919.966,
+            2631.793,
+            3258.871,
+            3185.709,
+            2926.437
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2835289
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            25917.031,
+            26335.998,
+            34961.36,
+            27033.545,
+            27436.702
+          ],
+          "decrypt_ns": [
+            27372.402,
+            30045.549,
+            27402.484,
+            39559.331,
+            25827.364
+          ],
+          "failure_ns": [
+            27464.003,
+            24877.813,
+            29230.656,
+            41191.859,
+            29005.126
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5284277
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            456550.251,
+            485164.251,
+            428471.396,
+            464159.447,
+            454870.357
+          ],
+          "decrypt_ns": [
+            436514.365,
+            440709.847,
+            429619.478,
+            419747.004,
+            474256.729
+          ],
+          "failure_ns": [
+            642104.78,
+            530754.722,
+            495026.255,
+            434175.941,
+            424662.969
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 660591
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            41128029.75,
+            28159186.25,
+            23923609.5,
+            44693680.0,
+            54716963.0
+          ],
+          "decrypt_ns": [
+            24893729.0,
+            25080418.25,
+            59105886.75,
+            49900143.5,
+            66011220.0
+          ],
+          "failure_ns": [
+            25017790.5,
+            29139926.75,
+            49284569.5,
+            45611058.75,
+            32836261.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10309
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3454.359,
+            5265.871,
+            3567.992,
+            2890.524,
+            5089.467
+          ],
+          "decrypt_ns": [
+            4660.72,
+            4192.422,
+            2796.614,
+            2876.454,
+            2821.228
+          ],
+          "failure_ns": [
+            2931.404,
+            3602.461,
+            5364.754,
+            3845.887,
+            2627.995
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2831365
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            24728.799,
+            31054.996,
+            27327.861,
+            29116.595,
+            27613.744
+          ],
+          "decrypt_ns": [
+            28054.875,
+            25897.98,
+            34048.266,
+            29905.503,
+            27161.063
+          ],
+          "failure_ns": [
+            24447.026,
+            28787.201,
+            30361.046,
+            27230.272,
+            34576.486
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5302678
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            545393.357,
+            417755.314,
+            445881.318,
+            395673.459,
+            379350.945
+          ],
+          "decrypt_ns": [
+            421098.216,
+            408293.004,
+            376788.498,
+            371253.106,
+            391687.176
+          ],
+          "failure_ns": [
+            425141.945,
+            465978.024,
+            355997.322,
+            368795.294,
+            372709.835
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 655828
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            27235703.25,
+            31256833.0,
+            23106960.25,
+            24618954.5,
+            23897751.75
+          ],
+          "decrypt_ns": [
+            34364371.25,
+            23918502.5,
+            27085643.0,
+            23639413.25,
+            23234378.0
+          ],
+          "failure_ns": [
+            29264259.75,
+            22954611.25,
+            24274829.0,
+            22741433.75,
+            24200966.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10060
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            7245.581,
+            8176.333,
+            5745.902,
+            5784.757,
+            7663.563
+          ],
+          "decrypt_ns": [
+            10078.848,
+            6999.521,
+            5861.565,
+            5866.012,
+            8174.822
+          ],
+          "failure_ns": [
+            5148.717,
+            6024.343,
+            8538.834,
+            6537.074,
+            7252.804
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2817165
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            62921.192,
+            72759.926,
+            31801.775,
+            35330.33,
+            27850.721
+          ],
+          "decrypt_ns": [
+            73356.488,
+            59374.941,
+            30789.96,
+            30120.691,
+            24181.508
+          ],
+          "failure_ns": [
+            62958.452,
+            35274.593,
+            24190.74,
+            24480.383,
+            33292.691
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5285594
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            454032.816,
+            464095.804,
+            422585.902,
+            440286.259,
+            367751.62
+          ],
+          "decrypt_ns": [
+            529564.271,
+            535668.161,
+            584321.533,
+            461683.373,
+            370915.22
+          ],
+          "failure_ns": [
+            472673.141,
+            484693.114,
+            509748.016,
+            499005.165,
+            371785.682
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 659951
+        }
+      },
+      {
+        "block": 4,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            27857909.5,
+            26319457.0,
+            27719200.0,
+            27800282.75,
+            23270915.75
+          ],
+          "decrypt_ns": [
+            25780920.5,
+            29168629.75,
+            27822646.5,
+            23778418.0,
+            24662445.5
+          ],
+          "failure_ns": [
+            27004821.0,
+            26568684.0,
+            28694376.25,
+            23656114.0,
+            23322444.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10141
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3750.46,
+            2935.47,
+            3120.195,
+            2878.48,
+            2863.506
+          ],
+          "decrypt_ns": [
+            3224.742,
+            2947.281,
+            4473.104,
+            2846.056,
+            2937.934
+          ],
+          "failure_ns": [
+            2976.128,
+            2986.809,
+            3572.383,
+            2751.141,
+            3136.718
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2829461
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            32658.824,
+            33083.566,
+            31481.292,
+            35690.561,
+            38739.637
+          ],
+          "decrypt_ns": [
+            30267.458,
+            31695.019,
+            30640.044,
+            31842.151,
+            33927.743
+          ],
+          "failure_ns": [
+            40336.883,
+            30149.481,
+            31614.493,
+            36146.898,
+            34386.393
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5290225
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            437096.957,
+            380466.373,
+            380300.561,
+            404522.016,
+            478551.051
+          ],
+          "decrypt_ns": [
+            374578.757,
+            470269.725,
+            398566.11,
+            381730.796,
+            414279.4
+          ],
+          "failure_ns": [
+            405814.247,
+            392546.859,
+            481096.502,
+            395830.475,
+            384604.973
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 662549
+        }
+      },
+      {
+        "block": 4,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            25480240.25,
+            25936688.75,
+            27512488.75,
+            24523702.0,
+            25156697.5
+          ],
+          "decrypt_ns": [
+            24461882.0,
+            25838901.25,
+            27535390.25,
+            25046754.25,
+            23472802.0
+          ],
+          "failure_ns": [
+            26555007.5,
+            25022691.75,
+            23752257.0,
+            23842473.75,
+            24703391.25
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 11099
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3827.213,
+            3100.506,
+            4705.595,
+            5601.432,
+            2693.944
+          ],
+          "decrypt_ns": [
+            3652.054,
+            2691.915,
+            6246.249,
+            2635.694,
+            3231.933
+          ],
+          "failure_ns": [
+            3411.903,
+            3318.601,
+            3848.817,
+            2606.035,
+            3252.655
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2829188
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            35852.87,
+            32462.299,
+            34542.611,
+            30923.797,
+            44509.105
+          ],
+          "decrypt_ns": [
+            33075.934,
+            31100.2,
+            28997.426,
+            55100.138,
+            49093.279
+          ],
+          "failure_ns": [
+            28965.763,
+            31718.724,
+            29279.854,
+            42642.295,
+            38829.094
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5299326
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            423960.11,
+            408465.592,
+            381559.098,
+            395335.702,
+            393570.333
+          ],
+          "decrypt_ns": [
+            390483.506,
+            399484.831,
+            394458.624,
+            613045.875,
+            372768.749
+          ],
+          "failure_ns": [
+            409143.765,
+            397924.769,
+            422953.027,
+            376225.447,
+            391640.761
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 654190
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            24946007.5,
+            25192907.5,
+            24226063.5,
+            26096324.5,
+            23428714.5
+          ],
+          "decrypt_ns": [
+            23861482.5,
+            23908411.25,
+            24400803.25,
+            24270653.0,
+            25545073.75
+          ],
+          "failure_ns": [
+            23678145.0,
+            25664517.75,
+            24600983.5,
+            23862350.0,
+            24268659.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10622
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3600.756,
+            2662.448,
+            2717.553,
+            3379.002,
+            2775.642
+          ],
+          "decrypt_ns": [
+            5080.714,
+            4045.892,
+            3289.46,
+            2850.328,
+            4357.96
+          ],
+          "failure_ns": [
+            2829.321,
+            3338.611,
+            3597.515,
+            2576.943,
+            4969.916
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2852765
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            28722.283,
+            77113.883,
+            62362.542,
+            42039.863,
+            57227.08
+          ],
+          "decrypt_ns": [
+            34749.457,
+            66770.469,
+            63791.644,
+            34089.867,
+            60792.398
+          ],
+          "failure_ns": [
+            59294.091,
+            61234.533,
+            63345.842,
+            47667.577,
+            59252.128
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5288677
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            366312.71,
+            376602.498,
+            368955.592,
+            436701.6,
+            357142.631
+          ],
+          "decrypt_ns": [
+            367191.027,
+            368589.475,
+            352889.565,
+            355590.169,
+            347924.698
+          ],
+          "failure_ns": [
+            378067.808,
+            356414.404,
+            363946.106,
+            376557.463,
+            487082.455
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 660183
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            28119004.75,
+            27218743.5,
+            23302913.25,
+            23467674.0,
+            23219247.25
+          ],
+          "decrypt_ns": [
+            23549065.5,
+            29952549.25,
+            23239973.25,
+            25930469.25,
+            23926606.5
+          ],
+          "failure_ns": [
+            23825110.0,
+            26422423.25,
+            23762082.0,
+            31456624.5,
+            31402151.25
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10285
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            4860.146,
+            2987.266,
+            2939.368,
+            2445.591,
+            2794.339
+          ],
+          "decrypt_ns": [
+            3668.663,
+            2701.256,
+            3501.694,
+            2792.28,
+            2605.168
+          ],
+          "failure_ns": [
+            4918.936,
+            2692.25,
+            2710.366,
+            2558.349,
+            2886.375
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2843535
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            36182.337,
+            24574.47,
+            30296.093,
+            32254.003,
+            26224.936
+          ],
+          "decrypt_ns": [
+            32505.463,
+            30842.333,
+            29515.908,
+            34697.39,
+            29751.382
+          ],
+          "failure_ns": [
+            29562.801,
+            25918.752,
+            30897.338,
+            29007.936,
+            31100.708
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5311087
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            350221.357,
+            357317.937,
+            561528.851,
+            370663.176,
+            363352.937
+          ],
+          "decrypt_ns": [
+            368657.91,
+            363343.651,
+            361480.208,
+            350738.337,
+            366236.455
+          ],
+          "failure_ns": [
+            344967.51,
+            366320.427,
+            351695.176,
+            357790.086,
+            373064.227
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 659662
+        }
+      },
+      {
+        "block": 5,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            39658980.75,
+            78260386.75,
+            40959316.75,
+            47907976.5,
+            44668368.5
+          ],
+          "decrypt_ns": [
+            52448662.75,
+            49929019.5,
+            36390864.25,
+            48818362.75,
+            48805126.25
+          ],
+          "failure_ns": [
+            73752901.75,
+            53283231.0,
+            38328993.75,
+            57327319.0,
+            59355427.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10370
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2781.642,
+            2530.786,
+            2569.322,
+            2593.405,
+            2549.904
+          ],
+          "decrypt_ns": [
+            2733.672,
+            2948.56,
+            3253.993,
+            3017.844,
+            2980.577
+          ],
+          "failure_ns": [
+            2575.621,
+            2798.266,
+            3041.784,
+            3029.489,
+            3286.938
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2845411
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            28085.061,
+            43732.255,
+            98783.088,
+            49630.658,
+            64323.524
+          ],
+          "decrypt_ns": [
+            27487.872,
+            45338.585,
+            60991.281,
+            58224.53,
+            50550.677
+          ],
+          "failure_ns": [
+            25786.446,
+            59399.658,
+            70157.959,
+            69807.907,
+            41376.897
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5300305
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            742666.004,
+            979033.42,
+            400514.067,
+            488760.835,
+            380208.89
+          ],
+          "decrypt_ns": [
+            806213.384,
+            1033524.008,
+            375718.11,
+            499786.71,
+            386696.655
+          ],
+          "failure_ns": [
+            821102.184,
+            719025.694,
+            457036.443,
+            680279.702,
+            427951.922
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 661949
+        }
+      },
+      {
+        "block": 5,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            37593895.5,
+            51039275.5,
+            31391488.5,
+            45906051.25,
+            39046623.5
+          ],
+          "decrypt_ns": [
+            35208900.25,
+            47874215.75,
+            35722093.75,
+            46687521.0,
+            33219501.0
+          ],
+          "failure_ns": [
+            30543350.25,
+            46370434.5,
+            56156246.0,
+            48859155.0,
+            45483343.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10609
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            5639.704,
+            6953.0,
+            5020.472,
+            5748.462,
+            7423.122
+          ],
+          "decrypt_ns": [
+            3556.571,
+            8989.283,
+            5737.111,
+            5918.895,
+            7094.234
+          ],
+          "failure_ns": [
+            6024.877,
+            6069.742,
+            6555.18,
+            6932.283,
+            8314.842
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2837203
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            67037.705,
+            42485.561,
+            34107.348,
+            33109.903,
+            33685.957
+          ],
+          "decrypt_ns": [
+            42086.145,
+            40337.513,
+            52449.542,
+            36047.078,
+            42669.128
+          ],
+          "failure_ns": [
+            33606.447,
+            34361.904,
+            31082.258,
+            32124.731,
+            46587.384
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5303423
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            388502.275,
+            392200.369,
+            380245.322,
+            378727.247,
+            392100.443
+          ],
+          "decrypt_ns": [
+            377690.937,
+            412947.773,
+            389839.549,
+            392316.776,
+            379995.008
+          ],
+          "failure_ns": [
+            396707.82,
+            402811.173,
+            387066.404,
+            390511.949,
+            379953.522
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 659146
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            30699187.25,
+            41929249.25,
+            27924717.75,
+            47965274.0,
+            28699296.0
+          ],
+          "decrypt_ns": [
+            32927354.75,
+            38179231.25,
+            25074385.75,
+            51730082.0,
+            26494157.5
+          ],
+          "failure_ns": [
+            38092816.25,
+            42430187.75,
+            29822140.0,
+            38349476.0,
+            24320434.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10589
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3285.71,
+            5235.07,
+            5843.97,
+            2795.601,
+            2760.477
+          ],
+          "decrypt_ns": [
+            4571.328,
+            5090.219,
+            6271.368,
+            2890.973,
+            2675.946
+          ],
+          "failure_ns": [
+            6213.514,
+            5369.214,
+            7512.125,
+            2812.516,
+            2585.523
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2848626
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            29612.599,
+            53862.062,
+            34890.943,
+            36454.679,
+            42559.288
+          ],
+          "decrypt_ns": [
+            42661.842,
+            57114.103,
+            33716.506,
+            40800.539,
+            54636.675
+          ],
+          "failure_ns": [
+            50135.383,
+            55768.495,
+            33922.43,
+            37533.663,
+            84897.52
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5291663
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            444119.675,
+            470173.675,
+            410829.235,
+            358049.125,
+            346583.549
+          ],
+          "decrypt_ns": [
+            755987.318,
+            353559.882,
+            365209.847,
+            363282.482,
+            365651.631
+          ],
+          "failure_ns": [
+            679382.765,
+            359289.004,
+            381840.043,
+            364709.745,
+            353340.831
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 658667
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            21958110.25,
+            23301011.75,
+            23140184.25,
+            23266994.75,
+            22767614.25
+          ],
+          "decrypt_ns": [
+            22588532.25,
+            22250361.0,
+            23056656.0,
+            22893475.25,
+            22652226.0
+          ],
+          "failure_ns": [
+            22872991.5,
+            22652491.75,
+            22280643.25,
+            21967259.25,
+            23264284.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 11422
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2656.451,
+            2981.661,
+            2511.312,
+            2473.7,
+            3029.989
+          ],
+          "decrypt_ns": [
+            2659.484,
+            2692.581,
+            2476.912,
+            2732.678,
+            2824.87
+          ],
+          "failure_ns": [
+            2510.378,
+            2451.67,
+            2462.306,
+            2528.323,
+            2648.803
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2829192
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            33240.413,
+            58788.276,
+            28963.507,
+            26352.862,
+            48699.971
+          ],
+          "decrypt_ns": [
+            32344.661,
+            59884.361,
+            25019.596,
+            25667.937,
+            50981.114
+          ],
+          "failure_ns": [
+            53721.556,
+            43071.507,
+            28482.466,
+            43827.493,
+            51830.25
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5273678
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            498890.996,
+            443877.459,
+            405667.141,
+            550032.031,
+            413786.102
+          ],
+          "decrypt_ns": [
+            548299.71,
+            478755.757,
+            420340.8,
+            604201.835,
+            643043.71
+          ],
+          "failure_ns": [
+            416879.2,
+            417018.388,
+            396185.082,
+            419130.635,
+            848464.745
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 654348
+        }
+      },
+      {
+        "block": 6,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            22301616.0,
+            24218072.5,
+            24115151.0,
+            24895105.5,
+            24975006.25
+          ],
+          "decrypt_ns": [
+            25396444.0,
+            23532251.0,
+            23703043.25,
+            22832972.75,
+            22840328.25
+          ],
+          "failure_ns": [
+            23005203.5,
+            22856263.5,
+            23899209.75,
+            23257584.75,
+            24563504.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10951
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3401.996,
+            4436.725,
+            3537.748,
+            3487.151,
+            2935.699
+          ],
+          "decrypt_ns": [
+            3251.255,
+            4707.102,
+            5218.359,
+            2952.08,
+            2880.407
+          ],
+          "failure_ns": [
+            2931.377,
+            4002.155,
+            3370.203,
+            2908.399,
+            4547.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2832659
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            34118.622,
+            31922.493,
+            30186.381,
+            32879.359,
+            33414.193
+          ],
+          "decrypt_ns": [
+            31404.915,
+            33254.514,
+            30097.184,
+            31899.24,
+            33148.665
+          ],
+          "failure_ns": [
+            31527.366,
+            30455.764,
+            30403.469,
+            28369.098,
+            30210.774
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5276316
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            388148.976,
+            423644.89,
+            400676.671,
+            539461.051,
+            399023.565
+          ],
+          "decrypt_ns": [
+            415252.91,
+            398815.145,
+            385730.388,
+            398745.553,
+            391192.004
+          ],
+          "failure_ns": [
+            413919.039,
+            375303.631,
+            429701.098,
+            467183.063,
+            471449.008
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 662418
+        }
+      },
+      {
+        "block": 6,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            25017768.25,
+            24383965.25,
+            24520256.75,
+            23779129.75,
+            24126545.0
+          ],
+          "decrypt_ns": [
+            24147583.25,
+            24719224.25,
+            23094698.25,
+            24877238.5,
+            23930733.25
+          ],
+          "failure_ns": [
+            23546775.0,
+            24662917.0,
+            24372031.75,
+            24257189.75,
+            24644852.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10926
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3093.623,
+            3030.148,
+            2958.986,
+            2995.161,
+            3124.079
+          ],
+          "decrypt_ns": [
+            4186.519,
+            3412.253,
+            3314.746,
+            2742.977,
+            2846.795
+          ],
+          "failure_ns": [
+            3969.897,
+            3223.634,
+            3396.443,
+            3303.889,
+            3135.186
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2851299
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            33435.177,
+            32552.379,
+            29625.968,
+            30955.474,
+            31147.625
+          ],
+          "decrypt_ns": [
+            34209.95,
+            32106.937,
+            29799.396,
+            29520.19,
+            30552.307
+          ],
+          "failure_ns": [
+            28300.766,
+            30120.09,
+            33204.269,
+            35631.155,
+            30467.583
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5284495
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            402415.702,
+            395110.765,
+            397631.161,
+            480593.867,
+            465904.98
+          ],
+          "decrypt_ns": [
+            377647.306,
+            373152.808,
+            381510.02,
+            473769.667,
+            441043.718
+          ],
+          "failure_ns": [
+            371142.839,
+            387767.561,
+            392449.176,
+            448442.282,
+            448656.471
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 650227
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            24003324.75,
+            25276804.0,
+            24862795.5,
+            24060437.5,
+            24170179.5
+          ],
+          "decrypt_ns": [
+            25131944.5,
+            24049815.25,
+            25213702.75,
+            24012831.25,
+            25266347.5
+          ],
+          "failure_ns": [
+            23580901.25,
+            24618040.25,
+            25887795.75,
+            25042379.0,
+            41926587.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9897
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2623.218,
+            3295.334,
+            2745.63,
+            2785.398,
+            2742.125
+          ],
+          "decrypt_ns": [
+            3089.4,
+            3645.598,
+            3775.854,
+            2735.273,
+            2888.232
+          ],
+          "failure_ns": [
+            2689.472,
+            3987.9,
+            3090.263,
+            2871.999,
+            5016.987
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2846494
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            43297.506,
+            25048.939,
+            28163.553,
+            31615.322,
+            34386.63
+          ],
+          "decrypt_ns": [
+            43222.856,
+            29559.232,
+            28532.672,
+            26776.169,
+            27890.0
+          ],
+          "failure_ns": [
+            41383.983,
+            29684.102,
+            26020.718,
+            29593.116,
+            30055.555
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5280668
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            354707.325,
+            357410.757,
+            347106.957,
+            365766.314,
+            406733.314
+          ],
+          "decrypt_ns": [
+            367522.545,
+            362726.627,
+            366509.208,
+            361816.325,
+            358834.957
+          ],
+          "failure_ns": [
+            349389.031,
+            353530.882,
+            360913.573,
+            359664.161,
+            357329.4
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 664634
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            59833456.75,
+            32733676.0,
+            41189930.75,
+            31649072.0,
+            32443601.75
+          ],
+          "decrypt_ns": [
+            68164051.25,
+            58457830.25,
+            33881681.25,
+            28993359.0,
+            28632301.0
+          ],
+          "failure_ns": [
+            34871526.75,
+            37333933.0,
+            31745766.75,
+            28664469.25,
+            34668780.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10348
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            3076.206,
+            3065.81,
+            2836.54,
+            3431.029,
+            3367.815
+          ],
+          "decrypt_ns": [
+            3220.555,
+            2625.789,
+            3231.695,
+            3105.732,
+            6050.673
+          ],
+          "failure_ns": [
+            3133.064,
+            3357.979,
+            3123.857,
+            3011.15,
+            4183.545
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2846667
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            25182.466,
+            29310.039,
+            26986.477,
+            27336.918,
+            30587.935
+          ],
+          "decrypt_ns": [
+            28969.058,
+            30189.264,
+            24835.207,
+            30296.107,
+            31760.435
+          ],
+          "failure_ns": [
+            27270.351,
+            29673.56,
+            28122.858,
+            29207.511,
+            31224.793
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5301209
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            498677.757,
+            415897.388,
+            409354.733,
+            418910.482,
+            571000.02
+          ],
+          "decrypt_ns": [
+            415904.812,
+            391359.992,
+            451165.788,
+            420322.71,
+            410045.651
+          ],
+          "failure_ns": [
+            425845.678,
+            432887.804,
+            397705.757,
+            446265.408,
+            476181.882
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 656326
+        }
+      },
+      {
+        "block": 7,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            26229952.25,
+            30792095.0,
+            29862740.5,
+            27718562.0,
+            27546787.0
+          ],
+          "decrypt_ns": [
+            28093388.0,
+            33852096.0,
+            27072416.0,
+            29135140.5,
+            27578694.75
+          ],
+          "failure_ns": [
+            25243480.5,
+            28719163.25,
+            45423455.5,
+            32240514.0,
+            32321375.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10001
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2753.955,
+            2635.969,
+            3163.385,
+            2591.486,
+            3060.441
+          ],
+          "decrypt_ns": [
+            2579.914,
+            3163.687,
+            3012.546,
+            2802.747,
+            3208.903
+          ],
+          "failure_ns": [
+            3113.816,
+            4009.506,
+            2717.312,
+            3054.208,
+            3031.252
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2839734
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            33693.657,
+            40660.807,
+            38356.492,
+            36480.848,
+            34512.904
+          ],
+          "decrypt_ns": [
+            29802.682,
+            32367.416,
+            33877.388,
+            38004.967,
+            34416.387
+          ],
+          "failure_ns": [
+            34029.352,
+            29189.771,
+            28557.222,
+            29706.034,
+            28198.459
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5298465
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            470236.024,
+            495640.133,
+            530299.584,
+            534083.78,
+            389972.427
+          ],
+          "decrypt_ns": [
+            467324.345,
+            536638.435,
+            385643.322,
+            447441.6,
+            369827.459
+          ],
+          "failure_ns": [
+            443071.506,
+            500426.349,
+            371713.271,
+            379050.655,
+            402231.2
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 655026
+        }
+      },
+      {
+        "block": 7,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            53109920.25,
+            27607728.75,
+            25221335.0,
+            25385703.75,
+            25012999.75
+          ],
+          "decrypt_ns": [
+            33586219.75,
+            23964444.0,
+            25989435.75,
+            26503305.5,
+            27261747.25
+          ],
+          "failure_ns": [
+            29230315.5,
+            25433246.75,
+            25811458.5,
+            27639869.75,
+            24399621.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9733
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            6786.847,
+            3997.476,
+            3329.223,
+            3790.684,
+            2928.641
+          ],
+          "decrypt_ns": [
+            3700.242,
+            3432.063,
+            2925.607,
+            3500.846,
+            3592.325
+          ],
+          "failure_ns": [
+            3828.202,
+            3162.539,
+            4554.483,
+            2836.827,
+            4225.468
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2813674
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            32044.647,
+            31523.827,
+            29018.943,
+            26475.555,
+            25521.509
+          ],
+          "decrypt_ns": [
+            33694.919,
+            33423.433,
+            34612.716,
+            32421.152,
+            27309.85
+          ],
+          "failure_ns": [
+            31917.913,
+            41079.018,
+            37075.673,
+            24829.586,
+            25864.108
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5291710
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            447431.792,
+            473138.027,
+            453374.953,
+            460835.4,
+            515379.271
+          ],
+          "decrypt_ns": [
+            507580.573,
+            680868.537,
+            466044.996,
+            575312.106,
+            403638.996
+          ],
+          "failure_ns": [
+            494352.431,
+            496916.776,
+            451180.129,
+            607206.376,
+            367300.353
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 652044
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            28355482.0,
+            28841973.5,
+            29710395.5,
+            32610892.25,
+            30570053.75
+          ],
+          "decrypt_ns": [
+            27145579.75,
+            39158058.75,
+            32008908.0,
+            32972312.0,
+            39093965.25
+          ],
+          "failure_ns": [
+            28231955.5,
+            42210627.0,
+            33094321.5,
+            33554536.25,
+            43632739.75
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10948
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            2700.493,
+            2669.394,
+            2616.31,
+            2765.616,
+            4059.767
+          ],
+          "decrypt_ns": [
+            2703.152,
+            2704.014,
+            2500.842,
+            2424.436,
+            4111.976
+          ],
+          "failure_ns": [
+            2507.134,
+            2956.176,
+            2524.544,
+            2514.47,
+            3544.015
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2823999
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            26236.396,
+            23288.564,
+            33273.289,
+            25072.877,
+            24137.105
+          ],
+          "decrypt_ns": [
+            40588.462,
+            25547.707,
+            24983.016,
+            25168.695,
+            25930.903
+          ],
+          "failure_ns": [
+            37148.239,
+            25574.47,
+            24892.761,
+            26737.571,
+            33758.099
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5283088
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            875608.757,
+            447058.914,
+            359199.035,
+            346125.753,
+            371559.302
+          ],
+          "decrypt_ns": [
+            786636.918,
+            488896.443,
+            363067.29,
+            357667.306,
+            371208.376
+          ],
+          "failure_ns": [
+            734171.765,
+            722073.235,
+            412995.188,
+            375413.055,
+            350608.318
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 665088
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            30527441.75,
+            30698127.25,
+            23248694.5,
+            24221917.0,
+            24632781.5
+          ],
+          "decrypt_ns": [
+            27522373.0,
+            24655727.75,
+            25180127.25,
+            27252904.5,
+            26808939.5
+          ],
+          "failure_ns": [
+            28163042.25,
+            24163655.25,
+            24933729.5,
+            23374181.0,
+            23966639.5
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9890
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            4321.019,
+            2713.971,
+            2532.175,
+            3652.97,
+            3526.119
+          ],
+          "decrypt_ns": [
+            3922.746,
+            3038.876,
+            2798.702,
+            2729.016,
+            3387.966
+          ],
+          "failure_ns": [
+            4980.917,
+            2763.981,
+            2977.919,
+            2827.192,
+            3579.724
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2832580
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            27861.204,
+            29264.396,
+            31743.539,
+            30016.884,
+            28030.402
+          ],
+          "decrypt_ns": [
+            28277.3,
+            25209.283,
+            26455.36,
+            28937.153,
+            28991.449
+          ],
+          "failure_ns": [
+            27498.438,
+            33779.189,
+            31514.338,
+            25818.042,
+            25867.683
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5296892
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            375671.671,
+            552980.329,
+            441836.431,
+            443013.522,
+            377832.89
+          ],
+          "decrypt_ns": [
+            352031.792,
+            364912.976,
+            475184.055,
+            357786.651,
+            357666.412
+          ],
+          "failure_ns": [
+            409489.227,
+            365194.169,
+            447744.18,
+            367123.616,
+            363646.404
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 656884
+        }
+      },
+      {
+        "block": 8,
+        "variant": "candidate",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            27852519.75,
+            27960054.75,
+            26249353.5,
+            23225424.75,
+            22626989.5
+          ],
+          "decrypt_ns": [
+            38200113.5,
+            30904921.0,
+            23164080.0,
+            22722761.75,
+            23519207.0
+          ],
+          "failure_ns": [
+            33407375.75,
+            33219544.0,
+            23454672.0,
+            24649974.5,
+            24627915.25
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 9902
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16,
+          "iterations": 2048,
+          "temporary_heap_bytes": 16,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            4712.601,
+            3545.823,
+            2958.222,
+            3250.463,
+            3547.02
+          ],
+          "decrypt_ns": [
+            3490.256,
+            4425.939,
+            2694.074,
+            3675.076,
+            5749.482
+          ],
+          "failure_ns": [
+            3463.329,
+            4934.532,
+            3217.16,
+            2659.646,
+            5270.98
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 2851263
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1024,
+          "iterations": 2048,
+          "temporary_heap_bytes": 1024,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            28903.729,
+            29904.321,
+            35256.06,
+            33042.844,
+            35310.095
+          ],
+          "decrypt_ns": [
+            32947.031,
+            31587.101,
+            32113.298,
+            31180.553,
+            28323.538
+          ],
+          "failure_ns": [
+            32866.519,
+            27147.122,
+            31025.216,
+            33709.475,
+            30107.406
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 5292788
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 16384,
+          "iterations": 255,
+          "temporary_heap_bytes": 16384,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            490076.957,
+            536366.749,
+            523772.839,
+            538490.659,
+            479386.635
+          ],
+          "decrypt_ns": [
+            473902.157,
+            469325.522,
+            603125.478,
+            487501.369,
+            537935.992
+          ],
+          "failure_ns": [
+            452321.431,
+            450076.431,
+            796190.639,
+            531416.545,
+            639307.09
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 663376
+        }
+      },
+      {
+        "block": 8,
+        "variant": "baseline",
+        "measurement": {
+          "algorithm": "CrossWeave",
+          "key_bytes": 16,
+          "nonce_bytes": 16,
+          "ad_bytes": 32,
+          "message_bytes": 1048576,
+          "iterations": 4,
+          "temporary_heap_bytes": 1048576,
+          "warmup_calls": 8,
+          "encrypt_ns": [
+            47935149.25,
+            46952454.0,
+            28554019.75,
+            24638082.5,
+            32395429.25
+          ],
+          "decrypt_ns": [
+            55389625.25,
+            25052996.75,
+            24767285.25,
+            25112602.5,
+            24417044.75
+          ],
+          "failure_ns": [
+            51794270.5,
+            31989636.75,
+            25522233.5,
+            24793235.25,
+            28263423.0
+          ],
+          "failure_output_unchanged": true,
+          "checksum": 10378
+        }
+      }
+    ]
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Bootstrap99% is a finite-sample estimate with9 blocks; shared-host drift/noise remains",
+    "Candidate only eligible after all independent correctness/negative/sanitizer checks",
+    "Object text includes read-only tables; different architectures and compilers may differ",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ],
+  "binary_sha256": {
+    "baseline": "d822cfbe250ea39d9eb0d830ea52ed795708ec77039446ccc28c6187c885938c",
+    "candidate": "a8b8ff70ec1d5240a9565a71f00a7c40bce8c1f77c3b59ce3944caebb645de1c"
+  },
+  "measurement_role": "preliminary; validation load overlap"
+}

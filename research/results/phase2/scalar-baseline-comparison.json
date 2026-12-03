@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "ad_bytes": 32,
+  "rows": [
+    {
+      "algorithm": "AES-128-GCM",
+      "key_bytes": 16,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 16,
+      "iterations": 2048,
+      "temporary_heap_bytes": 16,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        945.281,
+        955.175,
+        831.122,
+        678.725,
+        714.377
+      ],
+      "decrypt_ns": [
+        986.07,
+        1027.586,
+        860.026,
+        680.382,
+        741.164
+      ],
+      "failure_ns": [
+        785.452,
+        1118.517,
+        687.096,
+        646.397,
+        678.458
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 2823515
+    },
+    {
+      "algorithm": "AES-128-GCM",
+      "key_bytes": 16,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 1024,
+      "iterations": 2048,
+      "temporary_heap_bytes": 1024,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        940.023,
+        1144.123,
+        1125.759,
+        813.764,
+        832.143
+      ],
+      "decrypt_ns": [
+        1145.078,
+        1087.916,
+        924.546,
+        812.142,
+        837.43
+      ],
+      "failure_ns": [
+        1034.081,
+        848.045,
+        842.633,
+        795.523,
+        803.713
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 5276971
+    },
+    {
+      "algorithm": "AES-128-GCM",
+      "key_bytes": 16,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 16384,
+      "iterations": 255,
+      "temporary_heap_bytes": 16384,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        3403.243,
+        3806.851,
+        5286.478,
+        4051.024,
+        4405.624
+      ],
+      "decrypt_ns": [
+        3876.906,
+        3434.937,
+        3725.816,
+        4058.953,
+        3570.063
+      ],
+      "failure_ns": [
+        3860.102,
+        2989.753,
+        6002.965,
+        5269.392,
+        3421.965
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 662773
+    },
+    {
+      "algorithm": "AES-128-GCM",
+      "key_bytes": 16,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 1048576,
+      "iterations": 4,
+      "temporary_heap_bytes": 1048576,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        216739.0,
+        212758.0,
+        268640.5,
+        207864.0,
+        329845.5
+      ],
+      "decrypt_ns": [
+        247446.5,
+        211645.5,
+        308982.5,
+        330316.75,
+        245159.5
+      ],
+      "failure_ns": [
+        186017.75,
+        246231.5,
+        225425.0,
+        209147.0,
+        179660.0
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 10669
+    },
+    {
+      "algorithm": "ChaCha20-Poly1305",
+      "key_bytes": 32,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 16,
+      "iterations": 2048,
+      "temporary_heap_bytes": 16,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        3251.595,
+        1780.52,
+        1923.386,
+        1671.007,
+        2049.543
+      ],
+      "decrypt_ns": [
+        1752.877,
+        1445.164,
+        1496.764,
+        1383.167,
+        1619.656
+      ],
+      "failure_ns": [
+        1600.779,
+        1575.605,
+        1615.874,
+        1371.424,
+        1831.741
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 2836964
+    },
+    {
+      "algorithm": "ChaCha20-Poly1305",
+      "key_bytes": 32,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 1024,
+      "iterations": 2048,
+      "temporary_heap_bytes": 1024,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        2321.339,
+        1771.574,
+        4071.124,
+        3032.085,
+        2024.321
+      ],
+      "decrypt_ns": [
+        1799.163,
+        2525.038,
+        5334.994,
+        3133.888,
+        2088.103
+      ],
+      "failure_ns": [
+        1731.219,
+        4584.944,
+        2008.38,
+        1790.184,
+        1766.928
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 5297634
+    },
+    {
+      "algorithm": "ChaCha20-Poly1305",
+      "key_bytes": 32,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 16384,
+      "iterations": 255,
+      "temporary_heap_bytes": 16384,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        8812.384,
+        10008.62,
+        10707.376,
+        11732.306,
+        16345.498
+      ],
+      "decrypt_ns": [
+        8349.875,
+        10519.71,
+        9860.584,
+        16216.753,
+        14376.118
+      ],
+      "failure_ns": [
+        10942.765,
+        13053.098,
+        13103.961,
+        9350.455,
+        11228.565
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 658262
+    },
+    {
+      "algorithm": "ChaCha20-Poly1305",
+      "key_bytes": 32,
+      "nonce_bytes": 12,
+      "ad_bytes": 32,
+      "message_bytes": 1048576,
+      "iterations": 4,
+      "temporary_heap_bytes": 1048576,
+      "warmup_calls": 8,
+      "encrypt_ns": [
+        485818.5,
+        574945.25,
+        516489.5,
+        578111.5,
+        516145.75
+      ],
+      "decrypt_ns": [
+        552718.5,
+        506438.25,
+        481697.0,
+        1887550.75,
+        962284.0
+      ],
+      "failure_ns": [
+        476074.25,
+        534057.25,
+        442095.75,
+        451447.75,
+        820093.25
+      ],
+      "failure_output_unchanged": true,
+      "checksum": 10185
+    }
+  ],
+  "openssl": "OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)\nbuilt on: Sat Oct  3 16:00:50 2026 UTC\nplatform: debian-amd64\noptions:  bn(64,64)\ncompiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -fzero-call-used-regs=used-gpr -Wa,--noexecstack -g -O2 -Werror=implicit-function-declaration -ffile-prefix-map=/build/reproducible-path/openssl-3.5.9=. -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -DOPENSSL_USE_NODELETE -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DZLIB -DZSTD -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2\nOPENSSLDIR: \"/usr/lib/ssl\"\nENGINESDIR: \"/usr/lib/x86_64-linux-gnu/engines-3\"\nMODULESDIR: \"/usr/lib/x86_64-linux-gnu/ossl-modules\"\nSeeding source: os-specific\nCPUINFO: OPENSSL_ia32cap=0xfffa32035f8bffff:0x00415f46f1bf2fbb:0x0000000020000010:0x0000000000000000:0x0000000000000000\n",
+  "cpu_settings": "OPENSSL_ia32cap=0xfffa32035f8bffff:0x00415f46f1bf2fbb:0x0000000020000010:0x0000000000000000:0x0000000000000000\n",
+  "limitations": [
+    "Different key/nonce lengths and optimized OpenSSL providers; selected acceleration path not independently measured",
+    "Same host and complete one-shot wrappers; comparison does not predict other CPUs"
+  ]
+}
