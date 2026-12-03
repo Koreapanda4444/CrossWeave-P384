@@ -75,3 +75,20 @@ Theorem1은 균등 키와 랜덤 순열의 Algorithm3에 대해 privacy/authenti
 [S3]의 경계를 이 모드의 보안 증명으로 복사하지 않는다.
 
 [S3]: https://keccak.team/files/SpongeDuplex.pdf
+
+## 58번: 세 가설의 도달·관찰 장벽
+
+| 고정 가설 | 만들 조건 | 관측 조건 | 판단/비용 |
+| --- | --- | --- | --- |
+| H1: 초기 E383→P2 bit1 | 초기 입력의 고정 IV bit383 반전 | P16 내부2라운드 이후 bit1 | nonce로 만들 수 없고 중간 출력 없음; 원본 공격 재현 불가 |
+| H2: E186/E187→P3 bit299/300 | 초기 key bit58/59 또는 숨은 capacity의 지정 차분 | capacity bit299/300을3라운드 뒤 관측 | 단일 숨은 키·rate 입력만으로 조건/관측을 확보하지 못함 |
+| H3: 동일 capacity의 feedback 합류 | 서로 다른 이력의 같은 surviving capacity | 합류 후 tag 수락의 새 tuple | 합류 iff는 정확하나 숨은 capacity를 맞추는 방법/자료 비용 미확립 |
+
+원본 (r_init,r_body,r_final)은 (16,12,16)이며 기존 C/Python 대조와56번 전이에 그대로
+사용했다. 자유 상태로 만든 H3 사례는 oracle 공격이 아니다. 무작위256bit capacity의
+birthday 직관을 실제 keyed 분포의 보장된 비용으로 발행하지 않는다.
+
+현재 기본 모델에서 실행 가능한 공격 가설은0개다. 따라서 조건부58번은 장벽 평가로
+마쳤고 축소 AEAD 공격 엔진이나 성공 반환 target을 만들지 않았다. 가설3개는 평가 완료,
+공격 실행은 not_run/blocked preconditions, 실제 공격 oracle 질의는0이다. 이를 공격을
+시험해서 실패한 결과나 공격이 존재하지 않는다는 증명으로 바꾸지 않는다.

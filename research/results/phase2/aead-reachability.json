@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-aead-reachability-assessment",
+  "manifest_hash": "f3c51661c0b75bb67fea099cdac10a506a9273e43e13f382420d476daab8ad23",
+  "manifest": {
+    "input_model": "single hidden key, nonce-respecting encryption; repeated-nonce verification permitted",
+    "planned_count": 3,
+    "options": {
+      "original_rounds": [
+        16,
+        12,
+        16
+      ],
+      "eligible_attack_hypotheses": 0
+    }
+  },
+  "git_sha": "11c01cabb62fd6a016371b4a7e2a3362741b63e1",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "0443e8abb3d167afe3c3870ceeb22ab65c5e9fdf435d74482905afa850663a7b",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "single hidden key, nonce-respecting encryption; repeated-nonce verification permitted",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 3,
+  "completed_count": 3,
+  "query_count": 0,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 0.005903887999920698,
+  "peak_memory_bytes": 10485760,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {
+    "original_rounds": [
+      16,
+      12,
+      16
+    ],
+    "eligible_attack_hypotheses": 0
+  },
+  "counts_or_witness": {
+    "hypotheses": [
+      {
+        "id": "H1",
+        "attack_execution_status": "not_run",
+        "reason": "fixed IV difference; unobservable internal P2"
+      },
+      {
+        "id": "H2",
+        "attack_execution_status": "not_run",
+        "reason": "key/capacity difference and capacity observation not controlled"
+      },
+      {
+        "id": "H3",
+        "attack_execution_status": "not_run",
+        "reason": "hidden capacity equality not constructively reachable"
+      }
+    ],
+    "attack_oracle_queries": 0,
+    "reduced_aead_engine": "not implemented; conditional barrier-assessment branch"
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Assessment complete; no actual AEAD attack experiment executed",
+    "No claim of attack absence or full-round security",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ]
+}
