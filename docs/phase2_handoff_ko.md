@@ -1,28 +1,18 @@
-# CrossWeave-P384 2차 연구 최종 인계 — 계획68
+# CrossWeave-P384 2차 연구 최종 인계
 
 37–68의 유한 구현·실행·인계를 완료했다. 전체 라운드 보안 증명·표준화·상용 인증의
 완료라는 뜻은 아니다. 최신 판단은 [기여 평가](phase2_decision_ko.md), 상세 수식은
 [정확 P2 기록](phase2_research_ko.md), 실행은 [통합 명령](phase2_execution_ko.md)을 따른다.
 
-## 1. Git과 원격 상태
+## 1. 연구 소스와 원격 상태
 
-| 항목 | 값 |
+| 항목 | 소스 |
 | --- | --- |
-| 저장소/브랜치 | Koreapanda4444/CrossWeave-P384 / main |
-| 1차 출발 | 827f068d9854af0bffabc0e515dd632d35449d0b, 실제39커밋 |
-| 이번 연속 작업 출발 | def8671f94d66e53643405e080a17a91fe2f4f05, 계획42·실제46커밋 |
-| 통합 full 소스 | 02079573ebcb8e803424b8f90ebdacdfb1befdec, 계획66 |
-| 최종 인계 | 이 문서를 포함하는68번 커밋, 실제74커밋 |
-| 확인 명령 | git log -1 --format=%H -- docs/phase2_handoff_ko.md |
+| 1차 마감 | `827f068d9854af0bffabc0e515dd632d35449d0b` |
+| 통합 full 실행 | `02079573ebcb8e803424b8f90ebdacdfb1befdec` |
+| 2차 연구 마감 | `c169ca5ce5260137916f04a8d0d0c9385b7d6be7` |
 
-기존 이력을 유지하며 main에 정상 fast-forward로 반영했다. branch/reset/rebase/force
-재작성은 하지 않았다.2차 추가 수정은41번 SMT-LIB 옵션 직렬화(eb437ac),55번 문서
-동반 반영 명시와 oracle 경계 검증(cb28ef3),47번 저장 witness alias 교정(5adea94)이다.
-
-66번 원격 [Actions](https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/47051433852)는
-기존4개 플랫폼/컴파일러·sanitizer와 Linux phase2의6개 job이 성공했다. 원격 manual
-full은 실행하지 않았다. 이 문서를 포함한 최종 커밋의 로컬/원격 SHA와 CI는 게시 후
-확인하여 최종 응답에 기록한다. [현재 workflow](https://github.com/Koreapanda4444/CrossWeave-P384/actions/workflows/ci.yml)에서도 해당 head를 확인할 수 있다.
+기존 main과 이력을 유지했다. 연구 마감 SHA의 [Actions](https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/47055569943)는 기존 플랫폼·sanitizer·Linux phase2 job 모두 성공했다. 원격 manual full은 실행하지 않았다. 아래 full 시간·계수는 고정 실행 소스의 기록이며 이후 정비 HEAD의 새 측정값이 아니다.
 
 ## 2. 정확성과 재현
 
@@ -105,7 +95,13 @@ scalar 후보는 전체34개 Release/ASan-UBSan과 독립 대조를 통과했지
 ## 6. 판단
 
 **연구 기록으로 보존**한다. 구체적인 저라운드 구조 설명·재현 가능한 증거와 한계는
-얻었지만 상용 암호/제품/범용 framework로 확대할 근거는 얻지 못했다. 새 연구를
-결정한다면 P3의 정확 메커니즘 또는 keyed reachable distribution 하나로 좁힌다.
-외부 독립 검토·문헌상 독창성의 완전 조사·전체 라운드 안전성은 미완료이며 자체
+얻었지만 상용 암호/제품/범용 framework로 확대할 근거는 얻지 못했다. 외부 독립 검토·문헌상 독창성의 완전 조사·전체 라운드 안전성은 미완료이며 자체
 시험 통과로 대신하지 않는다.
+
+## 7. 최종 프로젝트 정비
+
+2026-12-04 정비에서 src·공개 헤더·규범 명세·벡터·연구 코드·원시 결과를 유지했다. 작은 메모리/소거 파일은 실패 주입과 link wrapper 계측의 분리 지점이므로 합치지 않았다. 공개 정적 라이브러리를 외부 프로젝트에서 사용할 수 있도록 최소 install/export, `CrossWeaveP384::crossweave` 패키지와 독립 소비자를 추가했다. 내부 경고 옵션 target은 export하지 않고 OpenSSL Crypto 의존성만 연결했다. 스칼라 후보는 기존대로 기본 OFF 연구 target이다.
+
+Linux GCC 14.2.0 / OpenSSL 3.5.9에서 전체 Release CTest 37/37, ASan·UBSan 37/37과 저장 witness 9개 원래 질의 대조·C/Python 재생을 통과했다. LSan은 실제 ptrace 오류로 실행되지 않아 로컬 계측은 `detect_leaks=0`이며 원격 누수 검사를 대체하지 않는다. 설치물 이동·고정 KAT·인증 실패 출력 보존, 사용자 지정 include 경로의 Python 없는 제품 단독 빌드도 검사했다. 기존 full 관측과 결과 파일은 덮어쓰지 않았다.
+
+CMake 변경은 도구 지문에 포함되므로 과거 checkpoint는 그 당시 소스에서 재개한다. 코어 지문은 그대로이며 기존 실행의 도구·바이너리 지문을 현재 것으로 교체하지 않았다. 영어·한국어 README는 전체 완료 결과와 설치·검증 경로를 같은 수준으로 안내한다.

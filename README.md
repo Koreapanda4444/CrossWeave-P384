@@ -1,140 +1,93 @@
 # CrossWeave-P384
 
-C11 implementation and reproducible research baseline for a 384-bit permutation
-and one AEAD candidate. The initial36-step plan and finite second-phase37–68 plan are complete;
-[progress and verification limits](docs/progress_ko.md) distinguish local tests,
-remote CI, performance measurements, exact component properties and open questions.
-Passing tests is not a cryptographic security proof or approval for real secrets.
+[한국어](README.ko.md)
 
-## Build and reproduce
+## Overview
 
-Requires C11, CMake 3.20+, OpenSSL 3.x development files and Python 3.11+ for the
-validation/research drivers. Production code is a static library with no Python
-runtime dependency. OpenSSL supplies SHAKE comparison, tag comparison, cleansing
-and benchmark baselines. Constants are committed public arrays, not regenerated
-for each key/message. Tests never overwrite the committed vectors.
+CrossWeave-P384 is a C11 research implementation of a 384-bit permutation and an AEAD candidate built from its fixed P12/P16 variants. The first and second research phases are complete. The [Korean specification](docs/spec_ko.md) defines the algorithm, serialization and API contracts.
+
+Implementation checks and reduced-round findings do not establish full-round security or approval for protecting real secrets.
+
+## Implementation
+
+[`crossweave.h`](include/crossweave.h) exposes four functions: `crossweave_p384_12`, `crossweave_p384_16`, `crossweave_encrypt` and `crossweave_decrypt`.
+
+| Parameter | Size |
+| --- | --- |
+| Permutation state | 48 bytes |
+| Key / nonce / tag | 16 bytes each |
+| AEAD rate | 16 bytes |
+| Message and associated data limits | 16 MiB each |
+
+Ciphertext has the same length as plaintext; the tag is separate. The API supports exact in-place processing, rejects partial overlaps and preserves all caller outputs on failure. Decryption releases plaintext only after full tag verification. Nonempty payloads use a temporary buffer of the same length, cleansed before release. Calls retain no shared mutable state. Nonce uniqueness under each key is the caller's responsibility; see the [API guide](docs/api_ko.md).
+
+The static library uses OpenSSL for cleansing and tag comparison. Public RC/IV constants are committed arrays; SHAKE comparison and benchmark baselines use OpenSSL in their separate targets. Reduced-round, inverse, fault-injection and scalar-candidate tools are separate from the public API. The scalar candidate defaults to OFF and is never installed.
+
+## Research results
+
+| Phase | Verified results |
+| --- | --- |
+| First | Independent permutation/AEAD comparisons, local component relations, a registered two-round projected differential observation, bounded framing experiments and performance measurements. |
+| Second | Exact P2 probability `279168614401 / 562949953421312` for E383 → output bit 1 under uniform full-state input; shared-carry integer counts and exact bit-vector checks; independent confirmation of P3 signals E186 → bit 299 and E187 → bit 300; bounded differential, linear, cube, rotation and AEAD-model analyses. |
+
+The complete finite second-phase run finished nine registered components. All 112 generic SMT queries timed out; a separate replay verified satisfying assignments for three low-round conditions. Those assignments establish existence, not probability or an efficient attack. The P2 difference lies in the fixed IV area, and the P3 observations involve hidden key/capacity state. No new key-recovery, forgery or confidentiality attack against the default AEAD game was obtained.
+
+The [final report and handoff](docs/phase2_handoff_ko.md) links the counts, witnesses and scope. The [full-run record](research/results/phase2/full-result.json), [component index](research/results/phase2/full-component-index.json) and [stored evidence](research/results/phase2/) retain execution identities. The scalar candidate passed correctness checks but failed its predefined performance acceptance rule, so the original production core remains unchanged.
+
+## Build and usage
+
+Requires CMake 3.20+, a C11 compiler and OpenSSL 3.x development files. Tests require Python 3.11+; the public library requires neither Python nor Z3.
 
 ```sh
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
-cmake --build build --config Release
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
+cmake --build build --config Release --parallel 4
 ctest --test-dir build -C Release --output-on-failure
-cmake --build build --config Release --target check-differential
-cmake --build build --config Release --target research-smoke
-cmake --build build --config Release --target research-full
-cmake --build build --config Release --target bench
 ```
 
-The first-phase configuration has 29 CTest entries; enabling second-phase research
-adds six deterministic entries (35 total). `check-differential` checks
-13,472 deterministic permutation results/inversions and 400 AEAD cases. It is
-implementation comparison, distinct from differential cryptanalysis.
-The long research and benchmark targets are explicit, not default CTest steps.
-`research-full` has a 1,800-second budget and saves completed counts/checkpoints;
-a timeout is incomplete. Raw generated data stays under the chosen build directory.
+Install the public library and consume its CMake package:
+
+```sh
+cmake -S . -B build-lib -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+cmake --build build-lib --config Release
+cmake --install build-lib --config Release --prefix /your/prefix
+cmake -S examples/consumer -B build-consumer -DCMAKE_PREFIX_PATH=/your/prefix
+cmake --build build-consumer --config Release
+ctest --test-dir build-consumer -C Release --output-on-failure
+```
+
+Consumers use `find_package(CrossWeaveP384 CONFIG REQUIRED)` and `CrossWeaveP384::crossweave`. The [standalone example](examples/consumer/main.c) checks permutation/AEAD KATs and authentication failure through the installed public header. Standard GNU installation directories are configurable. Only the library, public header and package metadata are installed; OpenSSL remains an external dependency. Set `OPENSSL_ROOT_DIR` if necessary.
+
+Optional research builds use the pinned solver only when exact second-phase tools are enabled:
+
+```sh
+python -m pip install -r research/phase2/requirements.txt
+cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
+cmake --build build-research --config Release --parallel 4
+ctest --test-dir build-research -C Release --output-on-failure
+cmake --build build-research --config Release --target phase2-smoke
+```
+
+Research and benchmark options default to OFF. `phase2-smoke` runs deterministic regressions and archived witness replay, distinct from the full statistical campaign. The [execution guide](docs/phase2_execution_ko.md) documents finite full runs and resume. Checkpoints bind the manifest, core, tools and binaries; resume requires matching identities. Generated results stay under the selected build directory.
+
+## Verification
+
+Fixed KATs, 13,472 deterministic permutation results/inversions and 400 AEAD comparison cases are checked against independent Python code. Tests cover error priority, allocation failures, buffer preservation, exact maximum input sizes, concurrency and framing. Installation tests relocate the package and check a library-only build with a custom include directory and Python discovery disabled.
+
+For Linux GCC/Clang ASan/UBSan:
 
 ```sh
 cmake -S . -B build-sanitize -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_ENABLE_SANITIZERS=ON
-cmake --build build-sanitize
+cmake --build build-sanitize --parallel 4
 ctest --test-dir build-sanitize --output-on-failure
 ```
 
-This workspace prevents LeakSanitizer process inspection. Its local ASan/UBSan
-run uses `ASAN_OPTIONS=detect_leaks=0 UBSAN_OPTIONS=halt_on_error=1`; this is a
-local limit, not a project default. CI runs default leak detection on unrestricted
-Linux runners. Windows MSVC, macOS AppleClang and Linux GCC/Clang run the actual
-vectors/contracts/corpora, research smoke and benchmark correctness smoke.
-See the [CI workflow](.github/workflows/ci.yml) and its matching commit's
-[Actions run](https://github.com/Koreapanda4444/CrossWeave-P384/actions/workflows/ci.yml).
+[GitHub Actions](https://github.com/Koreapanda4444/CrossWeave-P384/actions) checks Linux GCC/Clang, macOS, Windows, Linux sanitizers with default leak detection and separate exact-research regressions. Local environments that block LeakSanitizer process inspection cannot supply a leak-check result. Long campaigns and timing/performance measurements are explicit targets, not default statistical CI gates.
 
-For the production library alone, set `BUILD_TESTING=OFF` and leave the optional
-research/benchmark options OFF. On single-configuration Unix builds the result
-is `build/libcrossweave.a`; Windows uses the normal CMake configuration output.
-Windows multi-configuration commands use `--config Release` and CTest `-C Release`.
-If OpenSSL is outside standard search paths, supply `OPENSSL_ROOT_DIR` at configure
-time. No OS-specific absolute dependency path is committed to the library build.
+## Documentation
 
-## Public API
+- [Specification](docs/spec_ko.md) · [API and installation](docs/api_ko.md)
+- [First-phase findings](docs/security_ko.md) · [Exact P2 analysis](docs/phase2_research_ko.md) · [Campaign results](docs/phase2_campaigns_ko.md)
+- [AEAD-model analysis](docs/phase2_aead_ko.md) · [Execution and resume](docs/phase2_execution_ko.md)
+- [Measurements](docs/benchmark_ko.md) · [Compiled code and scalar candidate](docs/phase2_implementation_ko.md) · [Final handoff](docs/phase2_handoff_ko.md)
 
-`include/crossweave.h` declares exactly four functions: fixed P12/P16 permutation
-calls and one-shot `crossweave_encrypt` / `crossweave_decrypt`. State is 48 bytes;
-key, nonce and tag are 16 bytes each; rate is 16 bytes. AD and message lengths
-are independently limited to 16 MiB. Ciphertext length equals plaintext length.
-
-The API supports exact in-place data processing, rejects partial overlaps and
-preserves all caller outputs on failure. Decryption releases plaintext after
-full tag verification. Callers own their buffers and must provide a fresh nonce
-for every encryption under a key; nonce management and replay protection are
-outside this API. Full pointer/capacity/alias/error priorities are in the spec
-and API document. Research hooks, inverse rounds and fault controls are private
-to their targets. There is no streaming, GUI, server or file-encryption product.
-
-## Evidence and scope
-
-- [Normative specification and 36-step plan](docs/spec_ko.md)
-- [API, ownership, cleanup and side-channel review limits](docs/api_ko.md)
-- [Bounded security research and unresolved questions](docs/security_ko.md)
-- [Measured performance, samples and comparison limits](docs/benchmark_ko.md)
-- [Discarded full-block optimization and reproduction](docs/optimization_ko.md)
-- [Plan numbers, actual commits and verification status](docs/progress_ko.md)
-
-Selected small research results live in `research/results/`. Performance samples
-and the rejected optimization decision live in `bench/results/`. Each record
-includes a core source fingerprint; Git commit identity is also retained when
-available. A source archive without Git can run the drivers and reports a null
-Git identity alongside the actual source fingerprint.
-
-The LE64 full-block candidate passed correctness/sanitizer/research checks but
-was slower on the selected same-host workloads, so the bytewise production core
-is retained. Benchmark wrappers include temporary payload buffering and OpenSSL
-context costs. Their different key/nonce sizes and acceleration levels are stated.
-Full-round security, key-lifetime/forgery bounds and protocol suitability remain
-unresolved; low-round observations are not claimed as full AEAD attacks.
-
-Source and Git history were written anew. No owner-selected distribution license
-has been declared. OpenSSL 3 is an external Apache-2.0-licensed dependency; its
-[license](https://github.com/openssl/openssl/blob/master/LICENSE.txt) is separate
-from this project's licensing. No OpenSSL implementation is vendored here.
-
-## Second-phase research
-
-The follow-up plan continues the existing history; it does not change the normative
-algorithm or public API. The follow-up plan covers logical steps 37–68. See [execution specification](docs/phase2_spec_ko.md),
-[research record](docs/phase2_research_ko.md), and [progress](docs/progress_ko.md).
-Steps 37–42 are complete: the exact P2 projected XOR probability is
-`279168614401 / 562949953421312` for uniform full-state input, input difference
-E383 and output bit1. Shared-carry integer counts for all eight initial conditions,
-exact BV64 path checks and rare full-state replay support this narrow result.
-It does not establish a P12/P16 or AEAD attack; E383 lies in the fixed IV area.
-
-The optional exact BV64 model requires the pinned dependency in
-`research/phase2/requirements.txt`. Enable `CRYPTO_BUILD_PHASE2_RESEARCH=ON`
-and build `phase2-model-check` for the C/Python/Z3 interval and inverse comparison.
-`phase2-local-check`, `phase2-paired-check` and `phase2-certify-p2` check the shared
-identities, bounded SAT witnesses and exact P2 result. `phase2-smoke` includes all four plus streaming/mode/archive integrity regressions;
-CTest includes six extra phase2 entries only when this option is enabled.
-This option defaults to OFF and does not add a solver dependency to the C library.
-
-
-The complete second-phase controller uses `research/phase2/default_manifest.json`
-with a7200-second whole-run budget, component deadlines, atomic checkpoints,
-Linux process-tree RSS monitoring and at most two solver children. Run it explicitly:
-
-```sh
-cmake --build build-phase2 --target phase2-full
-# For the same manifest/core/tool/binaries only:
-python research/phase2/run.py --suite full --build-dir build-phase2 --config Release --manifest research/phase2/default_manifest.json --output build-phase2/phase2-full --resume
-```
-
-`--suite smoke` uses a separately labeled small manifest; it is not the full sample
-campaign. Statistical significance and timing are not default CI pass/fail gates.
-The CI includes optional exact-research regressions and a separate manual full job.
-See [campaigns](docs/phase2_campaigns_ko.md), [AEAD models](docs/phase2_aead_ko.md),
-and [compiled code and performance](docs/phase2_implementation_ko.md).
-
-
-The [second-phase handoff](docs/phase2_handoff_ko.md) records the full finite execution,
-exact results, observations, unresolved conditions and reproduction limits. The full
-run completed nine components in1083.725 seconds; no production scalar change was
-adopted. Generic SMT returned112 timeouts. A separate bounded final replay verified
-three satisfying low-round assignments; the other109 conditions remain unresolved.
-This is not a full-round security proof or an AEAD attack claim.
+Detailed research documents remain in Korean. The owner has not selected a distribution license. OpenSSL 3 is an external dependency licensed separately under Apache-2.0.

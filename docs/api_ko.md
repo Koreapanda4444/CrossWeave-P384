@@ -51,3 +51,18 @@ AEAD 생성 코드를 objdump로 확인했다. cw_local은 XOR/AND/ADD/회전이
 OpenSSL 내부 기계어, microarchitecture, 스케줄링·fault·전력 분석은 미검사다.
 OPENSSL_cleanse 호출과 메모리0 검사는 레지스터/캐시/외부 복사본의 완전 소거를
 보장하지 않는다. 로그나 콜백으로 실제 key/state/평문을 출력하는 생산 경로는 없다.
+
+## CMake 설치와 외부 소비자
+
+```sh
+cmake -S . -B build-lib -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+cmake --build build-lib --config Release
+cmake --install build-lib --config Release --prefix /your/prefix
+cmake -S examples/consumer -B build-consumer -DCMAKE_PREFIX_PATH=/your/prefix
+cmake --build build-consumer --config Release
+ctest --test-dir build-consumer -C Release --output-on-failure
+```
+
+`find_package(CrossWeaveP384 CONFIG REQUIRED)`로 `CrossWeaveP384::crossweave`를 사용한다. OpenSSL 3.x Crypto는 패키지가 별도로 탐색하며 연구/벤치/Python/Z3는 설치 라이브러리 의존성이 아니다. GNU 표준 설치 디렉터리를 따르고 `CMAKE_INSTALL_INCLUDEDIR`도 변경할 수 있다. 연구·실패 주입·스칼라 후보 archive와 내부 헤더는 설치하지 않는다.
+
+CTest의 `installed_consumer`는 전체 구성 설치물을 이동한 뒤 별도 소스 사본에서 KAT·AEAD·인증 실패 시 출력 보존을 검사한다. `library_only_consumer`는 Python 탐색을 차단하고 연구 옵션을 모두 끈 별도 라이브러리를 사용자 지정 헤더 경로로 설치·이동해 검사한다.
