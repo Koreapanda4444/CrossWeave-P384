@@ -72,3 +72,18 @@ profiler 비율로 발행하지 않는다. 흡수/feedback·출력 복사와 검
 cmake --build build-continue --target phase2_profile
 python research/phase2/profile_run.py --build-dir build-continue --output build-continue/profile-new.json
 ```
+
+## 64번: 공개 회전 schedule 후보
+
+후보 하나는 cw_local의 alpha/beta를 동일한 (r,i) 공식으로 미리 계산한16×6의
+공개 uint8 schedule로 대체한다. 상태/key 값은 table index에 쓰지 않는다.
+AND·modulo add·rotate·순차 갱신·RC·API·정리/오류 원자성은 그대로다.
+scalar_candidate.c는 연구 전용이며 CRYPTO_BUILD_SCALAR_CANDIDATE 기본값 OFF다.
+기본 생산 경로는 아직 변경하지 않았다. candidate worker의1,176개 상태/구간/역변환을
+C/Python/Z3와 대조했고799개 인자/overlap/우선순위/실패 불변성 검사도 통과했다.
+
+측정 전에 performance_manifest.json에9 ABBA block·8조건·20,000회 paired bootstrap99,
+같은 block index를 조건 전체에 재표집하는 방식·seed·timer/warmup/nonce/checksum을
+동결했다. 전체 throughput 비율 기하평균99% 하한≥1.05, 모든 조건 하한≥0.97,
+객체 text 비율≤2를 검토한다. 최종 정확성·sanitizer와 새 측정이 끝나기 전에는
+후보를 기본 경로로 승격하지 않는다. 불확실하면 기존 코어를 유지한다.

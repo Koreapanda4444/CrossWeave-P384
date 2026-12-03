@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-model-check",
+  "manifest_hash": "7440e92179992ac0a9a019eea0ea3173469918d8aa11cf698f9642f6dc651b77",
+  "manifest": {
+    "input_model": "fixed boundary/carry and domain-separated deterministic full-state inputs; BV64",
+    "dataset_id": "model-check-v1",
+    "round_start": null,
+    "round_count": null,
+    "intervals": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        0
+      ]
+    ],
+    "planned_count": 1176,
+    "options": {
+      "solver": "concrete simplification; no SAT query"
+    }
+  },
+  "git_sha": "491b73d3cfb6afbdd5dcd0a2fe016c8508e7027b",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "f91565a32bf386a9710e7a8642171cd4f7e7a9e4d7cf7659b60399de8cc0e684",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "fixed boundary/carry and domain-separated deterministic full-state inputs; BV64",
+  "dataset_id": "model-check-v1",
+  "seed": "0x4357504832303236",
+  "planned_count": 1176,
+  "completed_count": 1176,
+  "query_count": 0,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 13.596854607000068,
+  "peak_memory_bytes": 43438080,
+  "compiler_or_solver_version": {
+    "solver": "5.4.1.0",
+    "python": "3.12.16"
+  },
+  "options": {
+    "solver": "concrete simplification; no SAT query"
+  },
+  "counts_or_witness": {
+    "three_way_states": 1176,
+    "constants_checked": 32,
+    "invalid_interval_cases": 5,
+    "truncated_record_rejected": true
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Finite implementation comparison, not a universal equivalence proof",
+    "Widths 4/8 only validate arithmetic semantics, not cipher strength",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "candidate": "public rotation-count schedules replacing repeated modulo arithmetic",
+  "blocks": 9,
+  "order_per_block": ["baseline", "candidate", "candidate", "baseline"],
+  "ad_bytes": 32,
+  "message_bytes": [16, 1024, 16384, 1048576],
+  "operations": ["encrypt", "decrypt"],
+  "bootstrap_repetitions": 20000,
+  "bootstrap_seed": 4852448204954939958,
+  "interval": "paired-block percentile bootstrap99%; resample same block indices across all8 conditions; quantiles0.005/0.995",
+  "adoption": {"geometric_mean_ratio_lower_bound": 1.05, "each_condition_ratio_lower_bound": 0.97, "max_object_text_ratio": 2.0},
+  "budget_seconds": 900,
+  "samples_per_benchmark_invocation": 5,
+  "nonce_policy": "existing benchmark: fresh key per invocation; increasing encryption nonces outside timed loop",
+  "checksum_policy": "existing benchmark volatile checksum; decrypt/negative correctness in every invocation",
+  "warmup_calls_per_invocation": 8,
+  "limitations": ["Nine blocks give limited uncertainty resolution; inconclusive means retain baseline", "GNU size text includes read-only tables; same host/compiler/API boundary only"]
+}
