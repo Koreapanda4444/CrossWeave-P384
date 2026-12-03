@@ -30,3 +30,7 @@ selection.py에 구현했고 각 라운드2개, 총20개 후보 및 솔버용 �
 선정표는 differential-selection.json, 수행 요약은 discovery-summary.json이다.
 탐색의 수많은 셀을 확인용 검정군으로 해석하지 않는다. 전체 집계는 build 아래 보존했다.
 파일명 정리 전의 선행 탐색과 정리 후의 본 실행은 별개이며 count를 섞지 않았다.
+
+46번은 동결20후보×4개 새 dataset×262,144, 총20,971,520쌍을
+50.326초에 완료했다. 탐색과 다른 case_id를 사용하고80개 검정군을 보정했다.
+선정표를 손상하면 hash 검사에서 거부한다. 전체 확인 결과는 differential-holdout.json이다.

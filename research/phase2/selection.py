@@ -28,6 +28,8 @@ def select_discovery(result):
 
 
 def holdout_manifest(selection,n=2**18,budget=900):
+    payload={k:selection[k] for k in ('selected','solver_deltas','tie_rule')}
+    if campaign.digest(payload)!=selection['selection_hash']:raise ValueError('selection hash mismatch')
     if len(selection['selected'])!=20:raise ValueError('20 frozen candidates required')
     return dict(schema_version=1,experiment_id='differential-holdout',budget_seconds=budget,statistical_family=80,
         worker_memory_limit_bytes=3*1024**3,selection_hash=selection['selection_hash'],
