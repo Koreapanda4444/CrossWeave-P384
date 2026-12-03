@@ -117,4 +117,5 @@ git log --reverse --format='%H %s'
 | 44 | `953aa7b658ab1fb5ee63db7ccd350267dce4b115` | 7라운드×4dataset×262,144=7,340,032쌍 완료; family28·Wilson99·log-p/보정 및 실제 수행량 보존 |
 | 45 | `7b1988035b0132aa137eef967e20b2eb2318fac3` | 406차분×10라운드×4096=16,629,760쌍 완료; 384bit 순위/동률·20후보·4Δ·선정hash 동결 |
 | 46 | `4e3bd2787d3bedd95327caaed90ce25548577496` | 20후보×4dataset×262,144=20,971,520쌍 확인 완료; family80·선정hash 검사·탐색 표본 비재사용 |
-| 47 | 이 행을 포함한 커밋 | 실제 384bit HW 제약·112질의 유한 실행기·자식 hard deadline/메모리·SAT C/Python 재생; P0 SAT/UNSAT·잘못된 bound 거부 확인 |
+| 47 | `26307ebb2be227116257286bbcf0cb992a9fa45f` | 실제 384bit HW 제약·112질의 유한 실행기·자식 hard deadline/메모리·SAT C/Python 재생; P0 SAT/UNSAT·잘못된 bound 거부 확인 |
+| 48 | 이 행을 포함한 커밋 | 차분44,941,312쌍·family28/80·P3 독립 재현·P4이상 제한된 음성 관측과 solver 진행 상태/미해결 구분 |
