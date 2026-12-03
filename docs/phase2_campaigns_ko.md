@@ -149,3 +149,9 @@ FWER0.01의 성과로 포장하지 않는다. 긴 제약의 timeout은 판단 �
 multiround-constraints.json에 모든 조건/이유를 저장했다. 비동기 실행 동안 문서 커밋이
 진행되어 git_sha는 종료 시점에 수집되었으며, 출발 SHA와 시작 시 core/tool 지문을
 별도 보존했다. 초기 P0 SAT/UNSAT 재생 회귀는 이 full 캠페인과 별도다.
+
+선정 자료 최종 점검에서47번 P0 SAT smoke의 저장 사본 하나에 음성시험 bound0이
+참조 alias로 섞인 것을 발견했다. 실제 engine 원본·Z3 SAT·정상 재생은 bound1이었고
+원본 JSON은 그대로 남아 있었다. 검증된 원본으로 복원하고 음성시험은 deep copy로
+분리했다. 저장된 정상 witness6개를 모두 C/Python에서 다시 재생했다. 이는 fixture
+저장 오류이며112개 full 질의나 P2 계수·확인 표본을 수정한 것이 아니다.

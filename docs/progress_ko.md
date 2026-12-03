@@ -137,4 +137,5 @@ git log --reverse --format='%H %s'
 | 63 | `491b73d3cfb6afbdd5dcd0a2fe016c8508e7027b` | 전체AEAD8조건 실제 P12/P16·할당/검증/정리 횟수와 inclusive 비용 계측; serialization/clean 중첩·계측 overhead 한계 명시 |
 | 64 | `de8444a21db33073c137bd5a438406bed6c81090` | 공개 r/i 회전schedule scalar 후보1개·기본OFF·1,176 대조/799계약 통과; 9ABBA/8조건/99%구간/채택규칙 사전 동결 |
 | 65 | `28ae9160abe266ac2ad3ef0e43731a65feed9603` | 후보 Release/ASan-UBSan34/34·독립대조 통과; 9ABBA 새 확인99%하한1.019<1.05로 기각·원래코어 유지·원시 측정/비교 보존 |
-| 66 | 이 행을 포함한 커밋 | 실제 full/smoke CLI·7200초/자식/RSS감시·누적예산/재개·최종Release/ASan-UBSan35/35·기본library무솔버·6개CI/수동full 통합 |
+| 66 | `02079573ebcb8e803424b8f90ebdacdfb1befdec` | 실제 full/smoke CLI·7200초/자식/RSS감시·누적예산/재개·최종Release/ASan-UBSan35/35·기본library무솔버·6개CI/수동full 통합 |
+| 47-자료수정 | 이 행을 포함한 커밋 | 음성 bound가 alias로 섞인 P0 smoke 저장사본을 검증된 원본으로 복원; deep-copy 음성거부·정상witness6개 C/Python 재생 |

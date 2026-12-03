@@ -81,7 +81,7 @@
           "output_prime_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
           "condition": {
             "kind": "hamming_weight_le",
-            "bound": 0
+            "bound": 1
           }
         }
       },
@@ -112,5 +112,11 @@
     "Two children capped at1536MiB AS each on Linux; parent separate; Windows has no RLIMIT enforcement",
     "Peak memory measures this Python process, not child C processes; unavailable on Windows",
     "No full-round security or AEAD attack claim"
-  ]
+  ],
+  "negative_control": {
+    "condition_bound": 0,
+    "status": "rejected",
+    "method": "deep copy; positive witness unchanged"
+  },
+  "archive_correction": "Restored unmutated engine result; inline negative-control test previously aliased the positive witness dictionary after validation"
 }
