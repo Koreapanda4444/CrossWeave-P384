@@ -101,7 +101,7 @@ git log --reverse --format='%H %s'
 ## 2차 연구 — 현재 실행 범위37–42
 
 기존39개 이력과 규범 사양·공개 API·고정 벡터를 유지한다. 2차 전체 계획은37–68이며
-이번 작업의 실행 범위는37–42다. 원격 HEAD는1차 출발 SHA와 일치했다.
+첫 구간은37–42였으며 현재43–68을 이어서 수행한다. 원격 HEAD는1차 출발 SHA와 일치했다.
 1차 관측 인용과 새 실행·정확식 인증을 구분한다. 아직 완료되지 않은 계획은 완료로 세지 않는다.
 
 | 계획 | 원격 SHA | 검증 |
@@ -112,4 +112,5 @@ git log --reverse --format='%H %s'
 | 40 | `2ccbfc622f841a3350247d3a86b673d1aeb29bb0` | 96개 공유 BV64 항등식 UNSAT; 경계3,456쌍; carry8조건×32,768 완전 열거와 DP 일치·독립 곱 반례 |
 | 41 | `51a2fc1ed3b759067f790bb5e085879642f0b41d` | 실제 상태쌍5질의: SAT3·UNSAT1·P16 timeout1; SMT-LIB와 witness 보존, C/Python 재생·손상5종 거부 |
 | 41-수정 | `eb437acf85e7d7d11426fd52117071383769fa82` | SMT-LIB 미지원 메모리 옵션 수정; 저장파일 파싱·4질의 독립 재실행 및 전체 witness 재검증 |
-| 42 | 이 행을 포함한 커밋 | P2 비트 경로4개 UNSAT·8 carry 조건 동일 정확 분수·희귀2경로 C/Python/Z3 재생; 최종Release33/33·새 sanitizer4/4·smoke·원본 보존 |
+| 42 | `def8671f94d66e53643405e080a17a91fe2f4f05` | P2 비트 경로4개 UNSAT·8 carry 조건 동일 정확 분수·희귀2경로 C/Python/Z3 재생; 최종Release33/33·새 sanitizer4/4·smoke·원본 보존 |
+| 43 | 이 행을 포함한 커밋 | 배치 C 집계·SHAKE/LE 생성·stable 통계·지문/checkpoint/예산 구현; 독립384bit 집계·정확 작은n·중단재개 동등성 통과 |

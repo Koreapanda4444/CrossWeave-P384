@@ -39,3 +39,13 @@ if(BUILD_TESTING)
     $<TARGET_FILE:phase2_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/p2-certificate.json)
   set_tests_properties(phase2_p2_certificate PROPERTIES LABELS phase2 TIMEOUT 120)
 endif()
+add_executable(phase2_campaign_worker campaign_worker.c)
+target_include_directories(phase2_campaign_worker PRIVATE ${PROJECT_SOURCE_DIR}/src)
+target_link_libraries(phase2_campaign_worker PRIVATE crossweave cw_options)
+add_custom_target(phase2-campaign-check
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_campaign.py $<TARGET_FILE:phase2_campaign_worker>
+  DEPENDS phase2_campaign_worker VERBATIM)
+if(BUILD_TESTING)
+  add_test(NAME phase2_campaign COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_campaign.py $<TARGET_FILE:phase2_campaign_worker>)
+  set_tests_properties(phase2_campaign PROPERTIES LABELS phase2 TIMEOUT 60)
+endif()

@@ -97,8 +97,7 @@ from this project's licensing. No OpenSSL implementation is vendored here.
 ## Second-phase research
 
 The follow-up plan continues the existing history; it does not change the normative
-algorithm or public API. The current work covers logical steps 37–42 of the full
-37–68 plan. See [execution specification](docs/phase2_spec_ko.md),
+algorithm or public API. The follow-up plan covers logical steps 37–68. See [execution specification](docs/phase2_spec_ko.md),
 [research record](docs/phase2_research_ko.md), and [progress](docs/progress_ko.md).
 Steps 37–42 are complete: the exact P2 projected XOR probability is
 `279168614401 / 562949953421312` for uniform full-state input, input difference
