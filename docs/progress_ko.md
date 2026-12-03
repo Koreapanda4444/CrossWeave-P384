@@ -130,4 +130,5 @@ git log --reverse --format='%H %s'
 | 56 | `38610ffee4dc8da357aa893f17712867b22957ee` | 실제 full/tail 대입·capacity 합류 iff·P12/P16 구간1,512검사; 프레이밍10,404/인코딩9,801 재현·C/Python 일치 |
 | 57 | `11c01cabb62fd6a016371b4a7e2a3362741b63e1` | 실제 P16=Q◦P12·Q r12..15; SpongeDuplex Algorithm3/Lemma7/Theorem1 PDF10–12쪽 직접 대조·가정/변수 대응·불일치 명시 |
 | 58 | `73be2efaee5a401c277cf3d3a6248b78fda190a5` | 조건부 장벽평가: IV/키-capacity/합류3가설 평가완료·실행가능0·공격 not_run/질의0 명시; stub 없음 |
-| 59 | 이 행을 포함한 커밋 | qE/qV/σ/u·실제 호출수·16MiB/키수명 분리; union bound의 미증명 단일사용자 경계와 추가속성 한계 명시 |
+| 59 | `26f34c2631ac01730727608ec2ec5e44c03a3f6b` | qE/qV/σ/u·실제 호출수·16MiB/키수명 분리; union bound의 미증명 단일사용자 경계와 추가속성 한계 명시 |
+| 60 | 이 행을 포함한 커밋 | 실제 합류/prefix/프레이밍·oracle 계약과 공격 성과 구분; 환원/도달분포/상관순열/키수명 증명 의무 인계 |
