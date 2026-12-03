@@ -63,7 +63,7 @@ def worker_count(worker,case,raw,timeout,memory_limit=None):
 
 
 def run(worker,manifest,output,*,resume=False,max_chunks=None):
-    begun=time.monotonic();deadline=begun+manifest['budget_seconds'];output=pathlib.Path(output)
+    begun=time.monotonic();output=pathlib.Path(output)
     output.mkdir(parents=True,exist_ok=True);checkpoints=output/'checkpoints';checkpoints.mkdir(exist_ok=True)
     core=evidence.identity();identity=dict(manifest_hash=digest(manifest),core_fingerprint=core['core_source_sha256'],tool_fingerprint=evidence.tool_fingerprint(),binary_fingerprint=hashlib.sha256(pathlib.Path(worker).read_bytes()).hexdigest())
     marker=output/'identity.json'
@@ -75,6 +75,12 @@ def run(worker,manifest,output,*,resume=False,max_chunks=None):
     elif resume:
         raise ValueError('no checkpoint identity to resume')
     evidence.save(marker,identity)
+    runtime=output/'runtime.json'
+    previous=json.loads(runtime.read_text()) if resume and runtime.exists() else dict(elapsed_seconds=0,reserved_seconds=0)
+    old_elapsed=previous['elapsed_seconds']+previous.get('reserved_seconds',0)
+    deadline=begun+max(0,manifest['budget_seconds']-old_elapsed)
+    def clock_checkpoint(reserve=0):
+        evidence.save(runtime,dict(elapsed_seconds=old_elapsed+time.monotonic()-begun,reserved_seconds=reserve))
     rows=[];chunks=0;stop='finite manifest completed'
     for index,c in enumerate(manifest['cases']):
         path=checkpoints/f'{index:05d}.json';width=4761 if c.get('mode')=='linear' else (1 if c['output_bit']<384 else 384)
@@ -87,12 +93,13 @@ def run(worker,manifest,output,*,resume=False,max_chunks=None):
             n=min(CHUNK,c['n']-cell['completed_count'])
             raw=samples(c,cell['next_chunk'],n)
             try:
-                got=worker_count(worker,c,raw,max(.001,deadline-time.monotonic()),manifest.get('worker_memory_limit_bytes'))
+                remaining=max(.001,min(30,deadline-time.monotonic()));clock_checkpoint(remaining)
+                got=worker_count(worker,c,raw,remaining,manifest.get('worker_memory_limit_bytes'))
             except subprocess.TimeoutExpired:
                 stop='worker reached component deadline';break
             cell['counts']=[a+b for a,b in zip(cell['counts'],got['counts'])]
             cell['completed_count']+=n;cell['next_chunk']+=1;chunks+=1
-            evidence.save(path,cell)
+            evidence.save(path,cell);clock_checkpoint()
         row=dict(**c,**cell,status='complete' if cell['completed_count']==c['n'] else ('incomplete' if cell['completed_count'] else 'not_run'))
         family=manifest.get('statistical_family')
         if family and row['completed_count']:
@@ -111,6 +118,9 @@ def run(worker,manifest,output,*,resume=False,max_chunks=None):
         result['memory_measurement']='conservative sum of parent and single-child lifetime RSS maxima; child RLIMIT_AS on Linux when requested'
     except ImportError:
         result['memory_measurement']='process-tree RSS not available on this platform'
+    result['elapsed_seconds']=old_elapsed+time.monotonic()-begun
+    result['query_count_definition']='committed unique sample permutation calls; an interrupted in-flight chunk may add discarded work'
+    clock_checkpoint()
     evidence.save(output/'result.json',result);return result
 
 

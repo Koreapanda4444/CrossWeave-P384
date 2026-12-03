@@ -24,7 +24,8 @@ cmake --build build --config Release --target research-full
 cmake --build build --config Release --target bench
 ```
 
-The complete configuration has 29 CTest entries. `check-differential` checks
+The first-phase configuration has 29 CTest entries; enabling second-phase research
+adds six deterministic entries (35 total). `check-differential` checks
 13,472 deterministic permutation results/inversions and 400 AEAD cases. It is
 implementation comparison, distinct from differential cryptanalysis.
 The long research and benchmark targets are explicit, not default CTest steps.
@@ -112,3 +113,20 @@ and build `phase2-model-check` for the C/Python/Z3 interval and inverse comparis
 identities, bounded SAT witnesses and exact P2 result. `phase2-smoke` runs all four;
 CTest includes four extra phase2 entries only when this option is enabled.
 This option defaults to OFF and does not add a solver dependency to the C library.
+
+
+The complete second-phase controller uses `research/phase2/default_manifest.json`
+with a7200-second whole-run budget, component deadlines, atomic checkpoints,
+Linux process-tree RSS monitoring and at most two solver children. Run it explicitly:
+
+```sh
+cmake --build build-phase2 --target phase2-full
+# For the same manifest/core/tool/binaries only:
+python research/phase2/run.py --suite full --build-dir build-phase2 --config Release --manifest research/phase2/default_manifest.json --output build-phase2/phase2-full --resume
+```
+
+`--suite smoke` uses a separately labeled small manifest; it is not the full sample
+campaign. Statistical significance and timing are not default CI pass/fail gates.
+The CI includes optional exact-research regressions and a separate manual full job.
+See [campaigns](docs/phase2_campaigns_ko.md), [AEAD models](docs/phase2_aead_ko.md),
+and [compiled code and performance](docs/phase2_implementation_ko.md).

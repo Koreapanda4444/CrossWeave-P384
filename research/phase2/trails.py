@@ -19,20 +19,36 @@ def make_manifest(selection):
                  for d,delta in enumerate(deltas) for r in campaign.FIXED_ROUNDS for w in (8,16,32,64)])
 
 
-def run(worker,manifest,output):
+def run(worker,manifest,output,resume=False):
     output=pathlib.Path(output);output.mkdir(parents=True,exist_ok=True);begun=time.monotonic();deadline=begun+manifest['total_budget_seconds']
-    captured=dict(core_fingerprint=evidence.identity()['core_source_sha256'],tool_fingerprint=evidence.tool_fingerprint())
+    worker_bytes=pathlib.Path(worker).read_bytes();asan_worker=b'__asan_init' in worker_bytes
+    captured=dict(binary_fingerprint=__import__('hashlib').sha256(worker_bytes).hexdigest(),git_sha=evidence.identity()['core_git_sha'],core_fingerprint=evidence.identity()['core_source_sha256'],tool_fingerprint=evidence.tool_fingerprint())
+    identity=dict(binary_fingerprint=captured['binary_fingerprint'],manifest_hash=campaign.digest(manifest),core_fingerprint=captured['core_fingerprint'],tool_fingerprint=captured['tool_fingerprint'])
+    marker=output/'trail-identity.json'
+    if marker.exists():
+        if not resume or json.loads(marker.read_text())!=identity:raise ValueError('trail resume identity mismatch')
+    elif resume:raise ValueError('missing trail checkpoint identity')
+    evidence.save(marker,identity)
+    inflight=output/'inflight';inflight.mkdir(exist_ok=True)
     evidence.save(output/'manifest.json',manifest)
     def one(q):
-        start=time.monotonic();path=output/(q['id']+'.json')
+        start=time.monotonic();path=output/(q['id']+'.json');pending=inflight/(q['id']+'.json')
+        if resume and path.exists():
+            row=json.loads(path.read_text())
+            if row.get('query')!=q:raise ValueError('query checkpoint mismatch')
+            return row
+        if resume and pending.exists():
+            row=dict(query=q,solver_result='timeout',reason_unknown='previous in-flight process interrupted; attempt not retried',elapsed_seconds=15)
+            evidence.save(path,row);pending.unlink();return row
+        evidence.save(pending,q)
         remaining=deadline-time.monotonic()
         if remaining<=0:return dict(query=q,solver_result='not_run',reason_unknown='suite deadline before dispatch',elapsed_seconds=0)
         try:
-            subprocess.run([sys.executable,str(pathlib.Path(__file__).with_name('trail_child.py')),'--query',json.dumps(q),'--worker',str(worker),'--output',str(path)],check=True,timeout=min(15,remaining),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+            subprocess.run([sys.executable,str(pathlib.Path(__file__).with_name('trail_child.py')),'--query',json.dumps(q),'--worker',str(worker),'--output',str(path)]+(['--sanitizer-replay'] if asan_worker else []),check=True,timeout=min(15,remaining),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
             row=json.loads(path.read_text());row['query']=q
         except subprocess.TimeoutExpired:
             row=dict(query=q,solver_result='timeout',reason_unknown='external whole-process 15s deadline; solver/model/replay may be interrupted')
-        row['elapsed_seconds']=time.monotonic()-start;evidence.save(path,row);return row
+        row['elapsed_seconds']=time.monotonic()-start;evidence.save(path,row);pending.unlink(missing_ok=True);return row
     with ThreadPoolExecutor(max_workers=manifest['workers']) as pool:
         rows=list(pool.map(one,manifest['queries']))
     # Any known SAT must remain feasible at a looser weight bound.
@@ -43,7 +59,7 @@ def run(worker,manifest,output):
     result=evidence.record('phase2-multiround-constraints',dict(manifest,planned_count=len(manifest['queries'])),dict(queries=rows),begun,queries=sum(r['solver_result']!='not_run' for r in rows),
             limitations=['SAT is existence only; UNSAT is limited to explicit full-state XOR/round/weight conditions',
                          'Timeout/unknown/memory-limit are unresolved, including any query interrupted during model construction',
-                         'Two children capped at1536MiB AS each on Linux; parent separate; Windows has no RLIMIT enforcement'])
+                         'AS cap omitted for ASan-instrumented replay worker; solver cap remains; otherwise Linux child1536MiB AS; unsupported platforms have no RLIMIT enforcement' if asan_worker else 'Linux children1536MiB AS each plus solver cap; unsupported platforms have no RLIMIT enforcement'])
     result.update(captured)
     result['status']='complete' if not any(r['solver_result']=='not_run' for r in rows) else 'incomplete'
     result['completed_count']=sum(r['solver_result']!='not_run' for r in rows)

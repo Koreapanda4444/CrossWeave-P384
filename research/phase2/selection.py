@@ -4,7 +4,7 @@ import json
 import campaign
 
 
-def select_discovery(result):
+def select_discovery(result,expected_n=4096):
     if result['status']!='complete':
         raise ValueError('complete discovery required for planned holdout selection')
     rows=result['counts_or_witness']['rows'];selected=[];ranked=[]
@@ -12,13 +12,13 @@ def select_discovery(result):
         pool=[]
         for row in rows:
             if row['round_count']!=rounds:continue
-            if row['completed_count']!=4096 or len(row['counts'])!=384:
+            if row['completed_count']!=expected_n or len(row['counts'])!=384:
                 raise ValueError('unexpected full-discovery shape')
-            for bit,k in enumerate(row['counts']):pool.append((abs(2*k-4096),row['delta_id'],bit,k,row))
+            for bit,k in enumerate(row['counts']):pool.append((abs(2*k-expected_n),row['delta_id'],bit,k,row))
         pool.sort(key=lambda x:(-x[0],x[1],x[2]))
         ranked += [(x[0],rounds,x[1],x[2],x[4]['delta_hex']) for x in pool]
         for score,di,bit,k,row in pool[:2]:
-            selected.append(dict(round_count=rounds,delta_id=di,output_bit=bit,k=k,n=4096,delta_hex=row['delta_hex']))
+            selected.append(dict(round_count=rounds,delta_id=di,output_bit=bit,k=k,n=expected_n,delta_hex=row['delta_hex']))
     ranked.sort(key=lambda x:(-x[0],x[1],x[2],x[3]));deltas=[campaign.differences()[383]]
     for _,rounds,di,bit,delta in ranked:
         if delta not in deltas:deltas.append(delta)

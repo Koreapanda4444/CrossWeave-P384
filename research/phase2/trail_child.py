@@ -5,7 +5,7 @@ import pathlib
 import sys
 import time
 begun=time.monotonic()
-if sys.platform.startswith('linux'):
+if sys.platform.startswith('linux') and '--sanitizer-replay' not in sys.argv:
     import resource
     resource.setrlimit(resource.RLIMIT_AS,(1536*1024**2,1536*1024**2))
 import z3
@@ -24,7 +24,7 @@ def run(q,worker):
     status=str(verdict)
     if verdict==z3.unknown:
         status='memory_limit' if reason and 'memory' in reason.lower() else ('timeout' if reason and ('timeout' in reason.lower() or 'canceled' in reason.lower()) else 'unknown')
-    result=dict(solver_result=status,reason_unknown=reason,query=q,elapsed_seconds=time.monotonic()-begun,solver_version=z3.get_full_version(),options=dict(random_seed=0,max_memory_mib=1280,whole_process_deadline_seconds=15))
+    result=dict(solver_result=status,reason_unknown=reason,query=q,elapsed_seconds=time.monotonic()-begun,solver_version=z3.get_full_version(),options=dict(random_seed=0,max_memory_mib=1280,whole_process_deadline_seconds=15,address_space_cap_mib=None if '--sanitizer-replay' in sys.argv else 1536))
     if verdict==z3.sat:
         m=solver.model()
         def pack(state):return b''.join(m.eval(v,model_completion=True).as_long().to_bytes(8,'little') for v in state).hex()
@@ -33,7 +33,7 @@ def run(q,worker):
     return result
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--query',required=True);p.add_argument('--worker',required=True,type=pathlib.Path);p.add_argument('--output',required=True,type=pathlib.Path);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--query',required=True);p.add_argument('--worker',required=True,type=pathlib.Path);p.add_argument('--output',required=True,type=pathlib.Path);p.add_argument('--sanitizer-replay',action='store_true');a=p.parse_args()
     try:r=run(json.loads(a.query),a.worker.resolve())
     except (MemoryError,z3.Z3Exception) as exc:
         if 'memory' not in str(exc).lower() and not isinstance(exc,MemoryError):raise

@@ -86,3 +86,22 @@ if(CRYPTO_BUILD_SCALAR_CANDIDATE)
     target_compile_definitions(phase2_candidate_benchmark PRIVATE _POSIX_C_SOURCE=200809L)
   endif()
 endif()
+execute_process(COMMAND ${Python3_EXECUTABLE} -c "import z3"
+  RESULT_VARIABLE phase2_solver_missing OUTPUT_QUIET ERROR_QUIET)
+if(phase2_solver_missing)
+  message(FATAL_ERROR "Optional phase2 research requires Z3: python -m pip install -r research/phase2/requirements.txt")
+endif()
+add_custom_target(phase2-integrated-check
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_integrated.py --build-dir ${PROJECT_BINARY_DIR}
+  DEPENDS phase2_worker phase2_campaign_worker phase2_analysis_worker VERBATIM)
+add_dependencies(phase2-smoke phase2-campaign-check phase2-integrated-check)
+add_custom_target(phase2-full
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/run.py --suite full
+    --build-dir ${PROJECT_BINARY_DIR} --config $<CONFIG>
+    --manifest ${CMAKE_CURRENT_SOURCE_DIR}/default_manifest.json
+    --output ${PROJECT_BINARY_DIR}/phase2-full
+  DEPENDS phase2_worker phase2_campaign_worker phase2_analysis_worker VERBATIM)
+if(BUILD_TESTING)
+  add_test(NAME phase2_integrated COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_integrated.py --build-dir ${PROJECT_BINARY_DIR})
+  set_tests_properties(phase2_integrated PROPERTIES LABELS phase2 TIMEOUT 120)
+endif()

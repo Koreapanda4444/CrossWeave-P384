@@ -4,6 +4,11 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      run_full_research:
+        description: Run the bounded7200-second second-phase campaign
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -77,3 +82,54 @@ jobs:
         env:
           UBSAN_OPTIONS: halt_on_error=1
         run: ctest --test-dir build-sanitize --output-on-failure
+
+  phase2:
+    name: Exact second-phase regressions
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install optional research dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y libssl-dev
+          python -m pip install -r research/phase2/requirements.txt
+      - name: Configure research without scalar candidate
+        run: cmake -S . -B build-phase2 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON
+      - name: Build and deterministic checks
+        run: |
+          cmake --build build-phase2 --parallel 2
+          ctest --test-dir build-phase2 --output-on-failure
+          cmake --build build-phase2 --target phase2-smoke
+  phase2_full:
+    name: Manual bounded second-phase campaign
+    if: github.event_name == 'workflow_dispatch' && inputs.run_full_research
+    runs-on: ubuntu-24.04
+    timeout-minutes: 135
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install optional research dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y libssl-dev
+          python -m pip install -r research/phase2/requirements.txt
+      - name: Configure and build
+        run: |
+          cmake -S . -B build-phase2 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON
+          cmake --build build-phase2 --parallel 2
+      - name: Full finite campaign
+        run: cmake --build build-phase2 --target phase2-full
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: bounded-phase2-research
+          path: build-phase2/phase2-full
+          retention-days: 14

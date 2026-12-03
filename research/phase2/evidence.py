@@ -85,6 +85,6 @@ def states():
 
 def executable(build,name,config='Release'):
     build=pathlib.Path(build)
-    for path in (build/name,build/(name+'.exe'),build/'research'/'phase2'/name,build/'research'/'phase2'/(name+'.exe'),build/'research'/'phase2'/config/(name+'.exe')):
+    for path in (build/name,build/(name+'.exe'),build/config/(name+'.exe'),build/'research'/'phase2'/name,build/'research'/'phase2'/(name+'.exe'),build/'research'/'phase2'/config/(name+'.exe')):
         if path.is_file():return path.resolve()
     raise FileNotFoundError(f'{name} not found under {build}; configure/build the optional phase2 tools')

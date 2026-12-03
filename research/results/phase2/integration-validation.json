@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-integration-validation",
+  "status": "complete",
+  "git_sha": "28ae9160abe266ac2ad3ef0e43731a65feed9603",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "4df56dc82263d72fcf72853ed3e63e4cbdad3c4b46e4a6bb1dd40f14c85fb3d9",
+  "counts_or_witness": {
+    "ctest": {
+      "release": 35,
+      "asan_ubsan": 35
+    },
+    "smoke_target": true,
+    "cli_smoke_interrupted_fixed_samples": 17,
+    "cli_smoke_fixed_planned_samples": 476,
+    "cli_smoke_resumed_components": 9,
+    "linux_child_memory_monitor_64_mib_test": true,
+    "production_library_without_solver": true,
+    "workflow_yaml_parsed": true
+  },
+  "limitations": [
+    "Local LSan excluded under ptrace; CI default leak detection remains enabled",
+    "CLI smoke counts were validated before the monitor implementation correction; its old peak is not used",
+    "Whole default full execution is performed after this integration commit"
+  ]
+}
