@@ -1,0 +1,147 @@
+{
+  "selected": [
+    {
+      "round_count": 1,
+      "rotation": 1,
+      "output_bit": 0,
+      "k": 0,
+      "n": 4096
+    },
+    {
+      "round_count": 1,
+      "rotation": 1,
+      "output_bit": 12,
+      "k": 0,
+      "n": 4096
+    },
+    {
+      "round_count": 2,
+      "rotation": 1,
+      "output_bit": 293,
+      "k": 4096,
+      "n": 4096
+    },
+    {
+      "round_count": 2,
+      "rotation": 1,
+      "output_bit": 294,
+      "k": 4096,
+      "n": 4096
+    },
+    {
+      "round_count": 3,
+      "rotation": 16,
+      "output_bit": 186,
+      "k": 1932,
+      "n": 4096
+    },
+    {
+      "round_count": 3,
+      "rotation": 1,
+      "output_bit": 229,
+      "k": 2145,
+      "n": 4096
+    },
+    {
+      "round_count": 4,
+      "rotation": 8,
+      "output_bit": 179,
+      "k": 2168,
+      "n": 4096
+    },
+    {
+      "round_count": 4,
+      "rotation": 16,
+      "output_bit": 25,
+      "k": 2158,
+      "n": 4096
+    },
+    {
+      "round_count": 5,
+      "rotation": 8,
+      "output_bit": 203,
+      "k": 1917,
+      "n": 4096
+    },
+    {
+      "round_count": 5,
+      "rotation": 16,
+      "output_bit": 74,
+      "k": 2151,
+      "n": 4096
+    },
+    {
+      "round_count": 6,
+      "rotation": 16,
+      "output_bit": 97,
+      "k": 1945,
+      "n": 4096
+    },
+    {
+      "round_count": 6,
+      "rotation": 32,
+      "output_bit": 12,
+      "k": 2151,
+      "n": 4096
+    },
+    {
+      "round_count": 7,
+      "rotation": 32,
+      "output_bit": 225,
+      "k": 1927,
+      "n": 4096
+    },
+    {
+      "round_count": 7,
+      "rotation": 8,
+      "output_bit": 12,
+      "k": 1948,
+      "n": 4096
+    },
+    {
+      "round_count": 8,
+      "rotation": 16,
+      "output_bit": 51,
+      "k": 1945,
+      "n": 4096
+    },
+    {
+      "round_count": 8,
+      "rotation": 8,
+      "output_bit": 117,
+      "k": 1946,
+      "n": 4096
+    },
+    {
+      "round_count": 12,
+      "rotation": 16,
+      "output_bit": 66,
+      "k": 1939,
+      "n": 4096
+    },
+    {
+      "round_count": 12,
+      "rotation": 32,
+      "output_bit": 2,
+      "k": 2149,
+      "n": 4096
+    },
+    {
+      "round_count": 16,
+      "rotation": 32,
+      "output_bit": 182,
+      "k": 2169,
+      "n": 4096
+    },
+    {
+      "round_count": 16,
+      "rotation": 16,
+      "output_bit": 340,
+      "k": 2162,
+      "n": 4096
+    }
+  ],
+  "source_manifest_hash": "ed50d9a209b023a83bab2d1d42f56349230880abb1867bbacf1474fbdf13a6b3",
+  "tie_rule": "absolute bias descending, rotation then bit ascending",
+  "selection_hash": "8b97a5a536035d4c680db56ec64d6636a7e0214e5d992c1b475ef3f2d6f8a0fa"
+}

@@ -94,3 +94,9 @@ correlation·효과 크기·pointwise Wilson99·안정적 log-p를 linear-holdou
 순열의 어떤 출력 좌표의 차수는 적어도12다. 이는 exact 존재 증거이며 차수 상한,
 integral 또는 전역 모든 base의 성질은 아니다. 정규화 base72개·요약·선정 출력을
 cube-derivatives.json에 저장하고 전체720행은 build 아래 보존했다.
+
+52번은실제 RC를 포함한4회전×10라운드×4096개 입력을 탐색하고, 동결한20개
+(회전,출력bit) 후보를4개 새dataset×65,536개 입력에서 확인했다. 확인은5,242,880쌍이며
+family80이다.9개 입력×4회전의384bit count를 독립 Python과 대조했다.
+상수 제거 순열의 결과를 원래 순열로 대신하지 않았다. rotation-selection/discovery/holdout
+JSON에 순위·도메인·hash·모든 실제 확인 count를 저장했다.
