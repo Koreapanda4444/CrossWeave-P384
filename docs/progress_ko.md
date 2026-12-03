@@ -113,4 +113,5 @@ git log --reverse --format='%H %s'
 | 41 | `51a2fc1ed3b759067f790bb5e085879642f0b41d` | 실제 상태쌍5질의: SAT3·UNSAT1·P16 timeout1; SMT-LIB와 witness 보존, C/Python 재생·손상5종 거부 |
 | 41-수정 | `eb437acf85e7d7d11426fd52117071383769fa82` | SMT-LIB 미지원 메모리 옵션 수정; 저장파일 파싱·4질의 독립 재실행 및 전체 witness 재검증 |
 | 42 | `def8671f94d66e53643405e080a17a91fe2f4f05` | P2 비트 경로4개 UNSAT·8 carry 조건 동일 정확 분수·희귀2경로 C/Python/Z3 재생; 최종Release33/33·새 sanitizer4/4·smoke·원본 보존 |
-| 43 | 이 행을 포함한 커밋 | 배치 C 집계·SHAKE/LE 생성·stable 통계·지문/checkpoint/예산 구현; 독립384bit 집계·정확 작은n·중단재개 동등성 통과 |
+| 43 | `027e8f06822aeb52c79b9f95b224ba786ab4a241` | 배치 C 집계·SHAKE/LE 생성·stable 통계·지문/checkpoint/예산 구현; 독립384bit 집계·정확 작은n·중단재개 동등성 통과 |
+| 44 | 이 행을 포함한 커밋 | 7라운드×4dataset×262,144=7,340,032쌍 완료; family28·Wilson99·log-p/보정 및 실제 수행량 보존 |

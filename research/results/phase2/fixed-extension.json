@@ -1,0 +1,1168 @@
+{
+  "schema_version": 1,
+  "experiment_id": "fixed-bias-extension",
+  "manifest_hash": "47aee1696147e5b345264ab17edf43e361475b9d35ec6ab286b7ef3e29d6c25e",
+  "manifest": {
+    "schema_version": 1,
+    "experiment_id": "fixed-bias-extension",
+    "budget_seconds": 300,
+    "statistical_family": 28,
+    "worker_memory_limit_bytes": 3221225472,
+    "cases": [
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3
+      }
+    ]
+  },
+  "git_sha": "027e8f06822aeb52c79b9f95b224ba786ab4a241",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "52369edb18e38e075a00731f6e06cd3f7ba7a423c039e490391e113e51aad5c0",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "uniform full384-bit XOR pairs; SHAKE deterministic samples",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 7340032,
+  "completed_count": 7340032,
+  "query_count": 14680064,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 18.004831519999982,
+  "peak_memory_bytes": 24379392,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {},
+  "counts_or_witness": {
+    "rows": [
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0,
+        "completed_count": 262144,
+        "counts": [
+          130
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130,
+            "rate": 0.00049591064453125,
+            "correlation": 0.9990081787109375,
+            "wilson_pointwise_99": [
+              0.0003958370770236119,
+              0.0006212685908920464
+            ],
+            "log_p": -180587.88127158643,
+            "bonferroni_log_p": -180584.54906707627,
+            "bonferroni_family": 28,
+            "significant_fwer_001": true,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1,
+        "completed_count": 262144,
+        "counts": [
+          129
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 129,
+            "rate": 0.000492095947265625,
+            "correlation": 0.9990158081054688,
+            "wilson_pointwise_99": [
+              0.00039245113833058574,
+              0.0006170253281498408
+            ],
+            "log_p": -180595.48989798987,
+            "bonferroni_log_p": -180592.1576934797,
+            "bonferroni_family": 28,
+            "significant_fwer_001": true,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2,
+        "completed_count": 262144,
+        "counts": [
+          120
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 120,
+            "rate": 0.000457763671875,
+            "correlation": 0.99908447265625,
+            "wilson_pointwise_99": [
+              0.0003620541298384677,
+              0.0005787595237248752
+            ],
+            "log_p": -180664.32261450126,
+            "bonferroni_log_p": -180660.9904099911,
+            "bonferroni_family": 28,
+            "significant_fwer_001": true,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3,
+        "completed_count": 262144,
+        "counts": [
+          133
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 133,
+            "rate": 0.000507354736328125,
+            "correlation": 0.9989852905273438,
+            "wilson_pointwise_99": [
+              0.0004060045838623825,
+              0.0006339886883589703
+            ],
+            "log_p": -180565.1011603002,
+            "bonferroni_log_p": -180561.76895579003,
+            "bonferroni_family": 28,
+            "significant_fwer_001": true,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0,
+        "completed_count": 262144,
+        "counts": [
+          131318
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131318,
+            "rate": 0.5009384155273438,
+            "correlation": -0.0018768310546875,
+            "wilson_pointwise_99": [
+              0.4984229697351405,
+              0.5034538138179264
+            ],
+            "log_p": -1.0859923691750604,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1,
+        "completed_count": 262144,
+        "counts": [
+          130870
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130870,
+            "rate": 0.49922943115234375,
+            "correlation": 0.0015411376953125,
+            "wilson_pointwise_99": [
+              0.4967140271705962,
+              0.501744874139487
+            ],
+            "log_p": -0.8411417539958785,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2,
+        "completed_count": 262144,
+        "counts": [
+          130663
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130663,
+            "rate": 0.4984397888183594,
+            "correlation": 0.00312042236328125,
+            "wilson_pointwise_99": [
+              0.49592441408104065,
+              0.5009552425319497
+            ],
+            "log_p": -2.2022429096433633,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3,
+        "completed_count": 262144,
+        "counts": [
+          130962
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130962,
+            "rate": 0.49958038330078125,
+            "correlation": 0.0008392333984375,
+            "wilson_pointwise_99": [
+              0.4970649683352904,
+              0.5020958195068342
+            ],
+            "log_p": -0.4022035316294321,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0,
+        "completed_count": 262144,
+        "counts": [
+          131212
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131212,
+            "rate": 0.5005340576171875,
+            "correlation": -0.001068115234375,
+            "wilson_pointwise_99": [
+              0.4980186190637447,
+              0.5030494691371876
+            ],
+            "log_p": -0.5347643248475311,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1,
+        "completed_count": 262144,
+        "counts": [
+          131116
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131116,
+            "rate": 0.5001678466796875,
+            "correlation": -0.000335693359375,
+            "wilson_pointwise_99": [
+              0.49765241610173017,
+              0.50268326876142
+            ],
+            "log_p": -0.14494297942342715,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2,
+        "completed_count": 262144,
+        "counts": [
+          131094
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131094,
+            "rate": 0.5000839233398438,
+            "correlation": -0.0001678466796875,
+            "wilson_pointwise_99": [
+              0.4975684947796466,
+              0.5025993476519286
+            ],
+            "log_p": -0.06927625903073675,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3,
+        "completed_count": 262144,
+        "counts": [
+          131108
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131108,
+            "rate": 0.5001373291015625,
+            "correlation": -0.000274658203125,
+            "wilson_pointwise_99": [
+              0.49762189924913697,
+              0.5026527520025313
+            ],
+            "log_p": -0.11686029891138183,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0,
+        "completed_count": 262144,
+        "counts": [
+          131345
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131345,
+            "rate": 0.5010414123535156,
+            "correlation": -0.00208282470703125,
+            "wilson_pointwise_99": [
+              0.49852596498036356,
+              0.5035568070114547
+            ],
+            "log_p": -1.2478429881466608,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1,
+        "completed_count": 262144,
+        "counts": [
+          131075
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131075,
+            "rate": 0.5000114440917969,
+            "correlation": -2.288818359375e-05,
+            "wilson_pointwise_99": [
+              0.4974960173312387,
+              0.5025268702730671
+            ],
+            "log_p": -0.007822229179718754,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2,
+        "completed_count": 262144,
+        "counts": [
+          130566
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130566,
+            "rate": 0.49806976318359375,
+            "correlation": 0.0038604736328125,
+            "wilson_pointwise_99": [
+              0.495554404308932,
+              0.5005852197648409
+            ],
+            "log_p": -3.0300693480683085,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3,
+        "completed_count": 262144,
+        "counts": [
+          131401
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131401,
+            "rate": 0.5012550354003906,
+            "correlation": -0.00251007080078125,
+            "wilson_pointwise_99": [
+              0.4987395850885006,
+              0.5037704221836905
+            ],
+            "log_p": -1.6123379684138044,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0,
+        "completed_count": 262144,
+        "counts": [
+          131093
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131093,
+            "rate": 0.5000801086425781,
+            "correlation": -0.00016021728515625,
+            "wilson_pointwise_99": [
+              0.49756468017578104,
+              0.5025955330543589
+            ],
+            "log_p": -0.06595270439220524,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1,
+        "completed_count": 262144,
+        "counts": [
+          131199
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131199,
+            "rate": 0.5004844665527344,
+            "correlation": -0.00096893310546875,
+            "wilson_pointwise_99": [
+              0.49796902900031514,
+              0.5029998795819592
+            ],
+            "log_p": -0.47609099578360414,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2,
+        "completed_count": 262144,
+        "counts": [
+          131256
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131256,
+            "rate": 0.500701904296875,
+            "correlation": -0.00140380859375,
+            "wilson_pointwise_99": [
+              0.49818646253895527,
+              0.5032173105251273
+            ],
+            "log_p": -0.7476044045801062,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3,
+        "completed_count": 262144,
+        "counts": [
+          130895
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130895,
+            "rate": 0.4993247985839844,
+            "correlation": 0.00135040283203125,
+            "wilson_pointwise_99": [
+              0.4968093914949025,
+              0.5018402398510615
+            ],
+            "log_p": -0.7122520538905439,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0,
+        "completed_count": 262144,
+        "counts": [
+          131453
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131453,
+            "rate": 0.5014533996582031,
+            "correlation": -0.00290679931640625,
+            "wilson_pointwise_99": [
+              0.4989379470286177,
+              0.5039687787182054
+            ],
+            "log_p": -1.9863724172442145,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1,
+        "completed_count": 262144,
+        "counts": [
+          131275
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131275,
+            "rate": 0.5007743835449219,
+            "correlation": -0.00154876708984375,
+            "wilson_pointwise_99": [
+              0.4982589404908793,
+              0.5032897874004726
+            ],
+            "log_p": -0.8464500535763309,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2,
+        "completed_count": 262144,
+        "counts": [
+          131085
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131085,
+            "rate": 0.5000495910644531,
+            "correlation": -9.918212890625e-05,
+            "wilson_pointwise_99": [
+              0.4975341633501279,
+              0.5025650162685301
+            ],
+            "log_p": -0.03972230703440349,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3,
+        "completed_count": 262144,
+        "counts": [
+          130985
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130985,
+            "rate": 0.4996681213378906,
+            "correlation": 0.00066375732421875,
+            "wilson_pointwise_99": [
+              0.49715270382009585,
+              0.5021835556550389
+            ],
+            "log_p": -0.3072785904915456,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 0,
+        "completed_count": 262144,
+        "counts": [
+          130572
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130572,
+            "rate": 0.4980926513671875,
+            "correlation": 0.003814697265625,
+            "wilson_pointwise_99": [
+              0.4955772914713588,
+              0.5006081078110254
+            ],
+            "log_p": -2.97521624631485,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 1,
+        "completed_count": 262144,
+        "counts": [
+          130984
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130984,
+            "rate": 0.499664306640625,
+            "correlation": 0.00067138671875,
+            "wilson_pointwise_99": [
+              0.4971488892321895,
+              0.5021797410415102
+            ],
+            "log_p": -0.3112867043781318,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 2,
+        "completed_count": 262144,
+        "counts": [
+          131207
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131207,
+            "rate": 0.5005149841308594,
+            "correlation": -0.00102996826171875,
+            "wilson_pointwise_99": [
+              0.4979995459594974,
+              0.5030303962342588
+            ],
+            "log_p": -0.5119733597593221,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "differential/fixed/E383-bit1",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "output_bit": 1,
+        "dataset_id": 3,
+        "completed_count": 262144,
+        "counts": [
+          130970
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130970,
+            "rate": 0.49961090087890625,
+            "correlation": 0.0007781982421875,
+            "wilson_pointwise_99": [
+              0.4970954850168727,
+              0.5021263364367337
+            ],
+            "log_p": -0.36853382542886237,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 28,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  "statistical_family": 28,
+  "log_p": null,
+  "limitations": [
+    "Sample estimation only; no security proof",
+    "One worker; bounded chunks; Python RSS excludes C child; no process-tree hard cap on unsupported platforms",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ],
+  "binary_fingerprint": "b2997a4770e4cd353115a45b0fb0b7bcb9af7fedea1725ae5b2e99599fbf20c8",
+  "memory_measurement": "conservative sum of parent and single-child lifetime RSS maxima; child RLIMIT_AS on Linux when requested"
+}

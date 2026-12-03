@@ -17,3 +17,8 @@ cmake --build build-continue --target phase2-campaign-check
 python research/phase2/run.py --suite fixed --build-dir build-continue --output build-continue/fixed
 # 중단된 동일 도구/manifest/core/binary에 한해서 같은 명령에 --resume 추가
 ```
+
+44번 고정 가설은7라운드×4dataset×262,144쌍, 총7,340,032쌍을
+18.005초에 모두 완료했다.28개 검정군의 Bonferroni와 pointwise Wilson99를
+저장했다. 새 입력 도메인이며1차 표본을 재사용하지 않았다. P2의 정확확률과 표본 빈도를
+구분한다. 전체 결과는 research/results/phase2/fixed-extension.json에 있다.
