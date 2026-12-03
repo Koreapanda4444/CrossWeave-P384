@@ -45,7 +45,10 @@ def case(label,rounds,n,delta,bit=384,dataset=0,**extra):
 
 
 def worker_count(worker,case,raw,timeout,memory_limit=None):
-    args=[str(worker),'diff',str(case['round_start']),str(case['round_count']),case['delta_hex'],str(case['output_bit'])]
+    mode=case.get('mode','diff')
+    arg1=case['delta_hex'] if mode=='diff' else str(case.get('input_mask_id',case.get('rotation',0)))
+    arg2=case['output_bit'] if mode in ('diff','rot') else case.get('output_mask_id',0)
+    args=[str(worker),mode,str(case['round_start']),str(case['round_count']),arg1,str(arg2)]
     kwargs={}
     if memory_limit and sys.platform.startswith('linux'):
         def limit_child():
@@ -53,7 +56,7 @@ def worker_count(worker,case,raw,timeout,memory_limit=None):
             resource.setrlimit(resource.RLIMIT_AS,(memory_limit,memory_limit))
         kwargs['preexec_fn']=limit_child
     d=json.loads(subprocess.check_output(args,input=raw,timeout=timeout,**kwargs))
-    width=1 if case['output_bit']<384 else 384
+    width=4761 if mode=='linear' else (1 if case['output_bit']<384 else 384)
     if d['n']!=len(raw)//48 or len(d['counts'])!=width or any(type(x) is not int or not 0<=x<=d['n'] for x in d['counts']):
         raise ValueError('invalid C counter response')
     return d
@@ -74,7 +77,7 @@ def run(worker,manifest,output,*,resume=False,max_chunks=None):
     evidence.save(marker,identity)
     rows=[];chunks=0;stop='finite manifest completed'
     for index,c in enumerate(manifest['cases']):
-        path=checkpoints/f'{index:05d}.json';width=1 if c['output_bit']<384 else 384
+        path=checkpoints/f'{index:05d}.json';width=4761 if c.get('mode')=='linear' else (1 if c['output_bit']<384 else 384)
         cell=json.loads(path.read_text()) if resume and path.exists() else dict(completed_count=0,next_chunk=0,counts=[0]*width)
         if cell['completed_count']>c['n'] or cell['next_chunk']!=(cell['completed_count']+CHUNK-1)//CHUNK:
             raise ValueError('corrupt checkpoint position')
@@ -96,12 +99,12 @@ def run(worker,manifest,output,*,resume=False,max_chunks=None):
             row['statistics']=[summarize(k,row['completed_count'],family) for k in row['counts']]
         rows.append(row)
     planned=sum(c['n'] for c in manifest['cases']);completed=sum(r['completed_count'] for r in rows)
-    result=evidence.record(manifest['experiment_id'],dict(manifest,input_model='uniform full384-bit XOR pairs; SHAKE deterministic samples',planned_count=planned),
+    result=evidence.record(manifest['experiment_id'],dict(manifest,input_model=manifest.get('input_model','uniform full384-bit XOR pairs; SHAKE deterministic samples'),planned_count=planned),
                            dict(rows=rows),begun,limitations=['Sample estimation only; no security proof',
                            'One worker; bounded chunks; Python RSS excludes C child; no process-tree hard cap on unsupported platforms'])
     result.update(identity,manifest=manifest,planned_count=planned,completed_count=completed,
                   status='complete' if completed==planned else 'incomplete',stop_reason=stop,
-                  statistical_family=manifest.get('statistical_family'),query_count=2*completed)
+                  statistical_family=manifest.get('statistical_family'),query_count=sum(r['completed_count']*(1 if r.get('mode') in ('linear','linear_pair') else 2) for r in rows))
     try:
         import resource
         result['peak_memory_bytes']=(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss+resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)*(1 if sys.platform=='darwin' else 1024)

@@ -75,3 +75,10 @@ python research/phase2/trails.py --selection research/results/phase2/differentia
 전체 연구 FWER0.01이라는 결론으로 합치지 않는다. 정확 P2 계수, 표본 p-hat,
 솔버 SAT 존재, timeout은 각각 다른 증거다.112제약 질의의 종료 결과는 최종 증거표에서
 따로 인계한다. 분석을 마치기 위해 timeout을 UNSAT로 바꾸지 않는다.
+
+49번은69×69의 입력·출력 mask pool을10라운드에서 각4096개 입력으로 탐색했다.
+표본은40,960개, mask parity 관측은195,010,560개다.69개 mask를 hex로 저장하고
+각 라운드 상위2개를 독립 확인 전에 동결했다.13개 입력의 전체4761개 count를
+직접 Python parity와 대조했고 P0의 동일 mask 대각선도 확인했다. 이는
+E[(-1)^(a·X XOR b·P(X))]이며 투영 XOR 차분과 다른 관측량이다.
+결과 linear-discovery.json 및 linear-selection.json은 차분과 다른 생성 도메인이다.
