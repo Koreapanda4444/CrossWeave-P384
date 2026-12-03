@@ -5,8 +5,10 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
 find_package(OpenSSL 3.0 REQUIRED COMPONENTS Crypto)
 include(CTest)
-option(CRYPTO_BUILD_RESEARCH "Build bounded research tools when implemented" OFF)
-option(CRYPTO_BUILD_BENCHMARKS "Build measurement tools when implemented" OFF)
+include(GNUInstallDirs)
+include(CMakePackageConfigHelpers)
+option(CRYPTO_BUILD_RESEARCH "Build bounded research tools" OFF)
+option(CRYPTO_BUILD_BENCHMARKS "Build measurement tools" OFF)
 option(CRYPTO_ENABLE_SANITIZERS "Enable address and undefined behavior sanitizers" OFF)
 add_library(cw_options INTERFACE)
 if(MSVC)
@@ -33,8 +35,38 @@ if(BUILD_TESTING)
   cw_test(environment tests/environment.c)
 endif()
 add_library(crossweave STATIC src/crossweave_util.c)
-target_include_directories(crossweave PUBLIC include PRIVATE src)
-target_link_libraries(crossweave PRIVATE cw_options OpenSSL::Crypto)
+target_include_directories(crossweave PUBLIC
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+  $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}> PRIVATE src)
+target_link_libraries(crossweave PRIVATE $<BUILD_INTERFACE:cw_options> OpenSSL::Crypto)
+if(CRYPTO_ENABLE_SANITIZERS)
+  target_link_options(crossweave INTERFACE -fsanitize=address,undefined)
+endif()
+install(TARGETS crossweave EXPORT CrossWeaveP384Targets
+  ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR})
+install(FILES include/crossweave.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+install(EXPORT CrossWeaveP384Targets FILE CrossWeaveP384Targets.cmake
+  NAMESPACE CrossWeaveP384:: DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/CrossWeaveP384)
+configure_package_config_file(cmake/CrossWeaveP384Config.cmake.in
+  ${CMAKE_CURRENT_BINARY_DIR}/CrossWeaveP384Config.cmake
+  INSTALL_DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/CrossWeaveP384)
+write_basic_package_version_file(${CMAKE_CURRENT_BINARY_DIR}/CrossWeaveP384ConfigVersion.cmake
+  VERSION ${PROJECT_VERSION} COMPATIBILITY SameMajorVersion)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/CrossWeaveP384Config.cmake
+  ${CMAKE_CURRENT_BINARY_DIR}/CrossWeaveP384ConfigVersion.cmake
+  DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/CrossWeaveP384)
+if(BUILD_TESTING)
+  add_test(NAME installed_consumer COMMAND ${Python3_EXECUTABLE}
+    ${CMAKE_CURRENT_SOURCE_DIR}/tests/check_install.py
+    --build ${CMAKE_CURRENT_BINARY_DIR} --cmake ${CMAKE_COMMAND}
+    --ctest ${CMAKE_CTEST_COMMAND} --config $<CONFIG>)
+  set_tests_properties(installed_consumer PROPERTIES TIMEOUT 180)
+  add_test(NAME library_only_consumer COMMAND ${Python3_EXECUTABLE}
+    ${CMAKE_CURRENT_SOURCE_DIR}/tests/check_install.py
+    --build ${CMAKE_CURRENT_BINARY_DIR} --cmake ${CMAKE_COMMAND}
+    --ctest ${CMAKE_CTEST_COMMAND} --config $<CONFIG> --library-only)
+  set_tests_properties(library_only_consumer PROPERTIES TIMEOUT 180)
+endif()
 if(BUILD_TESTING)
   cw_test(utilities tests/utilities.c)
   target_link_libraries(utilities PRIVATE crossweave)
