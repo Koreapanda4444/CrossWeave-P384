@@ -45,3 +45,33 @@ empty/full/tail0..33·AD/메시지 경계·빈 tail·암호문 feedback을 그�
 python research/phase2/mode_checks.py --build-dir build-continue --output build-continue/mode-new.json
 python research/framing.py build-continue/framing_runner build-continue/aead_runner --output build-continue/framing-new.json
 ```
+
+## 57번: prefix 관계와 기존 정리의 가정
+
+Q=R15◦R14◦R13◦R12라 하면 P16=Q◦P12와 Q=P16◦inverse(P12)가 정확하다.
+56번에서 실제 r12..15의 RC·회전으로 정상 C/독립 Python 합성을 확인했다.
+두 순열을 독립 랜덤 순열로 놓은 정리를 이 관계 위에 그대로 적용할 수 없다.
+공개 Q 자체가 키 공격이라는 결론도 나오지 않는다.
+
+읽은 1차 자료는 Bertoni 등, *Duplexing the sponge* [S3]의 §4 Lemma3,
+§5.1 Algorithm3(PDF10쪽), §5.2 Lemma7(11쪽)·Theorem1(12쪽)과 해당 증명 구간이다.
+Theorem1은 균등 키와 랜덤 순열의 Algorithm3에 대해 privacy/authenticity 경계를 준다.
+그 q는 원문의 공개 primitive 질의 수, N은 permutation 호출 수이며 qE/qV와 같다고
+놓지 않는다. 이 문서는 해당 증명 구간을 대조했으며 논문의 모든 보조 증명이나
+참고문헌 전체를 검증했다고 주장하지 않는다.
+
+| 원문 구성/가정 | CrossWeave 대응 | 필요한 판단 |
+| --- | --- | --- |
+| 단일 랜덤 순열 f | 고정 P12/P16, 공유 prefix·공개 Q | 가정 불일치; 구조적 순열 평가와 새 모델 필요 |
+| key-prefix duplex 흡수 | N∥K∥IV 초기 P16·capacity 키 XOR | 키 배치와 시뮬레이션 대응 보조명제 필요 |
+| rate의 pad·frame bit와 injective mapping | 0x80 tail·capacity 마지막 byte 도메인 XOR | 실제 전이의 인코딩/도메인 대응 증명 필요 |
+| plaintext block XOR 후 permutation | 완전 ciphertext rate 대입 | 정상 경로에서 rate XOR M과 동치; 전체 framing 대응 별도 |
+| 하나의 duplex로 tag 생성 | 최종 capacity 키 XOR·P16·tag XOR K | 최종 처리의 별도 증명 의무 |
+| nonce 요구와 새 forgery | 55번의 두 oracle 게임 | 정의 차이를 표시하고 암호화/검증 nonce 구별 |
+| q,N,k,c,t 경계 | qE,qV,σ,u 및128bit 키/태그·256bit capacity | 숫자 대입만으로 운용 경계를 발행하지 않음 |
+
+공통 rate/capacity 형태는 비교 근거이고, 위 불일치는 CrossWeave가 깨졌다는 증명이
+아니다.56번의 유한 프레이밍 대조는 Lemma7의 전역 injectivity 증명을 대신하지 않는다.
+[S3]의 경계를 이 모드의 보안 증명으로 복사하지 않는다.
+
+[S3]: https://keccak.team/files/SpongeDuplex.pdf

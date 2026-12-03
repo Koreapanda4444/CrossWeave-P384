@@ -127,4 +127,5 @@ git log --reverse --format='%H %s'
 | 54 | `3d81402ee490908ab38c22f2f4d72b1ef6a3edf6` | 차분/선형/cube/회전/정확제약 증거표·미해결·공격모델별 해석; 근거 없는 라운드 여유/보안비트 제외 |
 | 55 | `e68c7ec52a1341c8de34907258723af689cd248d` | 단일숨은키·nonce-respecting LR 기밀성·새 tuple 위조·키복구 게임, 검증 nonce 반복·실패 평문 비공개 명시 |
 | 55-수정 | `cb28ef3d0807995a111c5655493ee692b16684a4` | 55번 모델 문서의54번 동반 반영 명시; LR oracle 실제 경계12검사·nonce/길이/정확응답 거부·실패/검증반복 확인 |
-| 56 | 이 행을 포함한 커밋 | 실제 full/tail 대입·capacity 합류 iff·P12/P16 구간1,512검사; 프레이밍10,404/인코딩9,801 재현·C/Python 일치 |
+| 56 | `38610ffee4dc8da357aa893f17712867b22957ee` | 실제 full/tail 대입·capacity 합류 iff·P12/P16 구간1,512검사; 프레이밍10,404/인코딩9,801 재현·C/Python 일치 |
+| 57 | 이 행을 포함한 커밋 | 실제 P16=Q◦P12·Q r12..15; SpongeDuplex Algorithm3/Lemma7/Theorem1 PDF10–12쪽 직접 대조·가정/변수 대응·불일치 명시 |
