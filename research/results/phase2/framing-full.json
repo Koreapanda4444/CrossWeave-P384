@@ -1,0 +1,24 @@
+{
+  "core_git_sha": "cb28ef3d0807995a111c5655493ee692b16684a4",
+  "core_source_sha256": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "seed": "0x43574e4f56303926",
+  "status": "complete",
+  "planned": 10404,
+  "completed": 10404,
+  "patterns": [
+    "zero",
+    "ff",
+    "incrementing"
+  ],
+  "pattern_cross_product": true,
+  "unique_encodings": 9801,
+  "classification": "framing event regression, not a mode security proof",
+  "transcript_sha256": "714563d75f03901a6d7494a11bcf72cb8411d1084d87a38410ebf569f21466fd",
+  "nonce_reuse": {
+    "classification": "forbidden nonce-reuse control",
+    "queries": 2,
+    "plaintext_bytes": 32,
+    "first_block_xor_relation": true,
+    "unique_nonce_attack": false
+  }
+}

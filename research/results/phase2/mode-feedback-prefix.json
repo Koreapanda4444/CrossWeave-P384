@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-feedback-prefix",
+  "manifest_hash": "9213f7a698ccc8c902f2fec229ec768ef3cc78c7a969458659e9a99413e484cd",
+  "manifest": {
+    "input_model": "free internal state; exact complete/tail ciphertext assignment and domain bytes; not a chosen-state attacker",
+    "planned_count": 1512,
+    "options": {
+      "tail_lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "prefix_rounds": 12,
+      "suffix_start": 12,
+      "suffix_count": 4
+    }
+  },
+  "git_sha": "cb28ef3d0807995a111c5655493ee692b16684a4",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "0443e8abb3d167afe3c3870ceeb22ab65c5e9fdf435d74482905afa850663a7b",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "free internal state; exact complete/tail ciphertext assignment and domain bytes; not a chosen-state attacker",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 1512,
+  "completed_count": 1512,
+  "query_count": 0,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 2.557929243000217,
+  "peak_memory_bytes": 11665408,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {
+    "tail_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "prefix_rounds": 12,
+    "suffix_start": 12,
+    "suffix_count": 4
+  },
+  "counts_or_witness": {
+    "checked_states": 1512,
+    "full_and_tail_coalescence": true,
+    "prefix_composition": true,
+    "witnesses": [
+      {
+        "full_state": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "overwritten_rate_variant": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "different_capacity_variant": "000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000",
+        "ciphertext": "fcc577099744b7e9a2d9d9e87f1c5eb2"
+      }
+    ]
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Coalescence follows iff equal surviving coordinates by permutation bijectivity; different tail lengths need separate analysis",
+    "Internal state examples establish transition properties, not that an attacker can arrange a hidden capacity collision",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ]
+}

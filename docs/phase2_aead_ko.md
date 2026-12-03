@@ -25,3 +25,23 @@ aead_game.py의 실제 LR oracle 경계를 검증했다. 숨은bit0/1 모두 정
 같은 nonce의 변조 태그 검증은 반복 가능하며 실패는 None뿐이다. fixture 키는 시험
 소유자에게 알려져 있으므로 이 회귀를 공격으로 세지 않는다. Python 객체의 private
 필드는 프로세스 격리나 안전한 키 소거를 보장하지 않는다.
+
+## 56번: 실제 프레이밍과 ciphertext feedback
+
+완전 블록의 전이는 U_c(S)=P12(c || (S[16:48] XOR D21))이다.
+동일 c,D21에서 U_c(S)=U_c(S') iff S[16:48]=S'[16:48]이며, 근거는
+P12의 전단사다. 이전 rate 차이는 대입으로 지워질 수 있다. 길이가 같은 m<16 tail은
+대입·실제0x80 패딩·D22 뒤 P12를 적용하므로 출력 같음 iff 이전 S[m:48]가 같다.
+서로 다른 m에는 이 조건을 확장하지 않는다. 숨은 capacity가 같아지도록 공격자가
+상태를 만들 수 있다는 별도 근거 없이는 위조가 아니다.
+
+mode_checks.py는28개 경계/결정적 상태에서 P12/P16 실제 구간 합성 및 full/tail
+대입의 일치·불일치를1,512개 검사로 대조했다. 각 상태는 정상 C와 독립 Python에서
+비교했다. 기존 실제 프레이밍 전체10,404사례와 서로 다른 인코딩9,801개도 재실행했다.
+empty/full/tail0..33·AD/메시지 경계·빈 tail·암호문 feedback을 그대로 사용하며
+원래 인코딩에 새로운 phase/length 필드를 추가하지 않았다.
+
+```sh
+python research/phase2/mode_checks.py --build-dir build-continue --output build-continue/mode-new.json
+python research/framing.py build-continue/framing_runner build-continue/aead_runner --output build-continue/framing-new.json
+```
