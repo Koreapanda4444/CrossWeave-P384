@@ -132,4 +132,5 @@ git log --reverse --format='%H %s'
 | 58 | `73be2efaee5a401c277cf3d3a6248b78fda190a5` | 조건부 장벽평가: IV/키-capacity/합류3가설 평가완료·실행가능0·공격 not_run/질의0 명시; stub 없음 |
 | 59 | `26f34c2631ac01730727608ec2ec5e44c03a3f6b` | qE/qV/σ/u·실제 호출수·16MiB/키수명 분리; union bound의 미증명 단일사용자 경계와 추가속성 한계 명시 |
 | 60 | `1d33a74a7f058cb8c9ff5f25de13def1b3e585d3` | 실제 합류/prefix/프레이밍·oracle 계약과 공격 성과 구분; 환원/도달분포/상관순열/키수명 증명 의무 인계 |
-| 61 | 이 행을 포함한 커밋 | Linux GCC14.2/Clang22.1.8 Release 실제 object/disassembly·옵션/hash·key/tag/출력/정리 경로 검토; public분기·외부감사 한계 명시 |
+| 61 | `3eb2456ae5bb9ad902ad8870cac2968ccec7c4d7` | Linux GCC14.2/Clang22.1.8 Release 실제 object/disassembly·옵션/hash·key/tag/출력/정리 경로 검토; public분기·외부감사 한계 명시 |
+| 62 | 이 행을 포함한 커밋 | 고정 공개 입력 timing2×2^20 완료·Welch/관측수/환경·binary hash·음성관측 한계; 정확제약112개 모두timeout으로 종료 보존 |

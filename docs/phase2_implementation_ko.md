@@ -23,3 +23,30 @@ Windows/macOS 생성 코드는 형식 검증하지 않았다. 소스에 if가 �
 ```sh
 python research/phase2/compiled_review.py --builds build-continue build-clang --output build-continue/review-new.json
 ```
+
+## 62번: 고정 공개 입력의 유한 timing 관측
+
+측정 전에 timing_manifest.json에 두 class 실험, 각2^20관측·150초, 전체300초,
+seed·512warmup·비절삭 Welch/Welford·단일 실행·CPU 선택 규칙을 동결했다.
+고정 nonce/AD32/message16에서 zero-vs-random key를 비교하고, 별도 실험은 모두 실패하는
+태그의 첫byte와 마지막byte 불일치를 비교했다. 유효/무효 응답 시간 차이를 비밀 누출로
+세지 않았다. class 준비는 timed call 밖이며 준비 경로의 history 영향도 제한이다.
+
+각각1,048,576관측, 총2,097,152개를6.924초에 완료했다. Welch t는 각각
+-1.101985594, -1.036932172로 사전 진단 임계 |t|>4.5의 신호를 찾지 못했다.
+원시 시간 대신 class n/mean/variance를 저장했다. 이 한 번의 공유 가상 호스트 관측은
+상수시간 증명이 아니다. scheduler/cache/frequency 제어 한계와 실제 CPU affinity·
+governor·binary hash를 timing-baseline.json에 남겼다. 성공을 위해 다시 측정하지 않았다.
+
+방법 비교는 Reparaz 등 [S7]의 fixed-vs-random 및 저자 도구의 Welch 접근을 참조했다.
+이번 코드는 자체 작성한 비절삭 online 측정이며 dudect 실행/전체 통계 구현과 동등하다고
+주장하지 않는다. 논문 PDF 직접 열기는 이 환경에서 실패했고 검색 인덱스의 첫 방법 설명과
+저자 저장소를 대조했다. 외부 dudect 코드·binary는 포함하거나 실행하지 않았다.
+
+```sh
+cmake --build build-continue --target phase2_timing
+python research/phase2/timing_run.py --build-dir build-continue --output build-continue/timing-new.json
+```
+
+[S7]: https://eprint.iacr.org/2016/1123
+[S7-code]: https://github.com/oreparaz/dudect

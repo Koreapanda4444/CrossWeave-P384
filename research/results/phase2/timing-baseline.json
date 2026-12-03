@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-timing",
+  "manifest_hash": "2b18d23f9806ca7344435295558eae3d040e4b99a121fd005d3cd4fcbd42fc2f",
+  "manifest": {
+    "schema_version": 1,
+    "experiment_id": "fixed-public-input-timing-v1",
+    "observations_per_experiment": 1048576,
+    "budget_seconds": 300,
+    "per_experiment_seconds": 150,
+    "public_inputs": {
+      "message_bytes": 16,
+      "ad_bytes": 32,
+      "nonce_hex": "00000000000000000000000000000000",
+      "plaintext_hex": "00000000000000000000000000000000"
+    },
+    "classes": [
+      "fixed-zero-vs-PRNG-random-key",
+      "all-fail-tag-first-byte-vs-last-byte-mismatch"
+    ],
+    "order_seed": "0x4357504832303236",
+    "warmup_calls_per_experiment": 512,
+    "statistics": "untrimmed online Welford moments; two-class Welch t; abs(t)>4.5 diagnostic flag",
+    "repetitions": 1,
+    "affinity_rule": "smallest available CPU when supported; no frequency control",
+    "limitations": [
+      "Timing fixture only: repeated public nonce is not a safe-use recommendation",
+      "No dudect code or binary is incorporated/executed",
+      "No random timing pass/fail gate"
+    ],
+    "input_model": "fixed public length/data, secret-key class or all-invalid tag mismatch class",
+    "planned_count": 2097152
+  },
+  "git_sha": "3eb2456ae5bb9ad902ad8870cac2968ccec7c4d7",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "0a6df71d7c470b8479b1e266a5130ec9caf57f94896db72b62b721ec42b2589d",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "fixed public length/data, secret-key class or all-invalid tag mismatch class",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 2097152,
+  "completed_count": 2097152,
+  "query_count": 0,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 6.923504497000067,
+  "peak_memory_bytes": 11534336,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {},
+  "counts_or_witness": {
+    "measurement": {
+      "timer": "CLOCK_MONOTONIC",
+      "affinity_status": 0,
+      "planned_per_experiment": 1048576,
+      "warmup_calls_per_experiment": 512,
+      "experiments": [
+        {
+          "name": "fixed-vs-random-key",
+          "completed": 1048576,
+          "class_counts": [
+            524268,
+            524308
+          ],
+          "mean_ns": [
+            3311.312994306,
+            3516.945516816
+          ],
+          "variance_ns2": [
+            673026263.073304,
+            17583453267.927017
+          ],
+          "welch_t": -1.101985594,
+          "signal_abs_t_gt_4_5": false
+        },
+        {
+          "name": "all-fail-tag-first-vs-last",
+          "completed": 1048576,
+          "class_counts": [
+            524163,
+            524413
+          ],
+          "mean_ns": [
+            2970.628049014,
+            2994.945598098
+          ],
+          "variance_ns2": [
+            129689306.42366178,
+            158660191.8564422
+          ],
+          "welch_t": -1.036932172,
+          "signal_abs_t_gt_4_5": false
+        }
+      ],
+      "checksum": 363641195
+    }
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Shared virtual host, scheduler/cache/frequency noise; one run; no formal timing-security conclusion",
+    "No detected signal is a negative observation under these conditions; a signal needs investigation, not an automatic exploit claim",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ],
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "affinity_requested": [
+      0
+    ],
+    "available_cpu_count": 9,
+    "governor": null,
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "binary_sha256": "11c8725bc2cf90856ae768f623797e401710bc697acd5647021babf9634b69e4",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)"
+  }
+}

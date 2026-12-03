@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "experiment_id": "fixed-public-input-timing-v1",
+  "observations_per_experiment": 1048576,
+  "budget_seconds": 300,
+  "per_experiment_seconds": 150,
+  "public_inputs": {"message_bytes": 16, "ad_bytes": 32, "nonce_hex": "00000000000000000000000000000000", "plaintext_hex": "00000000000000000000000000000000"},
+  "classes": ["fixed-zero-vs-PRNG-random-key", "all-fail-tag-first-byte-vs-last-byte-mismatch"],
+  "order_seed": "0x4357504832303236",
+  "warmup_calls_per_experiment": 512,
+  "statistics": "untrimmed online Welford moments; two-class Welch t; abs(t)>4.5 diagnostic flag",
+  "repetitions": 1,
+  "affinity_rule": "smallest available CPU when supported; no frequency control",
+  "limitations": ["Timing fixture only: repeated public nonce is not a safe-use recommendation", "No dudect code or binary is incorporated/executed", "No random timing pass/fail gate"]
+}
