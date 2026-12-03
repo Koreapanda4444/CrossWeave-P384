@@ -1,0 +1,12 @@
+{
+  "oracle_contract_checks": 12,
+  "lr_branches": 2,
+  "encryption_nonce_reuse_rejected": true,
+  "verification_nonce_reuse_allowed": true,
+  "exact_response_decryption_rejected": true,
+  "failed_plaintext": null,
+  "limitations": [
+    "Fixture key is known to the test owner only; this is an interface regression, not an attack",
+    "No isolated process boundary or Python key cleansing claim"
+  ]
+}
