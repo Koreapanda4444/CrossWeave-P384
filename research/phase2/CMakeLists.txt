@@ -105,3 +105,8 @@ if(BUILD_TESTING)
   add_test(NAME phase2_integrated COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_integrated.py --build-dir ${PROJECT_BINARY_DIR})
   set_tests_properties(phase2_integrated PROPERTIES LABELS phase2 TIMEOUT 120)
 endif()
+add_custom_target(phase2-archive-check
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/replay_archive.py
+    --build-dir ${PROJECT_BINARY_DIR} --results ${PROJECT_SOURCE_DIR}/research/results/phase2
+  DEPENDS phase2_worker VERBATIM)
+add_dependencies(phase2-smoke phase2-archive-check)

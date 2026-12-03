@@ -1,7 +1,7 @@
 # CrossWeave-P384
 
 C11 implementation and reproducible research baseline for a 384-bit permutation
-and one AEAD candidate. The 36-step implementation/research plan is complete;
+and one AEAD candidate. The initial36-step plan and finite second-phase37–68 plan are complete;
 [progress and verification limits](docs/progress_ko.md) distinguish local tests,
 remote CI, performance measurements, exact component properties and open questions.
 Passing tests is not a cryptographic security proof or approval for real secrets.
@@ -110,8 +110,8 @@ The optional exact BV64 model requires the pinned dependency in
 `research/phase2/requirements.txt`. Enable `CRYPTO_BUILD_PHASE2_RESEARCH=ON`
 and build `phase2-model-check` for the C/Python/Z3 interval and inverse comparison.
 `phase2-local-check`, `phase2-paired-check` and `phase2-certify-p2` check the shared
-identities, bounded SAT witnesses and exact P2 result. `phase2-smoke` runs all four;
-CTest includes four extra phase2 entries only when this option is enabled.
+identities, bounded SAT witnesses and exact P2 result. `phase2-smoke` includes all four plus streaming/mode/archive integrity regressions;
+CTest includes six extra phase2 entries only when this option is enabled.
 This option defaults to OFF and does not add a solver dependency to the C library.
 
 
@@ -130,3 +130,11 @@ campaign. Statistical significance and timing are not default CI pass/fail gates
 The CI includes optional exact-research regressions and a separate manual full job.
 See [campaigns](docs/phase2_campaigns_ko.md), [AEAD models](docs/phase2_aead_ko.md),
 and [compiled code and performance](docs/phase2_implementation_ko.md).
+
+
+The [second-phase handoff](docs/phase2_handoff_ko.md) records the full finite execution,
+exact results, observations, unresolved conditions and reproduction limits. The full
+run completed nine components in1083.725 seconds; no production scalar change was
+adopted. Generic SMT returned112 timeouts. A separate bounded final replay verified
+three satisfying low-round assignments; the other109 conditions remain unresolved.
+This is not a full-round security proof or an AEAD attack claim.

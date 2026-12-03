@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-final-handoff-validation",
+  "status": "complete",
+  "git_sha": "33af9905a217b98254edf42015fbe6dd63ec4723",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "4c606fc21c209ed652e1bfaa1f4ab7f2cfd2d5d69f49156ccf7f0624d0f828d9",
+  "planned_count": 5,
+  "completed_count": 5,
+  "query_count": 0,
+  "input_model": "final source/evidence/integrity checks, not new statistical sampling",
+  "dataset_id": "handoff68",
+  "seed": "0x4357504832303236",
+  "round_start": null,
+  "round_count": null,
+  "stop_reason": "five finite validation groups completed",
+  "elapsed_seconds": null,
+  "peak_memory_bytes": null,
+  "compiler_or_solver_version": {
+    "python": "3.12.16",
+    "z3": "5.4.1.0"
+  },
+  "options": {
+    "archive_validation": "C/Python replay and original-query binding",
+    "production_source": "retained"
+  },
+  "counts_or_witness": {
+    "archived_witnesses": {
+      "status": "complete",
+      "positive_witnesses": 9,
+      "query_bindings_verified": true,
+      "negative_control_rejected": true,
+      "positive_fixture_not_mutated": true
+    },
+    "full_completed_components": 9,
+    "closing_resolved_constraints": 3,
+    "remaining_unresolved_constraints": 109,
+    "production_sources_unchanged": true,
+    "expected_history_count_after_handoff": 74
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Full execution used frozen source0207957; final documentation and archive verifier are later changes",
+    "Final post-push CI and exact containing commit are verified externally to avoid a self-referential commit SHA",
+    "Whole handoff wall time/process-tree peak not measured; component records provide their actual measurements"
+  ]
+}
