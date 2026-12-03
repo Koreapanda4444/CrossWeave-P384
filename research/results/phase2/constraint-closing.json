@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-direct-constraint-witness-replay",
+  "manifest_hash": "b2dbb029161d2c9f240b2591ad1f695fd80b8e28710d5f1285707531263dc173",
+  "manifest": {
+    "input_model": "existing28 deterministic model-check states per delta/round; minimum full-output HW, first input index breaks ties",
+    "planned_count": 784,
+    "dataset_id": "closing-replay-existing-model-corpus",
+    "options": {
+      "budget_seconds": 30,
+      "additional_smt_solver_queries": 0
+    },
+    "source_query_result_sha256": "87d4a5ed70e73036b95d159d7d843a938689dcaed57aa355bbf8fd59ef4e7042"
+  },
+  "git_sha": "5adea94ec615fb708ca2816b8ba068ef65aadb91",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "f0f1116d9c2b2d8b02f62080b082311a55b6d7f55677c669a5cce48795bef65d",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "existing28 deterministic model-check states per delta/round; minimum full-output HW, first input index breaks ties",
+  "dataset_id": "closing-replay-existing-model-corpus",
+  "seed": "0x4357504832303236",
+  "planned_count": 784,
+  "completed_count": 784,
+  "query_count": 1574,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 0.26867345400023623,
+  "peak_memory_bytes": 44244992,
+  "compiler_or_solver_version": {
+    "solver": "5.4.1.0",
+    "python": "3.12.16"
+  },
+  "options": {
+    "budget_seconds": 30,
+    "additional_smt_solver_queries": 0
+  },
+  "counts_or_witness": {
+    "screening": [
+      {
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "round_count": 2,
+        "corpus_pairs": 28,
+        "minimum_weight": 120,
+        "selected_input_index": 7
+      },
+      {
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "round_count": 3,
+        "corpus_pairs": 28,
+        "minimum_weight": 174,
+        "selected_input_index": 16
+      },
+      {
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "round_count": 4,
+        "corpus_pairs": 28,
+        "minimum_weight": 179,
+        "selected_input_index": 14
+      },
+      {
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "round_count": 6,
+        "corpus_pairs": 28,
+        "minimum_weight": 175,
+        "selected_input_index": 15
+      },
+      {
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "round_count": 8,
+        "corpus_pairs": 28,
+        "minimum_weight": 169,
+        "selected_input_index": 27
+      },
+      {
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "round_count": 12,
+        "corpus_pairs": 28,
+        "minimum_weight": 169,
+        "selected_input_index": 1
+      },
+      {
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080",
+        "round_count": 16,
+        "corpus_pairs": 28,
+        "minimum_weight": 169,
+        "selected_input_index": 26
+      },
+      {
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 2,
+        "corpus_pairs": 28,
+        "minimum_weight": 58,
+        "selected_input_index": 3
+      },
+      {
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 3,
+        "corpus_pairs": 28,
+        "minimum_weight": 162,
+        "selected_input_index": 3
+      },
+      {
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 4,
+        "corpus_pairs": 28,
+        "minimum_weight": 176,
+        "selected_input_index": 19
+      },
+      {
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 6,
+        "corpus_pairs": 28,
+        "minimum_weight": 171,
+        "selected_input_index": 20
+      },
+      {
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 8,
+        "corpus_pairs": 28,
+        "minimum_weight": 170,
+        "selected_input_index": 16
+      },
+      {
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 12,
+        "corpus_pairs": 28,
+        "minimum_weight": 178,
+        "selected_input_index": 8
+      },
+      {
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 16,
+        "corpus_pairs": 28,
+        "minimum_weight": 180,
+        "selected_input_index": 5
+      },
+      {
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 2,
+        "corpus_pairs": 28,
+        "minimum_weight": 59,
+        "selected_input_index": 3
+      },
+      {
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 3,
+        "corpus_pairs": 28,
+        "minimum_weight": 164,
+        "selected_input_index": 9
+      },
+      {
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 4,
+        "corpus_pairs": 28,
+        "minimum_weight": 169,
+        "selected_input_index": 21
+      },
+      {
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 6,
+        "corpus_pairs": 28,
+        "minimum_weight": 168,
+        "selected_input_index": 0
+      },
+      {
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 8,
+        "corpus_pairs": 28,
+        "minimum_weight": 169,
+        "selected_input_index": 5
+      },
+      {
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 12,
+        "corpus_pairs": 28,
+        "minimum_weight": 171,
+        "selected_input_index": 9
+      },
+      {
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 16,
+        "corpus_pairs": 28,
+        "minimum_weight": 177,
+        "selected_input_index": 6
+      },
+      {
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 2,
+        "corpus_pairs": 28,
+        "minimum_weight": 57,
+        "selected_input_index": 0
+      },
+      {
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 3,
+        "corpus_pairs": 28,
+        "minimum_weight": 170,
+        "selected_input_index": 2
+      },
+      {
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 4,
+        "corpus_pairs": 28,
+        "minimum_weight": 165,
+        "selected_input_index": 27
+      },
+      {
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 6,
+        "corpus_pairs": 28,
+        "minimum_weight": 171,
+        "selected_input_index": 5
+      },
+      {
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 8,
+        "corpus_pairs": 28,
+        "minimum_weight": 174,
+        "selected_input_index": 5
+      },
+      {
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 12,
+        "corpus_pairs": 28,
+        "minimum_weight": 171,
+        "selected_input_index": 22
+      },
+      {
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 16,
+        "corpus_pairs": 28,
+        "minimum_weight": 170,
+        "selected_input_index": 4
+      }
+    ],
+    "queries": [
+      {
+        "query": {
+          "id": "d1-r2-w64",
+          "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "round_count": 2,
+          "weight_bound": 64
+        },
+        "solver_result": "timeout",
+        "resolution": "sat_by_checked_assignment",
+        "witness_file": "d1-r2-w64.witness.json",
+        "observed_weight": 58,
+        "replay": {
+          "status": "accepted",
+          "round_start": 0,
+          "round_count": 2,
+          "hamming_weight": 58,
+          "independent_python": true,
+          "production_c": true
+        },
+        "bv_concrete_evaluation": true
+      },
+      {
+        "query": {
+          "id": "d2-r2-w64",
+          "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "round_count": 2,
+          "weight_bound": 64
+        },
+        "solver_result": "timeout",
+        "resolution": "sat_by_checked_assignment",
+        "witness_file": "d2-r2-w64.witness.json",
+        "observed_weight": 59,
+        "replay": {
+          "status": "accepted",
+          "round_start": 0,
+          "round_count": 2,
+          "hamming_weight": 59,
+          "independent_python": true,
+          "production_c": true
+        },
+        "bv_concrete_evaluation": true
+      },
+      {
+        "query": {
+          "id": "d3-r2-w64",
+          "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "round_count": 2,
+          "weight_bound": 64
+        },
+        "solver_result": "timeout",
+        "resolution": "sat_by_checked_assignment",
+        "witness_file": "d3-r2-w64.witness.json",
+        "observed_weight": 57,
+        "replay": {
+          "status": "accepted",
+          "round_start": 0,
+          "round_count": 2,
+          "hamming_weight": 57,
+          "independent_python": true,
+          "production_c": true
+        },
+        "bv_concrete_evaluation": true
+      }
+    ],
+    "unique_satisfying_pairs": [
+      {
+        "round_count": 2,
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "input_index": 3,
+        "hamming_weight": 58
+      },
+      {
+        "round_count": 2,
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "input_index": 3,
+        "hamming_weight": 59
+      },
+      {
+        "round_count": 2,
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "input_index": 0,
+        "hamming_weight": 57
+      }
+    ],
+    "resolved_query_count": 3,
+    "unresolved_after_scan": 109,
+    "smt_solver_queries": 0
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "Original solver verdicts remain unchanged; assignments were verified by independent Python, production C and concrete BV64 evaluation",
+    "A checked assignment proves satisfiability only, not probability, optimum weight, AEAD attack or absence of witnesses in unresolved cases",
+    "Existing regression inputs are reused for existence checks; they are not new independent statistical samples",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "full_git_sha": "02079573ebcb8e803424b8f90ebdacdfb1befdec",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "4df56dc82263d72fcf72853ed3e63e4cbdad3c4b46e4a6bb1dd40f14c85fb3d9",
+  "components": [
+    {
+      "component": "exact",
+      "planned_count": 4,
+      "completed_count": 4,
+      "result_sha256": "832e01ea0867c678f34e7ece77f403c1647a4592d8d3f7573fffdc1001795a65",
+      "raw_result_location": "build-continue/final-full-66/exact/result.json"
+    },
+    {
+      "component": "fixed",
+      "planned_count": 7340032,
+      "completed_count": 7340032,
+      "result_sha256": "3a2e4f8bac8fce109947eb8b5c400d5139a691ee07d2adb64d513fd81f2c2e64",
+      "raw_result_location": "build-continue/final-full-66/fixed/result.json"
+    },
+    {
+      "component": "discovery",
+      "planned_count": 16629760,
+      "completed_count": 16629760,
+      "result_sha256": "24c4f3d950cc5575cddf89c87130058aa14225487f99de9f51f03ab88970697a",
+      "raw_result_location": "build-continue/final-full-66/discovery/result.json"
+    },
+    {
+      "component": "holdout",
+      "planned_count": 20971520,
+      "completed_count": 20971520,
+      "result_sha256": "44d275156e22221fb0713b523e67ffe27dbc0b1ea0a7a45d4f8ba4073bcbc891",
+      "raw_result_location": "build-continue/final-full-66/holdout/result.json"
+    },
+    {
+      "component": "constraints",
+      "planned_count": 112,
+      "completed_count": 112,
+      "result_sha256": "87d4a5ed70e73036b95d159d7d843a938689dcaed57aa355bbf8fd59ef4e7042",
+      "raw_result_location": "build-continue/final-full-66/constraints/result.json"
+    },
+    {
+      "component": "linear",
+      "planned_count": 21012480,
+      "completed_count": 21012480,
+      "result_sha256": "7953e35d518f260ee5e262a3beb321582a6c49b06cef43bbf5ddd4c58b68a2b5",
+      "raw_result_location": "build-continue/final-full-66/linear/result.json"
+    },
+    {
+      "component": "cubes",
+      "planned_count": 1048320,
+      "completed_count": 1048320,
+      "result_sha256": "f0fc1adbe95b39cbae6f3628d0b22167e9fe324141bbf7678d5cfdd39d0dcbb2",
+      "raw_result_location": "build-continue/final-full-66/cubes/result.json"
+    },
+    {
+      "component": "rotation",
+      "planned_count": 5406720,
+      "completed_count": 5406720,
+      "result_sha256": "846095d38b6d81888b894baf381e9ad90bfc1dea1817f81f4a37b7640a8e5614",
+      "raw_result_location": "build-continue/final-full-66/rotation/result.json"
+    },
+    {
+      "component": "mode",
+      "planned_count": 1512,
+      "completed_count": 1512,
+      "result_sha256": "fbff5dbadd04c86e4132be497b2ca0782467313bb923bec129997f271f2c53cd",
+      "raw_result_location": "build-continue/final-full-66/mode/result.json"
+    }
+  ]
+}

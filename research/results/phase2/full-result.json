@@ -1,0 +1,170 @@
+{
+  "elapsed_seconds": 1083.7247363879997,
+  "components": {
+    "exact": {
+      "status": "complete",
+      "planned_count": 4,
+      "completed_count": 4,
+      "stop_reason": null,
+      "elapsed_seconds": 47.460418898999706
+    },
+    "fixed": {
+      "status": "complete",
+      "planned_count": 7340032,
+      "completed_count": 7340032,
+      "stop_reason": "finite manifest completed",
+      "elapsed_seconds": 18.270287861999805
+    },
+    "discovery": {
+      "status": "complete",
+      "planned_count": 16629760,
+      "completed_count": 16629760,
+      "stop_reason": "finite manifest completed",
+      "elapsed_seconds": 59.782484190000105
+    },
+    "holdout": {
+      "status": "complete",
+      "planned_count": 20971520,
+      "completed_count": 20971520,
+      "stop_reason": "finite manifest completed",
+      "elapsed_seconds": 53.93135401299969
+    },
+    "constraints": {
+      "status": "complete",
+      "planned_count": 112,
+      "completed_count": 112,
+      "stop_reason": "finite manifest completed",
+      "elapsed_seconds": 842.127396162
+    },
+    "linear": {
+      "status": "complete",
+      "planned_count": 21012480,
+      "completed_count": 21012480,
+      "stop_reason": null,
+      "elapsed_seconds": 45.919591937000405
+    },
+    "cubes": {
+      "status": "complete",
+      "planned_count": 1048320,
+      "completed_count": 1048320,
+      "stop_reason": "finite manifest completed",
+      "elapsed_seconds": 2.5325151250008275
+    },
+    "rotation": {
+      "status": "complete",
+      "planned_count": 5406720,
+      "completed_count": 5406720,
+      "stop_reason": null,
+      "elapsed_seconds": 11.753650482000012
+    },
+    "mode": {
+      "status": "complete",
+      "planned_count": 1512,
+      "completed_count": 1512,
+      "stop_reason": "finite manifest completed",
+      "elapsed_seconds": 1.926396140000179
+    }
+  },
+  "git_sha_start": "02079573ebcb8e803424b8f90ebdacdfb1befdec",
+  "peak_memory_bytes": 2344398848,
+  "schema_version": 1,
+  "experiment_id": "phase2-full",
+  "git_sha": "02079573ebcb8e803424b8f90ebdacdfb1befdec",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "heterogeneous components in frozen suite manifest",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 9,
+  "completed_count": 9,
+  "query_count": null,
+  "compiler_or_solver_version": {
+    "python": "3.12.16"
+  },
+  "options": {
+    "workers": 2,
+    "budget_seconds": 7200,
+    "memory_limit_bytes": 4294967296
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "stop_reason": "all components completed",
+  "status": "complete",
+  "manifest_hash": "32fd362d0dcd126a00e0403a4144232b455b93c2c0fefbc789155ab2eb91b6bf",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "4df56dc82263d72fcf72853ed3e63e4cbdad3c4b46e4a6bb1dd40f14c85fb3d9",
+  "count_unit": "completed components; per-component sample/query counts retained separately",
+  "counts_or_witness": {
+    "components": {
+      "exact": {
+        "status": "complete",
+        "planned_count": 4,
+        "completed_count": 4,
+        "stop_reason": null,
+        "elapsed_seconds": 47.460418898999706
+      },
+      "fixed": {
+        "status": "complete",
+        "planned_count": 7340032,
+        "completed_count": 7340032,
+        "stop_reason": "finite manifest completed",
+        "elapsed_seconds": 18.270287861999805
+      },
+      "discovery": {
+        "status": "complete",
+        "planned_count": 16629760,
+        "completed_count": 16629760,
+        "stop_reason": "finite manifest completed",
+        "elapsed_seconds": 59.782484190000105
+      },
+      "holdout": {
+        "status": "complete",
+        "planned_count": 20971520,
+        "completed_count": 20971520,
+        "stop_reason": "finite manifest completed",
+        "elapsed_seconds": 53.93135401299969
+      },
+      "constraints": {
+        "status": "complete",
+        "planned_count": 112,
+        "completed_count": 112,
+        "stop_reason": "finite manifest completed",
+        "elapsed_seconds": 842.127396162
+      },
+      "linear": {
+        "status": "complete",
+        "planned_count": 21012480,
+        "completed_count": 21012480,
+        "stop_reason": null,
+        "elapsed_seconds": 45.919591937000405
+      },
+      "cubes": {
+        "status": "complete",
+        "planned_count": 1048320,
+        "completed_count": 1048320,
+        "stop_reason": "finite manifest completed",
+        "elapsed_seconds": 2.5325151250008275
+      },
+      "rotation": {
+        "status": "complete",
+        "planned_count": 5406720,
+        "completed_count": 5406720,
+        "stop_reason": null,
+        "elapsed_seconds": 11.753650482000012
+      },
+      "mode": {
+        "status": "complete",
+        "planned_count": 1512,
+        "completed_count": 1512,
+        "stop_reason": "finite manifest completed",
+        "elapsed_seconds": 1.926396140000179
+      }
+    }
+  },
+  "manifest_file": "execution-manifest.json",
+  "limitations": [
+    "Plan completion does not resolve timeout/unknown solver questions",
+    "Memory is sampled RSS with possible between-sample overshoot, not a kernel cgroup hard cap"
+  ],
+  "memory_management": "Linux process-tree RSS sampled100ms and killed above4GiB, per-worker AS/solver caps; monitor can overshoot between samples; no cgroup hard cap. Unsupported platforms record no RSS cap."
+}
