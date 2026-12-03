@@ -22,3 +22,11 @@ python research/phase2/run.py --suite fixed --build-dir build-continue --output 
 18.005초에 모두 완료했다.28개 검정군의 Bonferroni와 pointwise Wilson99를
 저장했다. 새 입력 도메인이며1차 표본을 재사용하지 않았다. P2의 정확확률과 표본 빈도를
 구분한다. 전체 결과는 research/results/phase2/fixed-extension.json에 있다.
+
+45번 탐색은406차분×10라운드×4096쌍, 총16,629,760쌍을
+49.698초에 완료했다.384bit 전체 집계의 순위와 동률 규칙을
+selection.py에 구현했고 각 라운드2개, 총20개 후보 및 솔버용 서로 다른4개 Δ를
+확인 실행 전에 동결했다. 선정 hash는4226f9d899846a5235cc24447dc909e109c204ec4c943294c28623e19a35ff8e다.
+선정표는 differential-selection.json, 수행 요약은 discovery-summary.json이다.
+탐색의 수많은 셀을 확인용 검정군으로 해석하지 않는다. 전체 집계는 build 아래 보존했다.
+파일명 정리 전의 선행 탐색과 정리 후의 본 실행은 별개이며 count를 섞지 않았다.
