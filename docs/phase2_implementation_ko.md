@@ -50,3 +50,25 @@ python research/phase2/timing_run.py --build-dir build-continue --output build-c
 
 [S7]: https://eprint.iacr.org/2016/1123
 [S7-code]: https://github.com/oreparaz/dudect
+
+## 63번: 전체 AEAD 호출 비용
+
+GNU linker의 전용 wrapper target에서 실제 공개 AEAD 호출을 계측했다. AD32와
+메시지16/1024/16384/1048576B의 암호화·정상 복호화8조건 모두
+P12=floor(a/16)+floor(m/16)+2, P16=2와 일치했다.1MiB의 P12는65,540회다.
+각 호출의 allocation1회·validation1회, 정리/free 호출과 정상 출력도 확인했다.
+
+inclusive 순열 구간은 총 계측 시간의 약84–98%였다. 이 구간은 word 직렬화·round·
+내부 정리를 포함한다. cw_clean timer는 순열 timer 안에도 포함되므로 합산 비율로
+해석하지 않는다. 계측 clock 자체의 큰 overhead 때문에 이 비율을 원래 성능의 정확한
+profiler 비율로 발행하지 않는다. 흡수/feedback·출력 복사와 검증·할당은 전체 API에
+포함했고, inlined byte↔word/흡수/복사의 개별 원가까지 분리하지 못한 한계를 명시한다.
+
+생성 코드에서 확인한 공개 r,i 회전량의 반복 modulo 계산을 scalar 후보의 근거로
+선택한다. 다음 단계에서는 의미를 유지한 공개 schedule table 후보 하나만 검토한다.
+기존에 기각한 LE64 블록 경로를 다시 채택 후보로 사용하지 않는다.
+
+```sh
+cmake --build build-continue --target phase2_profile
+python research/phase2/profile_run.py --build-dir build-continue --output build-continue/profile-new.json
+```

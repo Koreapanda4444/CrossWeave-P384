@@ -57,3 +57,11 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
   target_include_directories(phase2_timing PRIVATE ${PROJECT_SOURCE_DIR}/include)
   target_link_libraries(phase2_timing PRIVATE crossweave cw_options m)
 endif()
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  add_executable(phase2_profile profile_costs.c)
+  target_include_directories(phase2_profile PRIVATE ${PROJECT_SOURCE_DIR}/src)
+  target_link_libraries(phase2_profile PRIVATE crossweave cw_options)
+  target_link_options(phase2_profile PRIVATE
+    -Wl,--wrap=cw_permute -Wl,--wrap=cw_clean -Wl,--wrap=cw_alloc
+    -Wl,--wrap=cw_free -Wl,--wrap=cw_validate_aead)
+endif()
