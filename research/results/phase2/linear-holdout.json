@@ -1,0 +1,3810 @@
+{
+  "schema_version": 1,
+  "experiment_id": "linear-mask-holdout",
+  "manifest_hash": "98054868511182cf83316a0347fd35c21cf0d26b5d7f6bd67dbaed291301124a",
+  "manifest": {
+    "schema_version": 1,
+    "experiment_id": "linear-mask-holdout",
+    "budget_seconds": 900,
+    "statistical_family": 80,
+    "input_model": "input-output linear parity correlation; fresh holdout domain",
+    "worker_memory_limit_bytes": 3221225472,
+    "selection_hash": "f3aee0e61b989be8f0afb15e67294afa086d1d62886d662ee42a9c2fbccaae21",
+    "cases": [
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18
+      },
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18
+      },
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18
+      },
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62
+      }
+    ]
+  },
+  "git_sha": "2d021a3ebf88832052012b1b36ba6590f534e068",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "084c8d44a700fb04500908e0bfcd4a7ee08fd79bfe44bd3c1219db80b59ebeee",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "input-output linear parity correlation; fresh holdout domain",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 20971520,
+  "completed_count": 20971520,
+  "query_count": 20971520,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 46.416485479000016,
+  "peak_memory_bytes": 25837568,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {},
+  "counts_or_witness": {
+    "rows": [
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131171
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131171,
+            "rate": 0.5003776550292969,
+            "correlation": -0.00075531005859375,
+            "wilson_pointwise_99": [
+              0.49786221971696976,
+              0.5028930712251181
+            ],
+            "log_p": -0.3560877645694207,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131548
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131548,
+            "rate": 0.5018157958984375,
+            "correlation": -0.003631591796875,
+            "wilson_pointwise_99": [
+              0.4993003400569463,
+              0.5043311598262238
+            ],
+            "log_p": -2.7606451158803447,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130866
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130866,
+            "rate": 0.49921417236328125,
+            "correlation": 0.0015716552734375,
+            "wilson_pointwise_99": [
+              0.49669876888719927,
+              0.5017296156171431
+            ],
+            "log_p": -0.8624459061641412,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-60/b-18",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 60,
+        "output_mask_id": 18,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131282
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131282,
+            "rate": 0.5008010864257812,
+            "correlation": -0.0016021728515625,
+            "wilson_pointwise_99": [
+              0.49828564290754346,
+              0.5033164893938551
+            ],
+            "log_p": -0.8839395682718578,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131267
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131267,
+            "rate": 0.5007438659667969,
+            "correlation": -0.00148773193359375,
+            "wilson_pointwise_99": [
+              0.498228423452048,
+              0.5032592708278221
+            ],
+            "log_p": -0.8043139538006976,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130945
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130945,
+            "rate": 0.4995155334472656,
+            "correlation": 0.00096893310546875,
+            "wilson_pointwise_99": [
+              0.49700012041804076,
+              0.5020309709996849
+            ],
+            "log_p": -0.47609099578360414,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130944
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130944,
+            "rate": 0.49951171875,
+            "correlation": 0.0009765625,
+            "wilson_pointwise_99": [
+              0.49699630583599086,
+              0.5020271563802995
+            ],
+            "log_p": -0.48053717308936417,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-1/b-32",
+        "round_start": 0,
+        "round_count": 1,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 1,
+        "output_mask_id": 32,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130924
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130924,
+            "rate": 0.4994354248046875,
+            "correlation": 0.001129150390625,
+            "wilson_pointwise_99": [
+              0.49692001422573967,
+              0.501950863961846
+            ],
+            "log_p": -0.5718164966955914,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130924
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130924,
+            "rate": 0.4994354248046875,
+            "correlation": 0.001129150390625,
+            "wilson_pointwise_99": [
+              0.49692001422573967,
+              0.501950863961846
+            ],
+            "log_p": -0.5718164966955914,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130898
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130898,
+            "rate": 0.49933624267578125,
+            "correlation": 0.0013275146484375,
+            "wilson_pointwise_99": [
+              0.4968208352199686,
+              0.5018516837303011
+            ],
+            "log_p": -0.6972752879622792,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130868
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130868,
+            "rate": 0.4992218017578125,
+            "correlation": 0.001556396484375,
+            "wilson_pointwise_99": [
+              0.4967063980286049,
+              0.5017372448786078
+            ],
+            "log_p": -0.851770173151241,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-52/b-14",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 52,
+        "output_mask_id": 14,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130776
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130776,
+            "rate": 0.498870849609375,
+            "correlation": 0.00225830078125,
+            "wilson_pointwise_99": [
+              0.49635545813009846,
+              0.5013862982450731
+            ],
+            "log_p": -1.3928017796203243,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131315
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131315,
+            "rate": 0.5009269714355469,
+            "correlation": -0.00185394287109375,
+            "wilson_pointwise_99": [
+              0.4984115258255933,
+              0.503442370123168
+            ],
+            "log_p": -1.0685581001563458,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130494
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130494,
+            "rate": 0.49779510498046875,
+            "correlation": 0.0044097900390625,
+            "wilson_pointwise_99": [
+              0.49527975877094865,
+              0.5003105627994875
+            ],
+            "log_p": -3.726404566652853,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131319
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131319,
+            "rate": 0.5009422302246094,
+            "correlation": -0.00188446044921875,
+            "wilson_pointwise_99": [
+              0.4984267843719491,
+              0.503457628382553
+            ],
+            "log_p": -1.0918280758342327,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-49/b-30",
+        "round_start": 0,
+        "round_count": 2,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 49,
+        "output_mask_id": 30,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130489
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130489,
+            "rate": 0.4977760314941406,
+            "correlation": 0.00444793701171875,
+            "wilson_pointwise_99": [
+              0.4952606861923296,
+              0.5002914893709305
+            ],
+            "log_p": -3.7773904495653055,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131455
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131455,
+            "rate": 0.5014610290527344,
+            "correlation": -0.00292205810546875,
+            "wilson_pointwise_99": [
+              0.4989455763419133,
+              0.5039764078077804
+            ],
+            "log_p": -2.0014535121449475,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131239
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131239,
+            "rate": 0.5006370544433594,
+            "correlation": -0.00127410888671875,
+            "wilson_pointwise_99": [
+              0.4981216138899311,
+              0.5031524627497527
+            ],
+            "log_p": -0.6627343578400717,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130730
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130730,
+            "rate": 0.49869537353515625,
+            "correlation": 0.0026092529296875,
+            "wilson_pointwise_99": [
+              0.4961799886455645,
+              0.5012108244635862
+            ],
+            "log_p": -1.702601618426601,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-21/b-54",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 21,
+        "output_mask_id": 54,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130927
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130927,
+            "rate": 0.4994468688964844,
+            "correlation": 0.00110626220703125,
+            "wilson_pointwise_99": [
+              0.4969314579635439,
+              0.5019623078283476
+            ],
+            "log_p": -0.5578370879178642,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131809
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131809,
+            "rate": 0.5028114318847656,
+            "correlation": -0.00562286376953125,
+            "wilson_pointwise_99": [
+              0.50029597402123,
+              0.5053267474365355
+            ],
+            "log_p": -5.517651260655451,
+            "bonferroni_log_p": -1.1356246259815697,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131045
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131045,
+            "rate": 0.4998970031738281,
+            "correlation": 0.00020599365234375,
+            "wilson_pointwise_99": [
+              0.497381579362419,
+              0.5024124321988297
+            ],
+            "log_p": -0.08604409045593187,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131133
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131133,
+            "rate": 0.5002326965332031,
+            "correlation": -0.00046539306640625,
+            "wilson_pointwise_99": [
+              0.49771726444460357,
+              0.5027481168429454
+            ],
+            "log_p": -0.20680510482949632,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-15",
+        "round_start": 0,
+        "round_count": 3,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 15,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130819
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130819,
+            "rate": 0.4990348815917969,
+            "correlation": 0.00193023681640625,
+            "wilson_pointwise_99": [
+              0.4965194842327617,
+              0.5015503278041247
+            ],
+            "log_p": -1.127097795374409,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131219
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131219,
+            "rate": 0.5005607604980469,
+            "correlation": -0.00112152099609375,
+            "wilson_pointwise_99": [
+              0.4980453214158404,
+              0.5030761711951387
+            ],
+            "log_p": -0.567145359538408,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131112
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131112,
+            "rate": 0.500152587890625,
+            "correlation": -0.00030517578125,
+            "wilson_pointwise_99": [
+              0.4976371576742623,
+              0.502668010383147
+            ],
+            "log_p": -0.1308199878395495,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131051
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131051,
+            "rate": 0.4999198913574219,
+            "correlation": 0.00016021728515625,
+            "wilson_pointwise_99": [
+              0.49740446694564117,
+              0.502435319824219
+            ],
+            "log_p": -0.06595270439220524,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-61/b-46",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 61,
+        "output_mask_id": 46,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131356
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131356,
+            "rate": 0.5010833740234375,
+            "correlation": -0.002166748046875,
+            "wilson_pointwise_99": [
+              0.4985679260367957,
+              0.50359876717081
+            ],
+            "log_p": -1.316352198388219,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131304
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131304,
+            "rate": 0.500885009765625,
+            "correlation": -0.00177001953125,
+            "wilson_pointwise_99": [
+              0.49836956483519396,
+              0.5034004098977798
+            ],
+            "log_p": -1.0055645816182928,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131272
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131272,
+            "rate": 0.500762939453125,
+            "correlation": -0.00152587890625,
+            "wilson_pointwise_99": [
+              0.49824749660021955,
+              0.5032783436868269
+            ],
+            "log_p": -0.8305605845389907,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131387
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131387,
+            "rate": 0.5012016296386719,
+            "correlation": -0.00240325927734375,
+            "wilson_pointwise_99": [
+              0.4986861800184205,
+              0.5037170184336774
+            ],
+            "log_p": -1.517527173031671,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-11/b-64",
+        "round_start": 0,
+        "round_count": 4,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 11,
+        "output_mask_id": 64,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130762
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130762,
+            "rate": 0.49881744384765625,
+            "correlation": 0.0023651123046875,
+            "wilson_pointwise_99": [
+              0.49630205434113905,
+              0.5013328932139391
+            ],
+            "log_p": -1.4842654455039552,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130871
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130871,
+            "rate": 0.4992332458496094,
+            "correlation": 0.00153350830078125,
+            "wilson_pointwise_99": [
+              0.4967178417418115,
+              0.5017486887697069
+            ],
+            "log_p": -0.8358452670780965,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130882
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130882,
+            "rate": 0.49927520751953125,
+            "correlation": 0.0014495849609375,
+            "wilson_pointwise_99": [
+              0.496759802034843,
+              0.5017906496924631
+            ],
+            "log_p": -0.7783612120769003,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130934
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130934,
+            "rate": 0.49947357177734375,
+            "correlation": 0.0010528564453125,
+            "wilson_pointwise_99": [
+              0.4969581600235446,
+              0.5019890101783934
+            ],
+            "log_p": -0.5256141890310353,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-7/b-61",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 7,
+        "output_mask_id": 61,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130824
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130824,
+            "rate": 0.499053955078125,
+            "correlation": 0.00189208984375,
+            "wilson_pointwise_99": [
+              0.4965385570529667,
+              0.5015694009910959
+            ],
+            "log_p": -1.0976759365342934,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130963
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130963,
+            "rate": 0.4995841979980469,
+            "correlation": 0.00083160400390625,
+            "wilson_pointwise_99": [
+              0.4970687829199757,
+              0.502099634123584
+            ],
+            "log_p": -0.3979565001011647,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130831
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130831,
+            "rate": 0.4990806579589844,
+            "correlation": 0.00183868408203125,
+            "wilson_pointwise_99": [
+              0.49656525900740306,
+              0.5015961034467061
+            ],
+            "log_p": -1.0569958911714705,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130545
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130545,
+            "rate": 0.4979896545410156,
+            "correlation": 0.00402069091796875,
+            "wilson_pointwise_99": [
+              0.49547429928194714,
+              0.5005051115616858
+            ],
+            "log_p": -3.225885230307572,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-62/b-2",
+        "round_start": 0,
+        "round_count": 5,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 62,
+        "output_mask_id": 2,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131361
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131361,
+            "rate": 0.5011024475097656,
+            "correlation": -0.00220489501953125,
+            "wilson_pointwise_99": [
+              0.49858699925012157,
+              0.5036178399646605
+            ],
+            "log_p": -1.347988453292019,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131042
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131042,
+            "rate": 0.49988555908203125,
+            "correlation": 0.0002288818359375,
+            "wilson_pointwise_99": [
+              0.4973701355727845,
+              0.5024009883841586
+            ],
+            "log_p": -0.0962252790685918,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131281
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131281,
+            "rate": 0.5007972717285156,
+            "correlation": -0.00159454345703125,
+            "wilson_pointwise_99": [
+              0.4982818282761522,
+              0.5033126748238111
+            ],
+            "log_p": -0.8785483584634797,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130515
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130515,
+            "rate": 0.4978752136230469,
+            "correlation": 0.00424957275390625,
+            "wilson_pointwise_99": [
+              0.4953598636411207,
+              0.5003906711594553
+            ],
+            "log_p": -3.516007334182481,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-33/b-27",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 33,
+        "output_mask_id": 27,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130943
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130943,
+            "rate": 0.4995079040527344,
+            "correlation": 0.00098419189453125,
+            "wilson_pointwise_99": [
+              0.49699249125408734,
+              0.5020233417607677
+            ],
+            "log_p": -0.484994507705375,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130988
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130988,
+            "rate": 0.4996795654296875,
+            "correlation": 0.000640869140625,
+            "wilson_pointwise_99": [
+              0.4971641475846937,
+              0.5021949994947469
+            ],
+            "log_p": -0.29531863782763335,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130989
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130989,
+            "rate": 0.4996833801269531,
+            "correlation": 0.00063323974609375,
+            "wilson_pointwise_99": [
+              0.4971679621731858,
+              0.50219881410769
+            ],
+            "log_p": -0.29135341485931576,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131022
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131022,
+            "rate": 0.49980926513671875,
+            "correlation": 0.0003814697265625,
+            "wilson_pointwise_99": [
+              0.4972938436755629,
+              0.5023246962526755
+            ],
+            "log_p": -0.16643532356251,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-39",
+        "round_start": 0,
+        "round_count": 6,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 39,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131305
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131305,
+            "rate": 0.5008888244628906,
+            "correlation": -0.00177764892578125,
+            "wilson_pointwise_99": [
+              0.49837337946995264,
+              0.5034042244644562
+            ],
+            "log_p": -1.011230895261809,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131308
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131308,
+            "rate": 0.5009002685546875,
+            "correlation": -0.001800537109375,
+            "wilson_pointwise_99": [
+              0.49838482337510753,
+              0.5034156681636072
+            ],
+            "log_p": -1.0283021771025451,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131135
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131135,
+            "rate": 0.5002403259277344,
+            "correlation": -0.00048065185546875,
+            "wilson_pointwise_99": [
+              0.4977248936641941,
+              0.5027557460262254
+            ],
+            "log_p": -0.21428048660115717,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130914
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130914,
+            "rate": 0.49939727783203125,
+            "correlation": 0.0012054443359375,
+            "wilson_pointwise_99": [
+              0.4968818684425762,
+              0.5019127177306573
+            ],
+            "log_p": -0.6191534458353933,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-34/b-25",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 34,
+        "output_mask_id": 25,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130600
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130600,
+            "rate": 0.498199462890625,
+            "correlation": 0.00360107421875,
+            "wilson_pointwise_99": [
+              0.495684098299045,
+              0.5007149186235257
+            ],
+            "log_p": -2.725633957296706,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130808
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130808,
+            "rate": 0.498992919921875,
+            "correlation": 0.00201416015625,
+            "wilson_pointwise_99": [
+              0.4964775240411952,
+              0.5015083667799036
+            ],
+            "log_p": -1.192900389973472,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130536
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130536,
+            "rate": 0.497955322265625,
+            "correlation": 0.00408935546875,
+            "wilson_pointwise_99": [
+              0.4954399685758628,
+              0.5004707794548531
+            ],
+            "log_p": -3.3116358078095827,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131162
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131162,
+            "rate": 0.5003433227539062,
+            "correlation": -0.0006866455078125,
+            "wilson_pointwise_99": [
+              0.49782788818598667,
+              0.5028587399431842
+            ],
+            "log_p": -0.3193351922018035,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-45/b-63",
+        "round_start": 0,
+        "round_count": 7,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 45,
+        "output_mask_id": 63,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131184
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131184,
+            "rate": 0.50042724609375,
+            "correlation": -0.0008544921875,
+            "wilson_pointwise_99": [
+              0.4979118097271048,
+              0.502942660833641
+            ],
+            "log_p": -0.41073054095624695,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131413
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131413,
+            "rate": 0.5013008117675781,
+            "correlation": -0.00260162353515625,
+            "wilson_pointwise_99": [
+              0.4987853608856957,
+              0.5038161968037181
+            ],
+            "log_p": -1.6955818936406857,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131205
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131205,
+            "rate": 0.5005073547363281,
+            "correlation": -0.00101470947265625,
+            "wilson_pointwise_99": [
+              0.49799191671882337,
+              0.5030227670720624
+            ],
+            "log_p": -0.5029356129851079,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130546
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130546,
+            "rate": 0.49799346923828125,
+            "correlation": 0.0040130615234375,
+            "wilson_pointwise_99": [
+              0.4954781138055775,
+              0.5005089262394907
+            ],
+            "log_p": -3.2164252614057096,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-63/b-20",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 63,
+        "output_mask_id": 20,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130881
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130881,
+            "rate": 0.4992713928222656,
+            "correlation": 0.00145721435546875,
+            "wilson_pointwise_99": [
+              0.4967559874620171,
+              0.5017868350638537
+            ],
+            "log_p": -0.7835282984997765,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130686
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130686,
+            "rate": 0.49852752685546875,
+            "correlation": 0.0029449462890625,
+            "wilson_pointwise_99": [
+              0.4960121485589553,
+              0.5010429796870454
+            ],
+            "log_p": -2.0241724383584607,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130816
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130816,
+            "rate": 0.4990234375,
+            "correlation": 0.001953125,
+            "wilson_pointwise_99": [
+              0.49650804054239567,
+              0.501538883890185
+            ],
+            "log_p": -1.144897210372152,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131149
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131149,
+            "rate": 0.5002937316894531,
+            "correlation": -0.00058746337890625,
+            "wilson_pointwise_99": [
+              0.4977782982177259,
+              0.5028091502927869
+            ],
+            "log_p": -0.26778630430529304,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-36/b-66",
+        "round_start": 0,
+        "round_count": 8,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 36,
+        "output_mask_id": 66,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131140
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131140,
+            "rate": 0.5002593994140625,
+            "correlation": -0.000518798828125,
+            "wilson_pointwise_99": [
+              0.49774396671573257,
+              0.5027748189818632
+            ],
+            "log_p": -0.23315243708728772,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130909
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130909,
+            "rate": 0.4993782043457031,
+            "correlation": 0.00124359130859375,
+            "wilson_pointwise_99": [
+              0.49686279555648494,
+              0.5018936446095723
+            ],
+            "log_p": -0.6432502685779395,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131219
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131219,
+            "rate": 0.5005607604980469,
+            "correlation": -0.00112152099609375,
+            "wilson_pointwise_99": [
+              0.4980453214158404,
+              0.5030761711951387
+            ],
+            "log_p": -0.567145359538408,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131798
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131798,
+            "rate": 0.5027694702148438,
+            "correlation": -0.0055389404296875,
+            "wilson_pointwise_99": [
+              0.5002540122352027,
+              0.5052847880067753
+            ],
+            "log_p": -5.3823368221571215,
+            "bonferroni_log_p": -1.0003101874832403,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-53/b-56",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 53,
+        "output_mask_id": 56,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130996
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130996,
+            "rate": 0.4997100830078125,
+            "correlation": 0.000579833984375,
+            "wilson_pointwise_99": [
+              0.49719466429673004,
+              0.5022255163941923
+            ],
+            "log_p": -0.26389572267076655,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131224
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131224,
+            "rate": 0.500579833984375,
+            "correlation": -0.00115966796875,
+            "wilson_pointwise_99": [
+              0.4980643945288725,
+              0.5030952440892826
+            ],
+            "log_p": -0.5906146035888087,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131396
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131396,
+            "rate": 0.5012359619140625,
+            "correlation": -0.002471923828125,
+            "wilson_pointwise_99": [
+              0.49872051184589195,
+              0.503751349419123
+            ],
+            "log_p": -1.5781924858193044,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130722
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130722,
+            "rate": 0.49866485595703125,
+            "correlation": 0.0026702880859375,
+            "wilson_pointwise_99": [
+              0.49614947224509726,
+              0.5011803072525717
+            ],
+            "log_p": -1.7592190217983124,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-43/b-53",
+        "round_start": 0,
+        "round_count": 12,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 43,
+        "output_mask_id": 53,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131049
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131049,
+            "rate": 0.4999122619628906,
+            "correlation": 0.00017547607421875,
+            "wilson_pointwise_99": [
+              0.49739683775064814,
+              0.5024276906163415
+            ],
+            "log_p": -0.07260980120651883,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131223
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131223,
+            "rate": 0.5005760192871094,
+            "correlation": -0.00115203857421875,
+            "wilson_pointwise_99": [
+              0.49806057990597324,
+              0.5030914295107466
+            ],
+            "log_p": -0.5858980246386638,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131153
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131153,
+            "rate": 0.5003089904785156,
+            "correlation": -0.00061798095703125,
+            "wilson_pointwise_99": [
+              0.4977935566668629,
+              0.5028244086493907
+            ],
+            "log_p": -0.28345504401634525,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131150
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131150,
+            "rate": 0.5002975463867188,
+            "correlation": -0.0005950927734375,
+            "wilson_pointwise_99": [
+              0.49778211282979057,
+              0.5028129648821575
+            ],
+            "log_p": -0.2716875165649064,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-4/b-36",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 4,
+        "output_mask_id": 36,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130918
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130918,
+            "rate": 0.49941253662109375,
+            "correlation": 0.0011749267578125,
+            "wilson_pointwise_99": [
+              0.49689712675408465,
+              0.5019279762248897
+            ],
+            "log_p": -0.6000819205329773,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 0,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130595
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130595,
+            "rate": 0.4981803894042969,
+            "correlation": 0.00363922119140625,
+            "wilson_pointwise_99": [
+              0.495665025642825,
+              0.5006958452725696
+            ],
+            "log_p": -2.769431345288731,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 1,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131091
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131091,
+            "rate": 0.5000724792480469,
+            "correlation": -0.00014495849609375,
+            "wilson_pointwise_99": [
+              0.49755705096848923,
+              0.5025879038587802
+            ],
+            "log_p": -0.05933550610379701,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 2,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          130856
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 130856,
+            "rate": 0.499176025390625,
+            "correlation": 0.00164794921875,
+            "wilson_pointwise_99": [
+              0.4966606231889557,
+              0.5016914693010343
+            ],
+            "log_p": -0.9165364998311292,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      },
+      {
+        "case_id": "linear/holdout/a-58/b-62",
+        "round_start": 0,
+        "round_count": 16,
+        "n": 262144,
+        "delta_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "output_bit": 0,
+        "dataset_id": 3,
+        "mode": "linear_pair",
+        "input_mask_id": 58,
+        "output_mask_id": 62,
+        "completed_count": 262144,
+        "next_chunk": 64,
+        "counts": [
+          131165
+        ],
+        "status": "complete",
+        "statistics": [
+          {
+            "n": 262144,
+            "k": 131165,
+            "rate": 0.5003547668457031,
+            "correlation": -0.00070953369140625,
+            "wilson_pointwise_99": [
+              0.4978393320283299,
+              0.5028701837051465
+            ],
+            "log_p": -0.3314887310930894,
+            "bonferroni_log_p": 0.0,
+            "bonferroni_family": 80,
+            "significant_fwer_001": false,
+            "null_probability": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  "statistical_family": 80,
+  "log_p": null,
+  "limitations": [
+    "Sample estimation only; no security proof",
+    "One worker; bounded chunks; Python RSS excludes C child; no process-tree hard cap on unsupported platforms",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ],
+  "binary_fingerprint": "d3419e38810fe01f607a89b457b2f04cc1e21694aaf53ca5f5d1af7ff194cdd3",
+  "memory_measurement": "conservative sum of parent and single-child lifetime RSS maxima; child RLIMIT_AS on Linux when requested"
+}

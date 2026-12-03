@@ -82,3 +82,8 @@ python research/phase2/trails.py --selection research/results/phase2/differentia
 직접 Python parity와 대조했고 P0의 동일 mask 대각선도 확인했다. 이는
 E[(-1)^(a·X XOR b·P(X))]이며 투영 XOR 차분과 다른 관측량이다.
 결과 linear-discovery.json 및 linear-selection.json은 차분과 다른 생성 도메인이다.
+
+50번은 선형20후보×4개 새dataset×262,144, 총20,971,520개의
+입출력 관측을 46.416초에 완료했다.80개 검정군의 부호 있는
+correlation·효과 크기·pointwise Wilson99·안정적 log-p를 linear-holdout.json에
+저장했다. 차분 확인의 표본·검정군과 합치지 않았다. 탐색 후 후보 변경은 하지 않았다.
