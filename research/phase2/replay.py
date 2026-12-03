@@ -29,16 +29,25 @@ def replay(witness, worker):
     if [y,yp]!=expected or evidence.c_batch(worker,[x,xp],start,count)!=expected:
         raise ValueError('output replay mismatch')
     condition=witness['condition']
-    if condition.get('kind')!='output_xor_bit':
+    diff=int.from_bytes(y,'little') ^ int.from_bytes(yp,'little')
+    if condition.get('kind')=='hamming_weight_le':
+        bound=condition['bound']
+        if type(bound) is not int or not 0<=bound<=384 or diff.bit_count()>bound:
+            raise ValueError('witness Hamming-weight condition')
+        observed=dict(hamming_weight=diff.bit_count())
+    elif condition.get('kind')=='output_xor_bit':
+        bit,value=condition['bit'],condition['value']
+        if type(bit) is not int or not 0<=bit<384 or type(value) is not int or value not in (0,1):
+            raise ValueError('bit condition range')
+        actual=(diff>>bit)&1
+        if actual!=value:
+            raise ValueError('witness does not satisfy query')
+        observed=dict(observed_bit=actual)
+    else:
         raise ValueError('unsupported witness condition')
-    bit,value=condition['bit'],condition['value']
-    if type(bit) is not int or not 0<=bit<384 or type(value) is not int or value not in (0,1):
-        raise ValueError('bit condition range')
-    actual=((int.from_bytes(y,'little') ^ int.from_bytes(yp,'little')) >> bit)&1
-    if actual!=value:
-        raise ValueError('witness does not satisfy query')
-    return dict(status='accepted',round_start=start,round_count=count,observed_bit=actual,
+    return dict(status='accepted',round_start=start,round_count=count,**observed,
                 independent_python=True,production_c=True)
+
 
 
 if __name__=='__main__':

@@ -81,3 +81,10 @@ def states():
     for i in range(8):
         values.append(hashlib.shake_256(b'CrossWeave/phase2/model-check\0'+SEED.to_bytes(8,'little')+i.to_bytes(4,'little')).digest(48))
     return values
+
+
+def executable(build,name,config='Release'):
+    build=pathlib.Path(build)
+    for path in (build/name,build/(name+'.exe'),build/'research'/'phase2'/name,build/'research'/'phase2'/(name+'.exe'),build/'research'/'phase2'/config/(name+'.exe')):
+        if path.is_file():return path.resolve()
+    raise FileNotFoundError(f'{name} not found under {build}; configure/build the optional phase2 tools')

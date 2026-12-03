@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase2-multiround-constraints",
+  "manifest_hash": "6e73513af1e8b0043ab6859a8bdb872db883b99f81432f1eb4d0980cd12608fb",
+  "manifest": {
+    "experiment_id": "trail-contract-smoke",
+    "workers": 1,
+    "query_seconds": 15,
+    "total_budget_seconds": 40,
+    "input_model": "paired BV64",
+    "queries": [
+      {
+        "id": "p0-sat",
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 0,
+        "weight_bound": 1
+      },
+      {
+        "id": "p0-unsat",
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_count": 0,
+        "weight_bound": 0
+      }
+    ],
+    "planned_count": 2
+  },
+  "git_sha": "4e3bd2787d3bedd95327caaed90ce25548577496",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "56defda6b2af21c94a915c24ddb4cdf52fd1e6d721f00ff521db1f1dd57c380e",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "paired BV64",
+  "dataset_id": null,
+  "seed": "0x4357504832303236",
+  "planned_count": 2,
+  "completed_count": 2,
+  "query_count": 2,
+  "status": "complete",
+  "stop_reason": "finite manifest completed",
+  "elapsed_seconds": 0.3879057730000568,
+  "peak_memory_bytes": 21954560,
+  "compiler_or_solver_version": {
+    "solver": null,
+    "python": "3.12.16"
+  },
+  "options": {},
+  "counts_or_witness": {
+    "queries": [
+      {
+        "solver_result": "sat",
+        "reason_unknown": null,
+        "query": {
+          "id": "p0-sat",
+          "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "round_count": 0,
+          "weight_bound": 1
+        },
+        "elapsed_seconds": 0.17057950399998845,
+        "solver_version": "5.4.1.0",
+        "options": {
+          "random_seed": 0,
+          "max_memory_mib": 1280,
+          "whole_process_deadline_seconds": 15
+        },
+        "replay": {
+          "status": "accepted",
+          "round_start": 0,
+          "round_count": 0,
+          "hamming_weight": 1,
+          "independent_python": true,
+          "production_c": true
+        },
+        "witness": {
+          "input_model": "xor_pair",
+          "round_start": 0,
+          "round_count": 0,
+          "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "input_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "input_prime_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "output_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "output_prime_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "condition": {
+            "kind": "hamming_weight_le",
+            "bound": 0
+          }
+        }
+      },
+      {
+        "solver_result": "unsat",
+        "reason_unknown": null,
+        "query": {
+          "id": "p0-unsat",
+          "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "round_count": 0,
+          "weight_bound": 0
+        },
+        "elapsed_seconds": 0.19192940699997507,
+        "solver_version": "5.4.1.0",
+        "options": {
+          "random_seed": 0,
+          "max_memory_mib": 1280,
+          "whole_process_deadline_seconds": 15
+        }
+      }
+    ]
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "limitations": [
+    "SAT is existence only; UNSAT is limited to explicit full-state XOR/round/weight conditions",
+    "Timeout/unknown/memory-limit are unresolved, including any query interrupted during model construction",
+    "Two children capped at1536MiB AS each on Linux; parent separate; Windows has no RLIMIT enforcement",
+    "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+    "No full-round security or AEAD attack claim"
+  ]
+}

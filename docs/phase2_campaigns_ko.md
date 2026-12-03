@@ -34,3 +34,17 @@ selection.py에 구현했고 각 라운드2개, 총20개 후보 및 솔버용 �
 46번은 동결20후보×4개 새 dataset×262,144, 총20,971,520쌍을
 50.326초에 완료했다. 탐색과 다른 case_id를 사용하고80개 검정군을 보정했다.
 선정표를 손상하면 hash 검사에서 거부한다. 전체 확인 결과는 differential-holdout.json이다.
+
+47번은 실제 XOR 연결 상태쌍에서 전체384bit 출력의 Hamming weight를 제한한다.
+동결4Δ×7라운드×4상한=112개 질의를 순서대로 제출하며 출력 순서를 보존한다.
+각 자식 프로세스 전체에15초 deadline을 적용하고 솔버에 남은 시간을 준다.
+최대2개 동시 자식, Linux 자식별1,536MiB AS/솔버1,280MiB로 제한한다.
+SAT는 독립 Python·정상 C 재생과 HW 조건 확인을 거쳐야 인정한다.
+P0의 알려진 SAT/UNSAT, 정상 witness, 틀린 HW bound 거부를 실제 실행했다.
+전체112질의는 별도 유한 캠페인으로 실행 중이며 최종 상태는 아래 후속 집계에 남긴다.
+외부 deadline이 모델 생성/재생 중 도달해도 timeout이며 공격 부재로 해석하지 않는다.
+질의 JSON과 재현 명령은 trails.py 및 각 결과에 보존한다.
+
+```sh
+python research/phase2/trails.py --selection research/results/phase2/differential-selection.json --build-dir build-continue --output build-continue/trails-new
+```
