@@ -153,4 +153,5 @@ git log --reverse --format='%H %s'
 | 70 | `2aa69b902eb684636c60a1724ac1a470b5dd0ee3` | 70번 검증로그 SHA256·도구버전·LSan ptrace실패와 실제 완료량 기록 복구; 기록작성 경로오류를 별도 수정 |
 | 71 | `cf1fd36683b15ef95ad20b4b5ab42ea6e2ed812d` | 옵션OFF 기본빌드 유지·전용 CMake smoke, 원자 checkpoint/identity·동일manifest 재개·불일치거부·예산0·자식deadline 회귀 통과; 실행 전 RSS상한4GiB 동결 |
 | 72 | `f868b295484a041164af57c6e72cfd8c0bcde38b` | 공유 입력 Boolean SSA·역cone; 70입력×P0–P3/Q 350건 C/Python/BV/DAG 일치, 병렬 갱신·RC 생략 음성 대조 거부 |
-| 73 | 이 행을 포함한 커밋 | 実12自由bit全列挙・CNF投影/整数因子消去一致、共有carry8×4096完全列挙と64bit P2既知整数8条件一致、auxを分母から除外 |
+| 73 | `3d45fc7d046b9f3bc6eefd3fca1617b45eba6394` | 12개 자유 비트 완전열거와 CNF 투영·정수 인자 제거 일치; 공유 carry 8×4096 완전열거 및 실제 폭 P2 기존 정수 8조건 일치 |
+| 74 | 이 행을 포함한 커밋 | 첫 even 갱신 뒤의 전단사 좌표로 두 사건을 2997/3020노드·376/378개 좌표까지 축약; BV 좌표교량3개UNSAT와 268건 대조, 같은X의 A≠B 반례 보존 |

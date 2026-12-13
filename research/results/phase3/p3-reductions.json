@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "experiment_id": "reduced-p3-expressions",
+  "manifest": {
+    "planned_count": 268,
+    "input_model": "uniform post-even coordinates; bijective original 384-bit state",
+    "cases": [
+      [
+        186,
+        299
+      ],
+      [
+        187,
+        300
+      ]
+    ]
+  },
+  "manifest_sha256": "0a1c8b1a443d339d87427f2d100d485a6bd6a02230b9053798ad05bc0118d022",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "86f35a59b16f6981f7842bfaa4e53bde66816860cc067f700c181c937ba31c58",
+    "model": "d9edc549c15557c0c771dd776133a44031004db3bd1f269252b10e60c262824d"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+  },
+  "start_git_sha": "3d45fc7d046b9f3bc6eefd3fca1617b45eba6394",
+  "start_time": "2026-12-13T14:50:52.258107+00:00",
+  "command": [
+    "research/phase3/check_reductions.py",
+    "build-p3/research/phase3/phase3_worker",
+    "--output",
+    "research/results/phase3/p3-reductions.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "3d45fc7d046b9f3bc6eefd3fca1617b45eba6394",
+  "end_time": "2026-12-13T14:51:04.378076+00:00",
+  "elapsed_seconds": 12.124720931999946,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "exact_identity",
+  "completed_count": 268,
+  "coordinate_bridge_queries": [
+    {
+      "delta": "0x0",
+      "verdict": "unsat",
+      "file": "coordinate-0.smt2",
+      "sha256": "390b37670682e3cb14adce7258fc05a32fc4cffbc50cfa6e0e427213bd74addb",
+      "independently_checked_proof": false
+    },
+    {
+      "delta": "0x40000000000000000000000000000000000000000000000",
+      "verdict": "unsat",
+      "file": "coordinate-187.smt2",
+      "sha256": "aca8607b557de86476b2045bfbb3ce8942de7a1aafc3bbb68075b8f433371dfa",
+      "independently_checked_proof": false
+    },
+    {
+      "delta": "0x80000000000000000000000000000000000000000000000",
+      "verdict": "unsat",
+      "file": "coordinate-188.smt2",
+      "sha256": "fc7d256e737a26e0b92117f39105be60e05f7674af3e1eabe534ef88c2091750",
+      "independently_checked_proof": false
+    }
+  ],
+  "expressions": [
+    {
+      "input_bit": 186,
+      "output_bit": 299,
+      "original_nodes": 4133,
+      "original_support": 384,
+      "reduced_nodes": 2997,
+      "reduced_support": 376,
+      "absent_coordinates": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        371,
+        372
+      ]
+    },
+    {
+      "input_bit": 187,
+      "output_bit": 300,
+      "original_nodes": 4154,
+      "original_support": 384,
+      "reduced_nodes": 3020,
+      "reduced_support": 378,
+      "absent_coordinates": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        372
+      ]
+    }
+  ],
+  "same_input_event_identity": false,
+  "identity_counterexample": {
+    "input_hex": "be840d5403c0d7e003593b8754029a104c6b87d2ddb9f408f4bbcb1329373c2203deaf5f76970f97469d0d6f76bdf464",
+    "A": 1,
+    "B": 0
+  },
+  "algebraic_argument": "Even coordinates U_i=X_i XOR f(odd neighbours) are involutive for fixed odds, preserve E186/E187, and preserve uniform measure; finish the actual odd updates then r1/r2.",
+  "limitations": [
+    "Gate semantics and coordinate bridge establish the reduction; finite C/BV checks are additional controls",
+    "UNSAT bridge results have no independent proof checker",
+    "Unequal events do not establish unequal marginal probabilities or absence of another symmetry"
+  ]
+}
