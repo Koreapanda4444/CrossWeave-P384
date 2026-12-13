@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "experiment_id": "incremental-boolean-contract",
+  "manifest": {
+    "planned_count": 8,
+    "input_model": "exact paired 384-bit states; P0/P1 known witnesses"
+  },
+  "manifest_sha256": "3514868b149ef9a0fde9117dc1b3c084d78d160d22e9b8b2c2e7ad9d16ebbcd7",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "f0363e259e190be73867925e2ec9aeabb90c41d8533454971e3d733d1455452d",
+    "model": "a82dfbe0dce24793e26327b49719267142f2141bde0916c492afe67abbe809d4"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+  },
+  "start_git_sha": "5232960f67872f2a737642acef7278e754224af8",
+  "start_time": "2026-12-13T14:57:51.297491+00:00",
+  "command": [
+    "research/phase3/check_constraints.py",
+    "build-p3/research/phase3/phase3_worker"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "5232960f67872f2a737642acef7278e754224af8",
+  "end_time": "2026-12-13T14:57:51.684607+00:00",
+  "elapsed_seconds": 0.39155364499993084,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "exact_identity",
+  "completed_count": 8,
+  "queries": [
+    {
+      "bound": 0,
+      "verdict": "unsat"
+    },
+    {
+      "bound": 1,
+      "verdict": "sat"
+    },
+    {
+      "bound": 0,
+      "verdict": "unsat"
+    },
+    {
+      "bound": 64,
+      "verdict": "sat"
+    },
+    {
+      "bound": 17,
+      "verdict": "sat",
+      "fixed_input": true
+    },
+    {
+      "bound": 16,
+      "verdict": "unsat",
+      "fixed_input": true
+    },
+    {
+      "bound": 18,
+      "verdict": "sat",
+      "fixed_input": true
+    },
+    {
+      "bound": 16,
+      "verdict": "unsat",
+      "fixed_input": true
+    }
+  ],
+  "model_size": {
+    "variables": 11277,
+    "clauses": 99071
+  },
+  "limitations": [
+    "Known SAT/UNSAT controls validate encoding and assumptions, not longer-round security",
+    "No independent UNSAT proof checker"
+  ]
+}
