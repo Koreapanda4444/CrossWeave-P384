@@ -1,0 +1,28 @@
+{
+  "input_model": "uniform original states; delta/output-mask parity",
+  "rounds": [
+    4,
+    6,
+    8,
+    12,
+    16
+  ],
+  "max_per_round": 4,
+  "datasets": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "samples_per_cell": 1048576,
+  "source_sha256": {
+    "p3-reductions.json": "5e9e204d6b8642c13f664736565f3c08c221b73e059ef687a3a4f104c9399962",
+    "solver-comparison.json": "4bcd42f12c9681ad27df644ea5f912b0272b93b165f150a33f4ce7b4151a2e62",
+    "solver-longer.json": "3921aaa85d6d94e95d42ab6b3624505ba032075153fcd6154a20faf833581111",
+    "scoped-bounds.json": "2cf47fcbc5e8f9ee89b6c1067ca3b4ce9c2035f7fb5627cfb2b24b7e1d5a1b82"
+  },
+  "criterion": "an exact projected relation or verified intermediate condition at the selected actual interval; no isolated full-state assignment",
+  "selected": [],
+  "family_cells": 0,
+  "planned_pairs": 0
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "experiment_id": "structural-projection-selection",
+  "manifest": {
+    "input_model": "uniform original states; delta/output-mask parity",
+    "rounds": [
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "max_per_round": 4,
+    "datasets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "samples_per_cell": 1048576,
+    "source_sha256": {
+      "p3-reductions.json": "5e9e204d6b8642c13f664736565f3c08c221b73e059ef687a3a4f104c9399962",
+      "solver-comparison.json": "4bcd42f12c9681ad27df644ea5f912b0272b93b165f150a33f4ce7b4151a2e62",
+      "solver-longer.json": "3921aaa85d6d94e95d42ab6b3624505ba032075153fcd6154a20faf833581111",
+      "scoped-bounds.json": "2cf47fcbc5e8f9ee89b6c1067ca3b4ce9c2035f7fb5627cfb2b24b7e1d5a1b82"
+    },
+    "criterion": "an exact projected relation or verified intermediate condition at the selected actual interval; no isolated full-state assignment"
+  },
+  "manifest_sha256": "c6c9b6c409a5beb2b4716b8a4334eedd5ea6d7353f7a1b7f56ed7de77ea95be1",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "e0295cae9397f6c5ab4b76d679f9fa0ba6cf8811ce9676d804a49cf6723428cc",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "4a5b691979095598f5298978ab155407309f1a35",
+  "start_time": "2026-12-13T15:27:28.494751+00:00",
+  "command": [
+    "research/phase3/selection.py"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "4a5b691979095598f5298978ab155407309f1a35",
+  "end_time": "2026-12-13T15:27:28.500781+00:00",
+  "elapsed_seconds": 0.010828707999735343,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "heuristic_candidate",
+  "planned_count": 20,
+  "completed_count": 0,
+  "selected": [],
+  "rejected": [],
+  "available_relation_count": 0,
+  "family_cells": 0,
+  "planned_confirmation_pairs": 0,
+  "counts_by_round": {
+    "4": 0,
+    "6": 0,
+    "8": 0,
+    "12": 0,
+    "16": 0
+  },
+  "reasons": [
+    "P3 exact-coordinate relation does not supply a round4/6/8/12/16 projection relation",
+    "80 exact solver attempts yielded no satisfying path or proved projected condition",
+    "Scoped exhaustive minima are specific inputs, not uniform-input projection evidence"
+  ],
+  "limitations": [
+    "Zero candidates is a valid finite selection outcome",
+    "No random padding candidates or repeated406-delta scan"
+  ]
+}
