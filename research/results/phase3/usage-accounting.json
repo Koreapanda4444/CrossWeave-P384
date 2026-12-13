@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "experiment_id": "usage-and-multiuser-accounting",
+  "manifest": {
+    "input_model": "independent uniform128-bit user keys and one shared primitive table",
+    "targets": [
+      32,
+      48,
+      64
+    ],
+    "complete_mode_theorem": false
+  },
+  "manifest_sha256": "89e63e1dc5723e44574a3fae87e91b2b322b94d861b920d09d893ac6be449621",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "b4214f1637fd03d61c74e95e370e674539e103dc9f92a8da67b271f5755a612f",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "6b372a89c1355937c1f6bb574ef3386067f8a3df",
+  "start_time": "2026-12-13T15:36:52.823529+00:00",
+  "command": [
+    "research/phase3/usage_accounting.py"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "6b372a89c1355937c1f6bb574ef3386067f8a3df",
+  "end_time": "2026-12-13T15:36:52.826380+00:00",
+  "elapsed_seconds": 0.008362028999727045,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "conditional_theorem",
+  "key_collision_event_bounds": [
+    {
+      "users": 2,
+      "collision_union_bound": "1/340282366920938463463374607431768211456",
+      "scope": "same-key event only, not complete AEAD advantage"
+    },
+    {
+      "users": 256,
+      "collision_union_bound": "255/2658455991569831745807614120560689152",
+      "scope": "same-key event only, not complete AEAD advantage"
+    },
+    {
+      "users": 65536,
+      "collision_union_bound": "65535/10384593717069655257060992658440192",
+      "scope": "same-key event only, not complete AEAD advantage"
+    },
+    {
+      "users": 4294967296,
+      "collision_union_bound": "4294967295/158456325028528675187087900672",
+      "scope": "same-key event only, not complete AEAD advantage"
+    }
+  ],
+  "key_lifetime_inversion": {
+    "result_kind": "not_run",
+    "targets": {
+      "32": "not_run: complete privacy/authenticity bound unavailable",
+      "48": "not_run: complete privacy/authenticity bound unavailable",
+      "64": "not_run: complete privacy/authenticity bound unavailable"
+    }
+  },
+  "operating_limits_issued": false,
+  "actual_r_model_bound": "unknown",
+  "ideal_iq_complete_bound": "unknown",
+  "ideal_ipq_complete_bound": "unknown",
+  "shared_table_accounting": "P-table assignments d<=qP+sigma; qQ separately counts randomQ in I-PQ; users share all primitive tables",
+  "limitations": [
+    "The16MiB per-input API limit is not a per-key security budget",
+    "Key-collision bounds alone do not authorize any qE/qV/sigma usage allowance",
+    "Unknown event terms remain unknown"
+  ]
+}
