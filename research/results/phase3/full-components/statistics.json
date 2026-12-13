@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "experiment_id": "integrated-statistics",
+  "manifest": {
+    "input_model": "integrated finite campaign group",
+    "group": "statistics",
+    "performance_policy": "archive replay of completed step96; no repeated measurement used to change frozen decision"
+  },
+  "manifest_sha256": "33cef26120ca4c37bd285e8327b0235ea65ab486cfd50f15309e8e8cc1a2649d",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker": "bbc24b924bbfad7c71c7bc2be30d415da0bcdfef66b83aa2aae310a9f4f464f0",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker": "0c5ff65e9bdc638a4620cca268db6ffea40a7e30437ad5ca408cea4af98e5ebc",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker": "333ae35499d1d4d85bb4762139784d47bd97b68bcc67948d22ca7686b34e702b",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker": "1b347c8743f05281f40f1a030312af40456033429f24c0f46cfa5d2ab87d0e24"
+  },
+  "start_git_sha": null,
+  "start_time": "2026-12-13T16:34:53.069511+00:00",
+  "command": [
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+    "statistics",
+    "--worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+    "--diff-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+    "--joint-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+    "--transition-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+    "--work",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/statistics",
+    "--output",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/statistics.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": null,
+  "end_time": "2026-12-13T16:34:59.230764+00:00",
+  "elapsed_seconds": 6.166785221000282,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "group_result": {
+    "schema_version": 1,
+    "experiment_id": "p3-independent-confirmation",
+    "manifest": {
+      "marginals": [
+        {
+          "case_id": "confirm-A",
+          "input_bit": 186,
+          "output_bit": 299,
+          "datasets": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "samples": 1048576
+        },
+        {
+          "case_id": "confirm-B",
+          "input_bit": 187,
+          "output_bit": 300,
+          "datasets": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "samples": 1048576
+        }
+      ],
+      "joint": {
+        "case_id": "joint-AB",
+        "joint": true,
+        "datasets": [
+          0
+        ],
+        "samples": 1048576
+      },
+      "marginal_family": 8,
+      "marginal_null_probability": 0.5,
+      "fwer_per_family": 0.01,
+      "independence": {
+        "family": 1,
+        "test": "two-sided Fisher conditional hypergeometric",
+        "cell_order": [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        "same_base": true
+      },
+      "chunk_size": 4096,
+      "wall_seconds": 1800
+    },
+    "manifest_sha256": "3391b0fcee72194f18046e5edf25ed76c37a4211812c6e2286ae3f032642ef4c",
+    "fingerprints": {
+      "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+      "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+      "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+    },
+    "binaries": {
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker": "0c5ff65e9bdc638a4620cca268db6ffea40a7e30437ad5ca408cea4af98e5ebc",
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker": "333ae35499d1d4d85bb4762139784d47bd97b68bcc67948d22ca7686b34e702b"
+    },
+    "start_git_sha": null,
+    "start_time": "2026-12-13T16:34:53.076585+00:00",
+    "command": [
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+      "statistics",
+      "--worker",
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+      "--diff-worker",
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+      "--joint-worker",
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+      "--transition-worker",
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+      "--work",
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/statistics",
+      "--output",
+      "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/statistics.json"
+    ],
+    "seed": "0x4357504833303236",
+    "versions": {
+      "python": "3.12.16",
+      "z3-solver": "5.4.1.0",
+      "python-sat": "1.8.dev24"
+    },
+    "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+    "end_git_sha": null,
+    "end_time": "2026-12-13T16:34:59.229713+00:00",
+    "elapsed_seconds": 6.157962448000035,
+    "status": "complete",
+    "stop_reason": "finite plan completed",
+    "result_kind": "sample_observation",
+    "planned_pairs": 8388608,
+    "completed_pairs": 8388608,
+    "marginals": [
+      {
+        "cell": {
+          "case_id": "confirm-A",
+          "dataset": 0,
+          "n": 1048576,
+          "k": 13268
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 13268,
+          "rate": 0.012653350830078125,
+          "correlation": 0.9746932983398438,
+          "wilson_pointwise_99": [
+            0.012375257719609232,
+            0.012937611303077136
+          ],
+          "log_p": -655659.8026821085,
+          "bonferroni_log_p": -655657.7232405668,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      },
+      {
+        "cell": {
+          "case_id": "confirm-A",
+          "dataset": 1,
+          "n": 1048576,
+          "k": 13152
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 13152,
+          "rate": 0.012542724609375,
+          "correlation": 0.97491455078125,
+          "wilson_pointwise_99": [
+            0.01226584820215399,
+            0.012825769779098835
+          ],
+          "log_p": -656165.7370282634,
+          "bonferroni_log_p": -656163.6575867217,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      },
+      {
+        "cell": {
+          "case_id": "confirm-A",
+          "dataset": 2,
+          "n": 1048576,
+          "k": 13249
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 13249,
+          "rate": 0.012635231018066406,
+          "correlation": 0.9747295379638672,
+          "wilson_pointwise_99": [
+            0.012357336815931574,
+            0.01291929281203723
+          ],
+          "log_p": -655742.600661974,
+          "bonferroni_log_p": -655740.5212204324,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      },
+      {
+        "cell": {
+          "case_id": "confirm-A",
+          "dataset": 3,
+          "n": 1048576,
+          "k": 13394
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 13394,
+          "rate": 0.012773513793945312,
+          "correlation": 0.9744529724121094,
+          "wilson_pointwise_99": [
+            0.01249410533320917,
+            0.013059088096551562
+          ],
+          "log_p": -655111.4167966846,
+          "bonferroni_log_p": -655109.3373551429,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      },
+      {
+        "cell": {
+          "case_id": "confirm-B",
+          "dataset": 0,
+          "n": 1048576,
+          "k": 16775
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 16775,
+          "rate": 0.015997886657714844,
+          "correlation": 0.9680042266845703,
+          "wilson_pointwise_99": [
+            0.015685328447922475,
+            0.016316569905000355
+          ],
+          "log_p": -640812.8319211992,
+          "bonferroni_log_p": -640810.7524796575,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      },
+      {
+        "cell": {
+          "case_id": "confirm-B",
+          "dataset": 1,
+          "n": 1048576,
+          "k": 16994
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 16994,
+          "rate": 0.016206741333007812,
+          "correlation": 0.9675865173339844,
+          "wilson_pointwise_99": [
+            0.015892162162987868,
+            0.016527442897468977
+          ],
+          "log_p": -639912.1861414758,
+          "bonferroni_log_p": -639910.1066999341,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      },
+      {
+        "cell": {
+          "case_id": "confirm-B",
+          "dataset": 2,
+          "n": 1048576,
+          "k": 16716
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 16716,
+          "rate": 0.015941619873046875,
+          "correlation": 0.9681167602539062,
+          "wilson_pointwise_99": [
+            0.01562960848631106,
+            0.016259757009330914
+          ],
+          "log_p": -641055.9669249635,
+          "bonferroni_log_p": -641053.8874834218,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      },
+      {
+        "cell": {
+          "case_id": "confirm-B",
+          "dataset": 3,
+          "n": 1048576,
+          "k": 16376
+        },
+        "statistics": {
+          "n": 1048576,
+          "k": 16376,
+          "rate": 0.01561737060546875,
+          "correlation": 0.9687652587890625,
+          "wilson_pointwise_99": [
+            0.015308530309500584,
+            0.01593234075435343
+          ],
+          "log_p": -642461.2302715523,
+          "bonferroni_log_p": -642459.1508300107,
+          "bonferroni_family": 8,
+          "significant_fwer_001": true,
+          "null_probability": 0.5
+        }
+      }
+    ],
+    "joint": {
+      "base_states": 1048576,
+      "difference_evaluations": 2097152,
+      "cells": [
+        1021416,
+        14091,
+        10208,
+        2861
+      ],
+      "independence": {
+        "null": "A and B independent on same base",
+        "test": "two-sided Fisher exact conditional test; stable numerical recurrence",
+        "log_p": -5329.076821616011,
+        "family": 1,
+        "observed_11": 2861,
+        "expected_11_if_independent": 211.28243255615234
+      }
+    },
+    "input_chunks": 2304,
+    "input_digest_manifest_sha256": "07e448e7a4635553750c9259cba7ec47c696ca48a46019fe11bdf05c7c51d3e8",
+    "limitations": [
+      "No exact P3 probability is inferred from samples",
+      "Marginal family eight and independence family one are separate",
+      "Domains and counts fixed before execution"
+    ]
+  }
+}

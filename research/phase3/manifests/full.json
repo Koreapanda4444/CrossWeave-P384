@@ -1,0 +1,176 @@
+{
+  "wall_seconds": 14400,
+  "smoke_wall_seconds": 240,
+  "memory_bytes": 4294967296,
+  "max_workers": 2,
+  "tasks": [
+    {
+      "id": "baseline",
+      "seconds": 600,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/full_task.py",
+        "baseline",
+        "--worker",
+        "{worker}",
+        "--diff-worker",
+        "{diff_worker}",
+        "--joint-worker",
+        "{joint_worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--work",
+        "{output}/baseline",
+        "--output",
+        "{output}/baseline.json"
+      ]
+    },
+    {
+      "id": "counts",
+      "seconds": 2400,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/full_task.py",
+        "counts",
+        "--worker",
+        "{worker}",
+        "--diff-worker",
+        "{diff_worker}",
+        "--joint-worker",
+        "{joint_worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--work",
+        "{output}/counts",
+        "--output",
+        "{output}/counts.json"
+      ]
+    },
+    {
+      "id": "constraints",
+      "seconds": 3600,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/full_task.py",
+        "constraints",
+        "--worker",
+        "{worker}",
+        "--diff-worker",
+        "{diff_worker}",
+        "--joint-worker",
+        "{joint_worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--work",
+        "{output}/constraints",
+        "--output",
+        "{output}/constraints.json"
+      ]
+    },
+    {
+      "id": "statistics",
+      "seconds": 1800,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/full_task.py",
+        "statistics",
+        "--worker",
+        "{worker}",
+        "--diff-worker",
+        "{diff_worker}",
+        "--joint-worker",
+        "{joint_worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--work",
+        "{output}/statistics",
+        "--output",
+        "{output}/statistics.json"
+      ]
+    },
+    {
+      "id": "mode",
+      "seconds": 1800,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/full_task.py",
+        "mode",
+        "--worker",
+        "{worker}",
+        "--diff-worker",
+        "{diff_worker}",
+        "--joint-worker",
+        "{joint_worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--work",
+        "{output}/mode",
+        "--output",
+        "{output}/mode.json"
+      ]
+    },
+    {
+      "id": "performance",
+      "seconds": 1800,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/full_task.py",
+        "performance",
+        "--worker",
+        "{worker}",
+        "--diff-worker",
+        "{diff_worker}",
+        "--joint-worker",
+        "{joint_worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--work",
+        "{output}/performance",
+        "--output",
+        "{output}/performance.json"
+      ]
+    },
+    {
+      "id": "replay",
+      "seconds": 1200,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/full_task.py",
+        "replay",
+        "--worker",
+        "{worker}",
+        "--diff-worker",
+        "{diff_worker}",
+        "--joint-worker",
+        "{joint_worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--work",
+        "{output}/replay",
+        "--output",
+        "{output}/replay.json"
+      ]
+    }
+  ],
+  "smoke_tasks": [
+    {
+      "id": "smoke",
+      "seconds": 240,
+      "command": [
+        "{python}",
+        "{source}/research/phase3/check_suite.py",
+        "--suite",
+        "smoke",
+        "--worker",
+        "{worker}",
+        "--transition-worker",
+        "{transition_worker}",
+        "--output",
+        "{output}/smoke.json"
+      ]
+    }
+  ],
+  "performance_policy": "Replay the completed frozen step96 pilot/confirmation and decision; no new measurements or changed gate",
+  "repeated_sample_policy": "Same canonicalcase/seed/chunk rerun is reproducibility, not new independent evidence",
+  "reserved_overhead_seconds": 1200
+}

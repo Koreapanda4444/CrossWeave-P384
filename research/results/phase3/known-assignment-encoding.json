@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "experiment_id": "known-assignment-encoding-regression",
+  "manifest": {
+    "input_model": "three historical satisfying assignments fixed in the new exactBoolean model; separate from unhinted search",
+    "planned_count": 3,
+    "source_files": {
+      "d1-r2-w64.witness.json": "e25849fb58e6f592775c22b662d2ebe7ccd76024ea51872a8a1798dfeb41e0f7",
+      "d2-r2-w64.witness.json": "9f85d9047883b7d5b02c7bfd7a76452cabd5c69e95b7933f1eea7c961adaefe2",
+      "d3-r2-w64.witness.json": "7cf5b4a48533b9ed3c2c9e530a4b2d4e6d2210ef6bef329d517119de8c0d5083"
+    },
+    "method": "Exact(delta,start,count).solve(bound=64,seconds=3,fixed=original_input); witness.create C/Python all intermediate states"
+  },
+  "manifest_sha256": "9ff01e459008816f36a5d09c5a78b4a64e3bb69fcd30579b2f257d81dd757be5",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "bbc24b924bbfad7c71c7bc2be30d415da0bcdfef66b83aa2aae310a9f4f464f0"
+  },
+  "start_git_sha": "3173c81932faef638ad40a3fc63d8f6a21354c04",
+  "start_time": "2026-12-13T16:35:29.846125+00:00",
+  "command": [
+    "p3_helpers/verify_known_queries.py"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": "3173c81932faef638ad40a3fc63d8f6a21354c04",
+  "end_time": "2026-12-13T16:35:30.102358+00:00",
+  "elapsed_seconds": 0.2722333960000469,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "exact_identity",
+  "completed_count": 3,
+  "cases": [
+    {
+      "file": "d1-r2-w64.witness.json",
+      "solver_result": "sat",
+      "input_fixed": true,
+      "output_hw": 58,
+      "replay": {
+        "result_kind": "sat_witness",
+        "input_hex": "000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "input_prime_hex": "010000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "delta_hex": "010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "output_hw": 58,
+        "output_hex": "3109106931091069190a87c143669595fbd980e68bb06cda6e41b552e848d893d84c5d99da629573a0dc533d885c9462",
+        "output_prime_hex": "3509106d3509106d198a8ae34267b8977bf180f6ebd00d9c7f41b5532848da92d84c1d9dda62d173b6d4757f88f71662",
+        "intermediates": [
+          {
+            "round_boundary": 0,
+            "state": "000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "prime": "010000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "round_boundary": 1,
+            "state": "00000000000000004000000000040000000000000000000000000000000000008995389355bac211789a2dbbe09ea50f",
+            "prime": "0000000000000000c0000000000c0000000000000000000000000000000000008995389355b2c211789a2dbbe29ea50d"
+          },
+          {
+            "round_boundary": 2,
+            "state": "3109106931091069190a87c143669595fbd980e68bb06cda6e41b552e848d893d84c5d99da629573a0dc533d885c9462",
+            "prime": "3509106d3509106d198a8ae34267b8977bf180f6ebd00d9c7f41b5532848da92d84c1d9dda62d173b6d4757f88f71662"
+          }
+        ],
+        "c_python_replayed": true
+      }
+    },
+    {
+      "file": "d2-r2-w64.witness.json",
+      "solver_result": "sat",
+      "input_fixed": true,
+      "output_hw": 59,
+      "replay": {
+        "result_kind": "sat_witness",
+        "input_hex": "000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "input_prime_hex": "020000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "delta_hex": "020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "output_hw": 59,
+        "output_hex": "3109106931091069190a87c143669595fbd980e68bb06cda6e41b552e848d893d84c5d99da629573a0dc533d885c9462",
+        "output_prime_hex": "3909106139091061190a8d8541645f91fbb480d70b934c5b4c41f5506848dc91d84cdd91da621d73c0ce1eb1880e8863",
+        "intermediates": [
+          {
+            "round_boundary": 0,
+            "state": "000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "prime": "020000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "round_boundary": 1,
+            "state": "00000000000000004000000000040000000000000000000000000000000000008995389355bac211789a2dbbe09ea50f",
+            "prime": "00000000000000004001000000140000000000000000000000000000000000008995389355aac211789a2dbbe49ea50b"
+          },
+          {
+            "round_boundary": 2,
+            "state": "3109106931091069190a87c143669595fbd980e68bb06cda6e41b552e848d893d84c5d99da629573a0dc533d885c9462",
+            "prime": "3909106139091061190a8d8541645f91fbb480d70b934c5b4c41f5506848dc91d84cdd91da621d73c0ce1eb1880e8863"
+          }
+        ],
+        "c_python_replayed": true
+      }
+    },
+    {
+      "file": "d3-r2-w64.witness.json",
+      "solver_result": "sat",
+      "input_fixed": true,
+      "output_hw": 57,
+      "replay": {
+        "result_kind": "sat_witness",
+        "input_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "input_prime_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "delta_hex": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "output_hw": 57,
+        "output_hex": "3309106b3309106b19aa8350c3e68194bad086f28b80e43a665d255288485813d84c7d9bda62b7732e98401c7048d382",
+        "output_prime_hex": "2309107b2309107b19aa96d8c7e2159dbb72c7908b806435225d2556884b5817d84c7d8ada62a7727e98d814b1e4eb80",
+        "intermediates": [
+          {
+            "round_boundary": 0,
+            "state": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "prime": "040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "round_boundary": 1,
+            "state": "00000000000000000000000000000000000000000000000000000000000000008995389355bec211789a2dbbe19ea50e",
+            "prime": "000000000000000000020000002000000000000000000000000000000000000089953893559ec211789a2dbbe99ea506"
+          },
+          {
+            "round_boundary": 2,
+            "state": "3309106b3309106b19aa8350c3e68194bad086f28b80e43a665d255288485813d84c7d9bda62b7732e98401c7048d382",
+            "prime": "2309107b2309107b19aa96d8c7e2159dbb72c7908b806435225d2556884b5817d84c7d8ada62a7727e98d814b1e4eb80"
+          }
+        ],
+        "c_python_replayed": true
+      }
+    }
+  ],
+  "previous_unhinted_search_results_unchanged": true,
+  "new_search_conditions_solved": 0,
+  "limitations": [
+    "Known inputs validate the new encoding; they are not newly discovered solutions or probability evidence"
+  ]
+}

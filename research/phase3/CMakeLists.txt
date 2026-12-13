@@ -7,6 +7,9 @@ endif()
 add_executable(phase3_worker ../phase2/worker.c)
 target_include_directories(phase3_worker PRIVATE ${PROJECT_SOURCE_DIR}/src)
 target_link_libraries(phase3_worker PRIVATE crossweave cw_options)
+add_executable(phase3_aead_runner ${PROJECT_SOURCE_DIR}/tests/aead_runner.c)
+target_include_directories(phase3_aead_runner PRIVATE ${PROJECT_SOURCE_DIR}/tests)
+target_link_libraries(phase3_aead_runner PRIVATE crossweave cw_options)
 add_executable(phase3_diff_worker ../phase2/campaign_worker.c)
 target_include_directories(phase3_diff_worker PRIVATE ${PROJECT_SOURCE_DIR}/src)
 target_link_libraries(phase3_diff_worker PRIVATE crossweave cw_options)
@@ -23,7 +26,10 @@ if(NOT WIN32)
   target_compile_definitions(phase3_costs PRIVATE _POSIX_C_SOURCE=200809L)
 endif()
 add_custom_target(phase3-smoke
-  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_execution.py VERBATIM)
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_suite.py --suite smoke
+    --worker $<TARGET_FILE:phase3_worker> --transition-worker $<TARGET_FILE:phase3_transition_worker>
+    --output ${CMAKE_CURRENT_BINARY_DIR}/smoke.json
+  DEPENDS phase3_worker phase3_transition_worker phase3_aead_runner VERBATIM)
 if(BUILD_TESTING)
   add_test(NAME phase3_execution COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_execution.py)
   set_tests_properties(phase3_execution PROPERTIES LABELS phase3 TIMEOUT 30)
@@ -32,7 +38,24 @@ add_custom_target(phase3-dag-check
   COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_dag.py $<TARGET_FILE:phase3_worker>
     --output ${CMAKE_CURRENT_BINARY_DIR}/dag-validation.json
   DEPENDS phase3_worker VERBATIM)
-add_dependencies(phase3-smoke phase3-dag-check)
+add_custom_target(phase3-archive-check
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_suite.py --suite archive
+    --worker $<TARGET_FILE:phase3_worker> --transition-worker $<TARGET_FILE:phase3_transition_worker>
+    --output ${CMAKE_CURRENT_BINARY_DIR}/archive.json
+  DEPENDS phase3_worker phase3_transition_worker VERBATIM)
+add_custom_target(phase3-full
+  COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/run.py --suite full
+    --build-dir ${PROJECT_BINARY_DIR} --config $<CONFIG>
+    --manifest ${CMAKE_CURRENT_SOURCE_DIR}/manifests/full.json --output ${PROJECT_BINARY_DIR}/phase3-full
+  DEPENDS phase3_worker phase3_diff_worker phase3_joint_worker phase3_transition_worker phase3_aead_runner VERBATIM)
+if(BUILD_TESTING)
+  foreach(suite structural mode repro selection archive)
+    add_test(NAME phase3_${suite} COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/check_suite.py
+      --suite ${suite} --worker $<TARGET_FILE:phase3_worker> --transition-worker $<TARGET_FILE:phase3_transition_worker>
+      --output ${CMAKE_CURRENT_BINARY_DIR}/${suite}.json)
+    set_tests_properties(phase3_${suite} PROPERTIES LABELS phase3 TIMEOUT 240)
+  endforeach()
+endif()
 
 option(CRYPTO_BUILD_PHASE3_CANDIDATE "Build isolated fixed-round candidate and frozen scalar baseline" OFF)
 if(CRYPTO_BUILD_PHASE3_CANDIDATE)

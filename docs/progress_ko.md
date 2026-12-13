@@ -177,4 +177,5 @@ git log --reverse --format='%H %s'
 | 94 | `88e53112a0d813d10c3e3a951d708847600c93b7` | GCC/Clang 실제Release 생성코드·8전체API profile·분리micro5×5 비용 측정; 단일상수회전 후보A·9ABBA×2·99%/10%하한·코드크기2배 기준을 구현전 동결 |
 | 95 | `8a8772acdbf326b5cd16a45599b7486b158b7379` | portableC11 상수라운드 후보A 격리·생성기일치 검증; 순열13,472/AEAD400/인자799·private1176·보관witness9 통과, baseline4905B/candidate9785B 및 binary/source동결; 생산코어 유지 |
 | 96 | `2a91b02d88d1f943f64331b3b3845fffddc1ed48` | 격리후보 Release/ASan-UBSan38/38·설치·대조·witness·GCC/Clang·정리횟수·새timing2×2^20 통과; 별도9ABBA확인1.712배/99%[1.677,1.751]·9785/4905B로 사전기준 충족 |
-| 97 | 이 행을 포함한 커밋 | 사전확인기준 충족 후보A 생산반영·새core da64374·수식/API호환 보존; 반영후38/38·독립대조·witness/부분공간 재생과 새동일host OpenSSL API12조건 완료 |
+| 97 | `3173c81932faef638ad40a3fc63d8f6a21354c04` | 사전확인기준 충족 후보A 생산반영·새core da64374·수식/API호환 보존; 반영후38/38·독립대조·witness/부분공간 재생과 새동일host OpenSSL API12조건 완료 |
+| 98 | 이 행을 포함한 커밋 | 새Git없는소스 Release/ASan-UBSan43/43·실제SIGINT/별도session자식/RSS·resume식별자·archive 통과; full7/7 1361.705초·peak1,606,205,440B·80질의미해결과7메모리unknown 보존; Linux3차CI 추가 |

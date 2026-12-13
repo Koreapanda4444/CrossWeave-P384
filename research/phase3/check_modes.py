@@ -8,7 +8,8 @@ import check_ideal_mode
 
 def run(worker):
     m=dict(input_model='R/I-Q/I-PQ actual384-bit mode; finite boundary regressions; independent8-bit toy controls',planned_count=3*36,models=['R','I-Q','I-PQ'],lengths=[0,1,15,16,17,32])
-    aead=worker.parents[2]/'aead_runner'
+    aead=worker.parent/('phase3_aead_runner.exe' if worker.suffix=='.exe' else 'phase3_aead_runner')
+    if not aead.is_file():aead=worker.parents[2]/'aead_runner'
     rec=evidence.Record('correlated-ideal-model-contract',m,[worker]+([aead] if aead.is_file() else []));rows=[];c_aead=0
     raw=evidence.samples('actual-Q-controls',12,4,0,0,64)
     c=subprocess.check_output([str(worker),'12','4','0'],input=raw,timeout=10)

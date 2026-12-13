@@ -1,0 +1,1214 @@
+{
+  "schema_version": 1,
+  "experiment_id": "integrated-baseline",
+  "manifest": {
+    "input_model": "integrated finite campaign group",
+    "group": "baseline",
+    "performance_policy": "archive replay of completed step96; no repeated measurement used to change frozen decision"
+  },
+  "manifest_sha256": "caeb0b50c923e9f066cd64c7d93e94d07d5001a74c09e1ba93fdec3dc837db63",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker": "bbc24b924bbfad7c71c7bc2be30d415da0bcdfef66b83aa2aae310a9f4f464f0",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker": "0c5ff65e9bdc638a4620cca268db6ffea40a7e30437ad5ca408cea4af98e5ebc",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker": "333ae35499d1d4d85bb4762139784d47bd97b68bcc67948d22ca7686b34e702b",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker": "1b347c8743f05281f40f1a030312af40456033429f24c0f46cfa5d2ab87d0e24"
+  },
+  "start_git_sha": null,
+  "start_time": "2026-12-13T16:12:25.961645+00:00",
+  "command": [
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+    "baseline",
+    "--worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+    "--diff-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+    "--joint-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+    "--transition-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+    "--work",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline",
+    "--output",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": null,
+  "end_time": "2026-12-13T16:12:35.190219+00:00",
+  "elapsed_seconds": 9.233719490000112,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "group_result": {
+    "execution": {
+      "resume": true,
+      "mismatch_rejected": true,
+      "budget_zero": true,
+      "child_timeout": true,
+      "canonical_domains": true
+    },
+    "dag": {
+      "schema_version": 1,
+      "experiment_id": "shared-dag-validation",
+      "manifest": {
+        "planned_count": 350,
+        "states": 70,
+        "intervals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            12,
+            4
+          ]
+        ],
+        "input_model": "384-bit deterministic full states plus six lane MSB boundaries"
+      },
+      "manifest_sha256": "8bb8d9a2d9fbff1e2b7fc97ce2143fd0ed8a44ce924ce51fd5f3a59ae3ee0b23",
+      "fingerprints": {
+        "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+        "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+        "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+      },
+      "binaries": {
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker": "bbc24b924bbfad7c71c7bc2be30d415da0bcdfef66b83aa2aae310a9f4f464f0"
+      },
+      "start_git_sha": null,
+      "start_time": "2026-12-13T16:12:26.279276+00:00",
+      "command": [
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+        "baseline",
+        "--worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+        "--diff-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+        "--joint-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+        "--transition-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+        "--work",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline",
+        "--output",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline.json"
+      ],
+      "seed": "0x4357504833303236",
+      "versions": {
+        "python": "3.12.16",
+        "z3-solver": "5.4.1.0",
+        "python-sat": "1.8.dev24"
+      },
+      "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+      "end_git_sha": null,
+      "end_time": "2026-12-13T16:12:27.227325+00:00",
+      "elapsed_seconds": 0.9532047640004748,
+      "status": "complete",
+      "stop_reason": "finite plan completed",
+      "result_kind": "sample_observation",
+      "completed_count": 350,
+      "model_sizes": [
+        {
+          "start": 0,
+          "count": 0,
+          "nodes": 386
+        },
+        {
+          "start": 0,
+          "count": 1,
+          "nodes": 3503
+        },
+        {
+          "start": 0,
+          "count": 2,
+          "nodes": 6623
+        },
+        {
+          "start": 0,
+          "count": 3,
+          "nodes": 9740
+        },
+        {
+          "start": 12,
+          "count": 4,
+          "nodes": 12883
+        }
+      ],
+      "negative_controls": [
+        "parallel lane update rejected",
+        "RC removal rejected"
+      ],
+      "limitations": [
+        "Finite four-way comparison; reachability is not exact logical dependence"
+      ]
+    },
+    "counting": {
+      "schema_version": 1,
+      "experiment_id": "projected-count-validation",
+      "manifest": {
+        "planned_count": 4104,
+        "free_bit_cap": 12,
+        "input_model": "reduced-width arithmetic and original P2 carry window"
+      },
+      "manifest_sha256": "ce452107d8268ecb92ddbf7d305f58e8a97d85e69b49471ecc8b931faa9401f0",
+      "fingerprints": {
+        "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+        "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+        "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+      },
+      "binaries": {},
+      "start_git_sha": null,
+      "start_time": "2026-12-13T16:12:27.231870+00:00",
+      "command": [
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+        "baseline",
+        "--worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+        "--diff-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+        "--joint-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+        "--transition-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+        "--work",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline",
+        "--output",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline.json"
+      ],
+      "seed": "0x4357504833303236",
+      "versions": {
+        "python": "3.12.16",
+        "z3-solver": "5.4.1.0",
+        "python-sat": "1.8.dev24"
+      },
+      "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+      "end_git_sha": null,
+      "end_time": "2026-12-13T16:12:27.274150+00:00",
+      "elapsed_seconds": 0.0466979969996828,
+      "status": "complete",
+      "stop_reason": "finite plan completed",
+      "result_kind": "exact_count",
+      "completed_count": 4104,
+      "free_assignment_checks": 32768,
+      "cnf_count": {
+        "result_kind": "exact_count",
+        "projected_models": 64,
+        "support_bits": 7,
+        "free_original_bits": 5,
+        "full_numerator": 2048,
+        "denominator": 4096,
+        "auxiliary_variables": 25,
+        "complete": true
+      },
+      "elimination_count": {
+        "result_kind": "exact_count",
+        "numerator": 2048,
+        "denominator": 4096,
+        "probability": "1/2",
+        "elimination_order": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7,
+          8
+        ],
+        "max_intermediate_width": 7,
+        "max_factor_entries": 128,
+        "free_original_bits": 5
+      },
+      "p2_controls": [
+        {
+          "initial": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 68
+        },
+        {
+          "initial": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 68
+        },
+        {
+          "initial": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 54
+        },
+        {
+          "initial": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 54
+        },
+        {
+          "initial": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 54
+        },
+        {
+          "initial": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 54
+        },
+        {
+          "initial": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 68
+        },
+        {
+          "initial": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "numerator": 39289489618433790105878528,
+          "denominator": 79228162514264337593543950336,
+          "max_factor_states": 68
+        }
+      ],
+      "backend": {
+        "python-sat": "1.8.dev24",
+        "solver": "MiniSat 2.2",
+        "licenses": "PySAT MIT, MiniSat MIT",
+        "documentation": "https://pysathq.github.io/docs/html/api/solvers.html"
+      },
+      "limitations": [
+        "This step validates new adapters; P2 is an existing positive control, not a new result",
+        "No independent UNSAT proof checker is used"
+      ]
+    },
+    "local": {
+      "schema_version": 1,
+      "experiment_id": "exact-local-xor-relations",
+      "manifest": {
+        "planned_count": 12384,
+        "input_model": "shared local a,b; reduced width6 exhaustive, normative width64 MSB relations"
+      },
+      "manifest_sha256": "c0a79511cd631e80d6b5d15cbcffb594a632daf226831cd26b851bbc5c9cfac8",
+      "fingerprints": {
+        "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+        "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+        "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+      },
+      "binaries": {},
+      "start_git_sha": null,
+      "start_time": "2026-12-13T16:12:27.278002+00:00",
+      "command": [
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+        "baseline",
+        "--worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+        "--diff-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+        "--joint-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+        "--transition-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+        "--work",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline",
+        "--output",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline.json"
+      ],
+      "seed": "0x4357504833303236",
+      "versions": {
+        "python": "3.12.16",
+        "z3-solver": "5.4.1.0",
+        "python-sat": "1.8.dev24"
+      },
+      "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+      "end_git_sha": null,
+      "end_time": "2026-12-13T16:12:31.778937+00:00",
+      "elapsed_seconds": 4.504784397000549,
+      "status": "complete",
+      "stop_reason": "finite plan completed",
+      "result_kind": "exact_identity",
+      "completed_count": 12384,
+      "exhaustive_local_pairs": 12288,
+      "normative_msb_unsat": [
+        {
+          "round": 0,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 0,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 0,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 0,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 0,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 0,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 1,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 1,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 1,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 1,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 1,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 1,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 2,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 2,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 2,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 2,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 2,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 2,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 3,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 3,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 3,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 3,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 3,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 3,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 4,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 4,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 4,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 4,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 4,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 4,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 5,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 5,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 5,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 5,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 5,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 5,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 6,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 6,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 6,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 6,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 6,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 6,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 7,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 7,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 7,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 7,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 7,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 7,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 8,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 8,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 8,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 8,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 8,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 8,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 9,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 9,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 9,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 9,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 9,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 9,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 10,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 10,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 10,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 10,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 10,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 10,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 11,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 11,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 11,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 11,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 11,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 11,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 12,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 12,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 12,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 12,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 12,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 12,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 13,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 13,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 13,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 13,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 13,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 13,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 14,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 14,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 14,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 14,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 14,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 14,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 15,
+          "lane": 0,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 15,
+          "lane": 1,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 15,
+          "lane": 2,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 15,
+          "lane": 3,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 15,
+          "lane": 4,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        },
+        {
+          "round": 15,
+          "lane": 5,
+          "verdict": "unsat",
+          "independent_proof_checked": false
+        }
+      ],
+      "dependence_negative_control": {
+        "B": 1024,
+        "C": 256,
+        "BC": 256,
+        "denominator": 4096
+      },
+      "p2_regression": "279168614401/562949953421312",
+      "limitations": [
+        "Local uniformity is not assumed under trail conditioning",
+        "Single-solver UNSAT, no independent proof certificate"
+      ]
+    },
+    "constraints": {
+      "schema_version": 1,
+      "experiment_id": "incremental-boolean-contract",
+      "manifest": {
+        "planned_count": 8,
+        "input_model": "exact paired 384-bit states; P0/P1 known witnesses"
+      },
+      "manifest_sha256": "3514868b149ef9a0fde9117dc1b3c084d78d160d22e9b8b2c2e7ad9d16ebbcd7",
+      "fingerprints": {
+        "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+        "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+        "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+      },
+      "binaries": {
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker": "bbc24b924bbfad7c71c7bc2be30d415da0bcdfef66b83aa2aae310a9f4f464f0"
+      },
+      "start_git_sha": null,
+      "start_time": "2026-12-13T16:12:31.785985+00:00",
+      "command": [
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+        "baseline",
+        "--worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+        "--diff-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+        "--joint-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+        "--transition-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+        "--work",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline",
+        "--output",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline.json"
+      ],
+      "seed": "0x4357504833303236",
+      "versions": {
+        "python": "3.12.16",
+        "z3-solver": "5.4.1.0",
+        "python-sat": "1.8.dev24"
+      },
+      "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+      "end_git_sha": null,
+      "end_time": "2026-12-13T16:12:32.195780+00:00",
+      "elapsed_seconds": 0.4161909390004439,
+      "status": "complete",
+      "stop_reason": "finite plan completed",
+      "result_kind": "exact_identity",
+      "completed_count": 8,
+      "queries": [
+        {
+          "bound": 0,
+          "verdict": "unsat"
+        },
+        {
+          "bound": 1,
+          "verdict": "sat"
+        },
+        {
+          "bound": 0,
+          "verdict": "unsat"
+        },
+        {
+          "bound": 64,
+          "verdict": "sat"
+        },
+        {
+          "bound": 17,
+          "verdict": "sat",
+          "fixed_input": true
+        },
+        {
+          "bound": 16,
+          "verdict": "unsat",
+          "fixed_input": true
+        },
+        {
+          "bound": 18,
+          "verdict": "sat",
+          "fixed_input": true
+        },
+        {
+          "bound": 16,
+          "verdict": "unsat",
+          "fixed_input": true
+        }
+      ],
+      "model_size": {
+        "variables": 10870,
+        "clauses": 99149
+      },
+      "limitations": [
+        "Known SAT/UNSAT controls validate encoding and assumptions, not longer-round security",
+        "No independent UNSAT proof checker"
+      ]
+    },
+    "decomposition": {
+      "schema_version": 1,
+      "experiment_id": "forward-inverse-state-joins",
+      "manifest": {
+        "planned_count": 32,
+        "interval_splits": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            0,
+            12,
+            6
+          ],
+          [
+            0,
+            16,
+            8
+          ]
+        ],
+        "input_model": "exact original state pairs, connected through actual inverse interval"
+      },
+      "manifest_sha256": "bdbb8e1d1ab545f588ed5700f86962526a239c92f6074023a06d645c5a1184a1",
+      "fingerprints": {
+        "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+        "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+        "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+      },
+      "binaries": {
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker": "bbc24b924bbfad7c71c7bc2be30d415da0bcdfef66b83aa2aae310a9f4f464f0"
+      },
+      "start_git_sha": null,
+      "start_time": "2026-12-13T16:12:32.203828+00:00",
+      "command": [
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+        "baseline",
+        "--worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+        "--diff-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+        "--joint-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+        "--transition-worker",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+        "--work",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline",
+        "--output",
+        "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/baseline.json"
+      ],
+      "seed": "0x4357504833303236",
+      "versions": {
+        "python": "3.12.16",
+        "z3-solver": "5.4.1.0",
+        "python-sat": "1.8.dev24"
+      },
+      "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+      "end_git_sha": null,
+      "end_time": "2026-12-13T16:12:34.921866+00:00",
+      "elapsed_seconds": 2.7227617329999703,
+      "status": "complete",
+      "stop_reason": "finite plan completed",
+      "result_kind": "exact_identity",
+      "completed_count": 32,
+      "models": [
+        {
+          "start": 0,
+          "count": 3,
+          "split": 1,
+          "variables": 37376,
+          "clauses": 124966,
+          "replayed_pairs": 8
+        },
+        {
+          "start": 2,
+          "count": 4,
+          "split": 2,
+          "variables": 49925,
+          "clauses": 167864,
+          "replayed_pairs": 8
+        },
+        {
+          "start": 0,
+          "count": 12,
+          "split": 6,
+          "variables": 169210,
+          "clauses": 583618,
+          "replayed_pairs": 8
+        },
+        {
+          "start": 0,
+          "count": 16,
+          "split": 8,
+          "variables": 227479,
+          "clauses": 784574,
+          "replayed_pairs": 8
+        }
+      ],
+      "negative_controls": [
+        "same middle XOR with unequal original states rejected",
+        "reset round index and RC rejected"
+      ],
+      "equivalence": "For any endpoints, P_back inverse(Y)=P_front(X) iff Y=P_back(P_front(X)), applied separately to both states.",
+      "limitations": [
+        "No independent-round relaxation is used for proof",
+        "Finite controls accompany algebraic equivalence; no global probability claim"
+      ]
+    },
+    "repro": {
+      "status": "complete",
+      "real_sigint_resume": true,
+      "descendants_stopped": true,
+      "reserved_budget_charged": true,
+      "observed_child_rss_limit": {
+        "status": "memory_limit",
+        "stop_reason": "observed process-tree RSS limit",
+        "exit_code": -9,
+        "elapsed_seconds": 0.05340209699988918,
+        "peak_rss_bytes": 99348480,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "-c",
+          "import subprocess,sys,time;p=subprocess.Popen([sys.executable,\"-c\",\"x=bytearray(80*1024**2);import time;time.sleep(10)\"]);p.wait()"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "changed_binary_rejected": true,
+      "limitations": [
+        "RSS monitoring samples process tree; it is not a cgroup hard memory ceiling"
+      ]
+    }
+  }
+}

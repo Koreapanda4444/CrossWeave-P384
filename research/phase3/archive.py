@@ -11,7 +11,8 @@ import witness
 
 
 def performance_replay(root):
-    import performance
+    import local_import
+    performance=local_import.module('performance')
     pilot=json.loads((root/'performance-pilot.json').read_text());confirm=json.loads((root/'performance-confirmation.json').read_text())
     validation=json.loads((root/'performance-validation.json').read_text());decision=json.loads((root/'performance-decision.json').read_text())
     assert validation['all_required_checks_passed']
@@ -19,6 +20,9 @@ def performance_replay(root):
         plan=data['manifest'];conditions,geo=performance.intervals(data['blocks'],plan)
         assert len(data['raw_invocations'])==144 and len(data['blocks'])==9
         assert all(row['measurement']['checksum']>0 and row['measurement']['failure_output_unchanged'] for row in data['raw_invocations'])
+        assert len({r['test_key_hex'] for r in data['raw_invocations']})==144
+        for row in data['raw_invocations']:
+            assert row['test_key_hex']==evidence.samples(row['input_case_id'],0,0,0,0,1)[:16].hex()
         for actual,expected in zip(geo['interval'],data['geometric_ratio']['interval']):assert abs(actual-expected)<1e-10
         for actual,expected in zip(conditions,data['conditions']):
             assert actual['condition']==expected['condition']
@@ -87,9 +91,17 @@ def run(worker,root,transition_worker=None):
         elif isinstance(obj,list):
             for value in obj:check_manifest(value)
     for path in root.glob('*.json'):check_manifest(json.loads(path.read_text()))
+    framing=None
+    if transition_worker:
+        import check_framing
+        original=json.loads((root/'framing-lemmas.json').read_text())['free_state_counterexample']
+        a=bytes.fromhex(original['first_prestate']);b=bytes.fromhex(original['second_prestate']);cipher=bytes.fromhex(original['first_cipher'])
+        x=subprocess.check_output([str(transition_worker),'16','1'],input=a+cipher,timeout=5)
+        y=subprocess.check_output([str(transition_worker),'0','0'],input=b+bytes(16),timeout=5)
+        assert x==y==bytes.fromhex(original['identical_poststate']);framing=True
     return dict(status='complete',result_kind='exact_identity',legacy_witnesses=9,p3_fixed_support_points=points,
                 new_trajectory_witnesses=replayed,negative_control_rejected=True,positive_fixture_preserved=True,
-                statistical_counts_and_fisher_recomputed=True,manifest_records_verified=record_hashes,
+                statistical_counts_and_fisher_recomputed=True,manifest_records_verified=record_hashes,actual_free_state_transition_replayed=framing,
                 limitations=['Historical source identities stay historical; current binary replays semantic witnesses','Archived subspace certificates require the original P3 expression representation'])
 
 

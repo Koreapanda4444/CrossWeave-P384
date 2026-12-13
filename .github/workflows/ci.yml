@@ -132,4 +132,38 @@ jobs:
         with:
           name: bounded-phase2-research
           path: build-phase2/phase2-full
+
+  phase3:
+    name: Exact third-phase regressions
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install optional structural dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y libssl-dev
+          python -m pip install -r research/phase3/requirements.txt
+      - name: Configure research with the adopted production core
+        run: cmake -S . -B build-phase3 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON -DCRYPTO_BUILD_PHASE3_RESEARCH=ON -DCRYPTO_BUILD_PHASE3_CANDIDATE=OFF
+      - name: Build and deterministic regressions
+        run: |
+          cmake --build build-phase3 --parallel 2
+          ctest --test-dir build-phase3 --output-on-failure
+      - name: Verify archived full component hashes
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib
+          root = pathlib.Path('research/results/phase3').resolve()
+          index = json.loads((root / 'full-component-index.json').read_text())
+          for name, expected in index['files'].items():
+              path = (root / name).resolve()
+              assert path.is_relative_to(root)
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, name
+          print('Verified', len(index['files']), 'archived full components')
+          PY
           retention-days: 14

@@ -1,6 +1,7 @@
 """Evaluate the frozen candidate precondition before any longer-round sampling."""
 import json
-import selection
+import local_import
+selection=local_import.module('selection')
 import evidence
 
 

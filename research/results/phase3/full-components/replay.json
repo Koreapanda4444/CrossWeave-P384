@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "experiment_id": "integrated-replay",
+  "manifest": {
+    "input_model": "integrated finite campaign group",
+    "group": "replay",
+    "performance_policy": "archive replay of completed step96; no repeated measurement used to change frozen decision"
+  },
+  "manifest_sha256": "4a15cf92e45381f8211814c60d1a7bc83c4d9851e04cd1cc2e6c7343c85ca700",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker": "bbc24b924bbfad7c71c7bc2be30d415da0bcdfef66b83aa2aae310a9f4f464f0",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker": "0c5ff65e9bdc638a4620cca268db6ffea40a7e30437ad5ca408cea4af98e5ebc",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker": "333ae35499d1d4d85bb4762139784d47bd97b68bcc67948d22ca7686b34e702b",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker": "1b347c8743f05281f40f1a030312af40456033429f24c0f46cfa5d2ab87d0e24"
+  },
+  "start_git_sha": null,
+  "start_time": "2026-12-13T16:35:00.926777+00:00",
+  "command": [
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/research/phase3/full_task.py",
+    "replay",
+    "--worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_worker",
+    "--diff-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_diff_worker",
+    "--joint-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_joint_worker",
+    "--transition-worker",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/research/phase3/phase3_transition_worker",
+    "--work",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/replay",
+    "--output",
+    "/workspace/scratch/adcc48dc4c60/p3-fresh-source/build-release/phase3-full/replay.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": null,
+  "end_time": "2026-12-13T16:35:07.555863+00:00",
+  "elapsed_seconds": 6.634394043000611,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "group_result": {
+    "status": "complete",
+    "result_kind": "exact_identity",
+    "legacy_witnesses": 9,
+    "p3_fixed_support_points": 192,
+    "new_trajectory_witnesses": 8,
+    "negative_control_rejected": true,
+    "positive_fixture_preserved": true,
+    "statistical_counts_and_fisher_recomputed": true,
+    "manifest_records_verified": 130,
+    "actual_free_state_transition_replayed": true,
+    "limitations": [
+      "Historical source identities stay historical; current binary replays semantic witnesses",
+      "Archived subspace certificates require the original P3 expression representation"
+    ]
+  }
+}

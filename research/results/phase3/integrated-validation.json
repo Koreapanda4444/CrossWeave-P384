@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "experiment_id": "integrated-evidence-validation",
+  "manifest": {
+    "input_model": "frozenGitlesssource, full and deterministic evidence checks",
+    "planned_groups": 7
+  },
+  "manifest_sha256": "657750e34f773e77822f31bf913cde8200b48c794427111018d07455871a02c8",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "3173c81932faef638ad40a3fc63d8f6a21354c04",
+  "start_time": "2026-12-13T16:36:44.829303+00:00",
+  "command": [
+    "p3_helpers/finalize98.py"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": "3173c81932faef638ad40a3fc63d8f6a21354c04",
+  "end_time": "2026-12-13T16:36:44.832581+00:00",
+  "elapsed_seconds": 0.007873200999711116,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "completed_groups": 7,
+  "release_ctest": "43/43",
+  "asan_ubsan_ctest": "43/43",
+  "local_lsan": "not validated: ptrace probe failed; localdetect_leaks0",
+  "fresh_source_git_sha": null,
+  "frozen_tree": "a3603143cae4309c86d20ccd37eb02128b913bd6",
+  "run_core_fingerprint": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+  "run_tool_fingerprint": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+  "elapsed_full_seconds": 1361.7050724740002,
+  "observed_tree_peak_rss_bytes": 1606205440,
+  "full_solver_outcomes": {
+    "comparison": {
+      "timeout": 41,
+      "unknown": 7
+    },
+    "longer": {
+      "timeout": 32
+    }
+  },
+  "statistical_reproduction_matches": true,
+  "scoped_exhaustion_matches": true,
+  "p3_integer_intervals_match": true,
+  "known_fixed_assignments_new_encoding": "3SAT; not new unhinted search solutions",
+  "full_index_sha256": "0b2f93c4c66b89007de6ed076d5f9b2ab47bf261defcd94323442cebc78cd683",
+  "logs_sha256": {
+    "fresh-release.log": "d9f8d789054f688f0c5e504e92460ded1941486267cd985be53b9b268eafd131",
+    "fresh-sanitize.log": "cbaded3f718488028fece655591f3531e75634d8c769c81b89b1a3e25547534f",
+    "fresh-full.log": "34ed4604a889f7c84fde297ac02c91143e610c91b4a384a9024445bd18521950"
+  },
+  "integration_fixes": [
+    {
+      "issue": "phase2/phase3 Python module-name collision: AttributeError performance.intervals",
+      "resolution": "local modules loaded under unique names; archive and full same-process smoke then fresh43/43 rechecked",
+      "initial_failed_log_sha256": "2e60d43b8367b3a88edfa8f7c6d629a595397c1ce3e64362d19b08dc8e296fc9"
+    }
+  ],
+  "limitations": [
+    "Research questions remain unresolved despite completed finite dispatch",
+    "Same canonical samples are reproduced, not new independent datasets",
+    "7out-of-memory unknowns remain explicit",
+    "Per-record unmeasured memory is distinguished from external group RSS"
+  ],
+  "environment": {
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "python": "3.12.16"
+  }
+}

@@ -26,6 +26,36 @@ def tree_rss(root):
     return sum(info.get(p,(0,0))[1] for p in live)
 
 
+def stop_tree(process):
+    if os.name == 'nt':
+        process.kill();return
+    if pathlib.Path('/proc').exists():
+        known=set()
+        # Freeze ancestors before killing, including descendants in other sessions.
+        for _ in range(4):
+            parents={}
+            for path in pathlib.Path('/proc').glob('[0-9]*/status'):
+                try:
+                    parent=next(line for line in path.read_text().splitlines() if line.startswith('PPid:'))
+                    parents[int(path.parent.name)]=int(parent.split()[1])
+                except (OSError,StopIteration,ValueError):continue
+            live={process.pid}
+            while True:
+                more={pid for pid,parent in parents.items() if parent in live}
+                if more<=live:break
+                live|=more
+            for pid in live:
+                try:os.kill(pid,signal.SIGSTOP)
+                except ProcessLookupError:pass
+            stable=live<=known;known|=live
+            if stable:break
+        for pid in sorted(known,reverse=True):
+            try:os.kill(pid,signal.SIGKILL)
+            except ProcessLookupError:pass
+    try:os.killpg(process.pid,signal.SIGKILL)
+    except ProcessLookupError:pass
+
+
 def bounded(command, seconds, memory_bytes, log, *, env=None):
     begun = time.monotonic(); peak = 0; reason = None
     if seconds <= 0:
@@ -41,15 +71,13 @@ def bounded(command, seconds, memory_bytes, log, *, env=None):
                 if time.monotonic()-begun >= seconds: reason='wall clock deadline'
                 if rss is not None and rss > memory_bytes: reason='observed process-tree RSS limit'
                 if reason:
-                    if os.name != 'nt': os.killpg(p.pid, signal.SIGKILL)
-                    else: p.kill()
+                    stop_tree(p)
                     break
                 time.sleep(.05)
             code = p.wait()
         except BaseException:
             if p.poll() is None:
-                if os.name != 'nt': os.killpg(p.pid, signal.SIGKILL)
-                else: p.kill()
+                stop_tree(p)
                 p.wait()
             raise
     return dict(status=('timeout' if reason=='wall clock deadline' else 'memory_limit') if reason else ('complete' if code==0 else 'environment_error'),
