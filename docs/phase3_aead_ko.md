@@ -23,3 +23,17 @@ R은 원래 고정 P12/P16이고, Q는 실제 r12..15다. I-Q는 균등 랜덤 3
 공개된 R은 누구나 소스로 직접 계산할 수 있다. 무제한 공개 oracle을 랜덤 순열 oracle로 바꾸는 것을 일반적인 현실 PRP 가정이라고 하지 않는다. 이상화 결과를 R의 보안 비트로 변환하는 환원도 가정하지 않는다. nonce 유일성은 게임의 사용 조건이며 생산 API에 전역 기억장치나 새 nonce 추적 기능을 추가하지 않는다.
 
 게임의 동결 원본은 `research/phase3/manifests/aead-games.json`이다. 실제 모델 검증, 전이 보조정리, 증명 시도와 운영 한도 판정은 각 대응 증거에 별도로 기록한다.
+
+## 프레이밍과 상태 전이의 보조정리
+
+외부 transcript를 (phase, block index, consumed length, payload)로 정규 직렬화하면 원래 데이터와 길이를 복원할 수 있다. 작은 독립 모형에서 AD/message 길이0..4의 모든 961개 직렬화가 구별됐다. 이 외부 표기의 injectivity를 실제 숨은 상태의 비충돌이라고 사용하지 않는다.
+
+메시지 전이는 `P12(O_l(S,C) XOR pad_l XOR D)`다. `O_l`은 rate의 앞 l바이트만 C로 대입하고 나머지 상태를 남긴다. full이면 l=16이고 padding이 없으며 D=0x21, tail이면 l<16이고 byte l에0x80, D=0x22다. D는 byte47에만 XOR한다. P12가 전단사이므로 두 전이가 합류할 필요충분조건은 (1) 대입/패딩 뒤의 rate16바이트가 모두 같고, (2) 원래 capacity32바이트에 각각 도메인을 XOR한 값이 같은 것이다. l이 다르면 남은 rate 바이트와 다른 위치의 padding을 모두 포함해야 한다. AD 전이는 state XOR framed-absorption 입력의 동등성으로 같은 방식으로 정리된다.
+
+실제 384bit 자유 pre-state 64개×길이{0,1,15,16}의 256건에서 생산 C와 독립 Python을 대조했다. 별도 6bit 좌표 모델의147,456조건은 bit별 필요충분조건과 일치했다. 독립적으로 작성한 표현의 교차 검증이며 외부 전문가 검토나 기계 검증된 전체 게임 정리라고 부르지 않는다.
+
+서로 다른 길이의 한 단계가 합류하는 자유 상태 반례도 있다. A의 pre-state는 모두0, ciphertext full16바이트도0이다. B의 pre-state는 byte0=0x80, byte47=0x03이고 나머지는0, message tail 길이는0이다. A에는 full 도메인0x21, B에는 tail padding0x80과 도메인0x22가 적용돼 둘 다 `00…00 || 21`이라는 같은 P12 입력이 된다. 실제 `cw_message_block`과 Python이 같은 post-state를 반환했다. 이 반례는 서로 다른 freely chosen pre-state의 single transition이다. 숨은 K의 oracle 이력에서 도달 가능함을 보이지 않았고, 완성된 두 메시지 경로나 위조를 구성하지 않았다. A의 full 뒤에는 여전히 실제 빈 tail이 남는다는 점도 유지한다.
+
+고정 K에서 서로 다른 N의 초기화 전체 상태는 서로 다르다. 입력N||K||IV가 다르고 P16과 고정 key-XOR가 모두 전단사이기 때문이다. 최종화도 고정K에서 전체 상태로 보면 전단사지만 rate의128bit tag만 꺼내므로 tag 함수는 injective가 아니다. 이러한 정리는 초기화·최종화 입력이 공격자 이력 아래 균등하다는 주장이 아니다.
+
+`framing-lemmas.json`에 실제 반례, C/Python 출력, 유한 범위와 도달성 미해결을 보존했다. 프레이밍·도메인을 독립 랜덤 oracle의 입력 label로 치환하는 증명은 이 결과에서 따라오지 않는다.

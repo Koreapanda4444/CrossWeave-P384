@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "experiment_id": "framing-transition-lemmas",
+  "manifest": {
+    "input_model": "arbitrary original384-bit pre-states and ciphertext fragments, not hidden-key reachable histories",
+    "planned_count": 256,
+    "lengths": [
+      0,
+      1,
+      15,
+      16
+    ],
+    "states": 64
+  },
+  "manifest_sha256": "de2c253a30b51a137b11e58f8fee3483efc29bc5530993d9011f254b33d8b64a",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "8fbf64dd49b21a994f1f24b9febed506d96d97fa6c3fbf9d3d4a97f7e7239e6a",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_transition_worker": "ae06e2e445e71c158d6bb7b6e1a11d7bd378331e0a76343797659e0a6ae079fb"
+  },
+  "start_git_sha": "9e6e450fcaa6346cd2c069e65d0800c4ab0532cf",
+  "start_time": "2026-12-13T15:33:20.560346+00:00",
+  "command": [
+    "research/phase3/check_framing.py",
+    "build-p3/research/phase3/phase3_transition_worker",
+    "--output",
+    "research/results/phase3/framing-lemmas.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "9e6e450fcaa6346cd2c069e65d0800c4ab0532cf",
+  "end_time": "2026-12-13T15:33:20.994810+00:00",
+  "elapsed_seconds": 0.43929808700022477,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "exact_identity",
+  "completed_count": 256,
+  "actual_width_cases": 256,
+  "independent_small_model": {
+    "exhaustive_transition_pairs": 147456,
+    "injective_external_frames": 961,
+    "transition_scope": "6-bit states, rate2, three message variants and four ciphertext pairs, arbitrary pre-states",
+    "framing_scope": "AD/message lengths0..4 and every bit string, explicit labels/indices/consumed lengths; not hidden state path injectivity",
+    "limitations": [
+      "Finite independent controls accompany algebraic full-width lemma",
+      "External frame injectivity does not imply distinct primitive inputs or reachable histories"
+    ]
+  },
+  "free_state_counterexample": {
+    "first_prestate": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "first_length": 16,
+    "first_full": true,
+    "first_cipher": "00000000000000000000000000000000",
+    "second_prestate": "800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003",
+    "second_length": 0,
+    "second_full": false,
+    "second_cipher": "",
+    "identical_primitive_input": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000021",
+    "identical_poststate": "89369f1b7ff7fa453fcf2bc633369530a8cb226016158354e2cfcc90beacf6b5db81423eb85d8a7aa1bd5b0ffb91ae76",
+    "scope": "single message-full vs message-tail transition, freely chosen pre-states",
+    "hidden_key_history_reachability": "not established",
+    "complete_aead_transcript_collision": false,
+    "forgery_claim": false
+  },
+  "algebraic_lemmas": [
+    "For fixed K, initialization maps distinct N to distinct full states by bijection and fixed XOR",
+    "AD maps merge iff their original state XOR framed absorption inputs are equal",
+    "Message maps sharing P12 merge iff overwritten/padded rate coordinates and domain-adjusted surviving capacity coordinates are equal, including unequal lengths",
+    "For fixed K, full final-state transition is injective; tag truncation is not"
+  ],
+  "limitations": [
+    "Canonical external framing does not imply hidden primitive-input path injectivity",
+    "No hidden capacity reachability or whole-AEAD forgery follows from free-state coalescence"
+  ]
+}

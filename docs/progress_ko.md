@@ -168,4 +168,5 @@ git log --reverse --format='%H %s'
 | 85 | `dc3533800c7e0fa24b0cc25d465b00e18ddbb654` | 동결후보0에 따라 추가장기통계 not_run·계획/완료0·family없음 명시; 선정순서/라운드별상한/개별SAT·미검증근거거부 회귀 통과 |
 | 86 | `b2069d56a145068ac3522a9f9595a8cdc100a169` | 새CNF 메모리/생성성공 개선과 해결0개를 구분; 80질의·부분공간32,768쌍·매우약한범위경계·후보0/not_run 및 P12/P16 전역보장 미확보 보고 |
 | 87 | `455d070c739cd0501babad1a819c4e85966f51d6` | R/I-Q/I-PQ의 공유table·합성역순서·LR/INT·nonce/반복검증/재생제외·다중사용자 규칙과 qE/qV/qP/qQ/sigma/u 동결; 공개고정순열의 이상화환원 한계 명시 |
-| 88 | 이 행을 포함한 커밋 | 384bit 단일P sparse lazy table·실제Q/독립Q·합성역순서와 실제AEAD전이 모델;108경계조건·R C/Python36건·Q64건·toy512건·LR/nonce/재생제외 통과 |
+| 88 | `9e6e450fcaa6346cd2c069e65d0800c4ab0532cf` | 384bit 단일P sparse lazy table·실제Q/독립Q·합성역순서와 실제AEAD전이 모델;108경계조건·R C/Python36건·Q64건·toy512건·LR/nonce/재생제외 통과 |
+| 89 | 이 행을 포함한 커밋 | 프레이밍961개·독립전이147,456조건·실제384bit256건 검증, 길이다른 단일전이의 자유상태 합류반례 C/Python 보존; 숨은K 도달·완성경로·위조와 구분 |
