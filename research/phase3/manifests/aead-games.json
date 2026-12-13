@@ -1,0 +1,32 @@
+{
+  "models": {
+    "R": "Original fixed P12 and P16; Q=actual rounds12..15, P16=Q(P12)",
+    "I-Q": "One uniform random permutation P of384 bits; Q is the actual public fixed bijection, P12=P and P16=Q(P)",
+    "I-PQ": "Independent uniform P and Q tables; P16=Q(P), not an independent P16 table"
+  },
+  "inverse": "P16_inverse(y)=P_inverse(Q_inverse(y))",
+  "key_bits": 128,
+  "nonce_bits": 128,
+  "tag_bits": 128,
+  "rate_bits": 128,
+  "capacity_bits": 256,
+  "privacy_advantage": "abs(Pr[A returns1 | b=1]-Pr[A returns1 | b=0])",
+  "encryption_nonce_policy": "unique for each user; single-user key fixed; multi-user key collision remains an explicit bad event",
+  "lr_policy": "same nonce/AD and equal-length M0/M1; secret fixed challenge bit",
+  "verification_policy": "nonce repetition and repeated failed attempts allowed; exact prior encryption response (user,N,AD,C,T) excluded; plaintext only on success",
+  "authenticity": "success on any accepted new tuple; exact prior encryption responses excluded",
+  "counters": {
+    "qE": "valid encryption oracle requests",
+    "qV": "all valid-format verification requests including failures",
+    "q_public": "outer public permutation/inverse oracle requests",
+    "qP": "public accesses to the shared P/P-inverse table after compound-query translation",
+    "qQ": "public random Q/Q-inverse accesses only in I-PQ; fixed Q computation in I-Q is costed separately",
+    "sigma": "actual internal P12/P16 invocations; each uses one P-table access in both ideal models",
+    "u": "users with independently sampled uniform keys, not sampled without replacement"
+  },
+  "single_request_sigma": "floor(AD_bytes/16)+floor(message_bytes/16)+4",
+  "public_inverse_consistency": true,
+  "shared_table": true,
+  "assumed_independent_p12_p16": false,
+  "complete_mode_bound": "not established at game-definition stage"
+}
