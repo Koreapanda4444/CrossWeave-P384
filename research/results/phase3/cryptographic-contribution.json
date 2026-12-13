@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "experiment_id": "cryptographic-contribution-assessment",
+  "manifest": {
+    "input_model": "finite3phase evidence and explicit claim scopes",
+    "source_files_sha256": {
+      "p3-reductions.json": "5e9e204d6b8642c13f664736565f3c08c221b73e059ef687a3a4f104c9399962",
+      "p3-counts.json": "c4bb4ea7b00d52b61ff4c640b216528936d3e0b67b34e223e52794029c5c0d95",
+      "p3-confirmation.json": "4a9d9c28abc08eeef192e21a80efc74e9606d5a965ee307ae4416fde35f08953",
+      "solver-comparison.json": "4bcd42f12c9681ad27df644ea5f912b0272b93b165f150a33f4ce7b4151a2e62",
+      "solver-longer.json": "3921aaa85d6d94e95d42ab6b3624505ba032075153fcd6154a20faf833581111",
+      "scoped-bounds.json": "2cf47fcbc5e8f9ee89b6c1067ca3b4ce9c2035f7fb5627cfb2b24b7e1d5a1b82",
+      "known-assignment-encoding.json": "5c50cdfc9f4c67ec9f81ff2df7cf7b3e68312ea153faf2dc9e449bb0e78a8520",
+      "mode-proof-attempt.json": "a58c179dc62997eb59e9a70353164893a410bacfba4e90707494f76d3345b60e",
+      "mode-independent-review.json": "416f55f4bc2b90c0d2957e7d48016367f764209b489fb34a176ced832fb34390",
+      "usage-accounting.json": "59f4bf5f25667ddc0ec13ac6e24d7723a3051c3d80a55499be334298cb4e1b22",
+      "performance-decision.json": "84e540b4e895d3dbca99fe1ab2dbad535e0a47b127a9a4471d4a640edfbc1eea",
+      "full-result.json": "ed790a6e90365838559cd7e2970d8525ae54b60105559aac2d97b306f227c52f",
+      "integrated-validation.json": "41394a2f85ab01f5e8b943ff317fdd6b7fc137b74f1fab3bf5b04f214bd98a48"
+    }
+  },
+  "manifest_sha256": "8a1268ff5e787a0c1d618a85ad5cf731d6df79db5bdbe0d1edbcef01f40c2a5c",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "2060d34bd582e84e832499f77b656726e7a2105b",
+  "start_time": "2026-12-13T16:38:55.797352+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": "2060d34bd582e84e832499f77b656726e7a2105b",
+  "end_time": "2026-12-13T16:38:55.800248+00:00",
+  "elapsed_seconds": 0.008462376000352378,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "new_contributions": [
+    "algorithm-specific post-even P3 reduction and joint dependence observation",
+    "exact Boolean model engineering and verified scoped counts",
+    "correlated-mode formalization and local conditional lemmas/counterexamples",
+    "compatible fixed-round implementation with frozen performance gate"
+  ],
+  "unresolved": [
+    "exact useful P3 probabilities",
+    "nontrivial full-round differential/hull/linear bounds",
+    "complete ideal-mode privacy/authenticity bounds",
+    "quantitativeRsecurity and operationalkeylife"
+  ],
+  "new_unhinted_solver_conditions_solved": 0,
+  "original_basic_game_attack": "not_run: blocked prerequisites",
+  "practical_security_recommendation": "not established; not recommended for protecting real secrets",
+  "external_independent_review": false,
+  "exhaustive_literature_novelty_survey": false,
+  "automatic_next_phase_planned": false,
+  "limitations": [
+    "Scope-specific progress does not establish a new secure primitive",
+    "Some findings are engineering improvements and elementary local lemmas, not new general cryptographic theorems"
+  ]
+}
