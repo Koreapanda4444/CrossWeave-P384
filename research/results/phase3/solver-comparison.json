@@ -1,0 +1,4493 @@
+{
+  "schema_version": 1,
+  "experiment_id": "structural-solver-campaign",
+  "manifest": {
+    "wall_seconds": 900,
+    "memory_bytes": 4294967296,
+    "queries": [
+      {
+        "id": "d383-r2-w16-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r2-w16-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r2-w64-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r2-w64-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r4-w16-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r4-w16-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r4-w64-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r4-w64-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r8-w16-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r8-w16-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r8-w64-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d383-r8-w64-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r2-w16-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r2-w16-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r2-w64-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r2-w64-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r4-w16-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r4-w16-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r4-w64-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r4-w64-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r8-w16-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r8-w16-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r8-w64-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d0-r8-w64-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r2-w16-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r2-w16-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r2-w64-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r2-w64-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r4-w16-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r4-w16-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r4-w64-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r4-w64-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r8-w16-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r8-w16-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r8-w64-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d1-r8-w64-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r2-w16-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r2-w16-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r2-w64-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r2-w64-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r4-w16-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r4-w16-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r4-w64-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r4-w64-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r8-w16-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r8-w16-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r8-w64-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      {
+        "id": "d2-r8-w64-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      }
+    ],
+    "input_model": "exact original paired 384-bit output HW",
+    "known_witness_handling": "three archived P2 assignments replayed separately, never passed as search hints",
+    "order": "delta, round, bound, method as listed"
+  },
+  "manifest_sha256": "f311d815b6d83a8a20573c56449034fa33d60b1c0791b333c42cad9f372a223c",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+    "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+  },
+  "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+  "start_time": "2026-12-13T15:02:46.996883+00:00",
+  "command": [
+    "research/phase3/solver_campaign.py",
+    "build-p3/research/phase3/phase3_worker",
+    "--manifest",
+    "research/phase3/manifests/comparison.json",
+    "--work",
+    "build-p3/solver-comparison",
+    "--output",
+    "research/results/phase3/solver-comparison.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+  "end_time": "2026-12-13T15:08:36.197426+00:00",
+  "elapsed_seconds": 349.20498015299995,
+  "status": "complete",
+  "stop_reason": "finite dispatch ended",
+  "result_kind": "sample_observation",
+  "planned_count": 48,
+  "completed_count": 48,
+  "queries": [
+    {
+      "query": {
+        "id": "d383-r2-w16-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.589409515999932,
+        "peak_rss_bytes": 260210688,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w16-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r2-w16-bv",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "3f48b03e5bebb060f515df0db68f50e29de43d0d5ccc50b3a1c5da04e30f73d5",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:02:47.073074+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:01.520436+00:00",
+        "elapsed_seconds": 14.452673011000115,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.39609660000019176,
+        "search_seconds": 14.046552668999993,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r2-w16-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.436391644999958,
+        "peak_rss_bytes": 97808384,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r2-w16-boolean",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "b9e074f1ae8a2abddbb562a73c4329d4163eccabf8f2f4494b1946057cdee0f4",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:02:47.064464+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:01.418646+00:00",
+        "elapsed_seconds": 14.359667957000056,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.1224010470000394,
+        "search_seconds": 14.221452467999825,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22942,
+          "clauses": 91370,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r2-w64-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.611823171999959,
+        "peak_rss_bytes": 270118912,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r2-w64-bv",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "d2bf230111024b8548ec48fa8337a882708cb05adbc12b11e656342ad4f000ee",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:01.477340+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:15.958847+00:00",
+        "elapsed_seconds": 14.485620674999836,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.25936287500007893,
+        "search_seconds": 14.217208099000118,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r2-w64-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.460429191999992,
+        "peak_rss_bytes": 64782336,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r2-w64-boolean",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "30a1d338c7b101ba5bbfd6c6a7d28d0a2c38ca86520732fa1e13048d148bb13d",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:01.630934+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r2-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:16.007303+00:00",
+        "elapsed_seconds": 14.381019200000082,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.05654628000002049,
+        "search_seconds": 14.311976936000065,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22942,
+          "clauses": 91370,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r4-w16-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.038834290000068,
+        "peak_rss_bytes": 1097158656,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w16-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r4-w16-bv",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "cb12c09abcb36eae7c5b0daae2d0ce67fdb2b696736353e56d02c5303ae90e1e",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:16.115740+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:17.037274+00:00",
+        "elapsed_seconds": 0.9261581260000185,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 0.9193220790000396,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r4-w16-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.446902831999978,
+        "peak_rss_bytes": 65835008,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r4-w16-boolean",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "9ddded6d7c19547f8c0cbfa98b06ac494921fec82a81340d451d602a33140c84",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:16.095713+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:30.474567+00:00",
+        "elapsed_seconds": 14.384781485000076,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.11361279100015054,
+        "search_seconds": 14.25233916000002,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 53397,
+          "clauses": 199170,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r4-w64-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.067374225000094,
+        "peak_rss_bytes": 1455632384,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w64-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r4-w64-bv",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "6f256fd55dcdf504afd6590fac1bc5d660dd8661876d02781d1ab4203a35ee0f",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:30.547395+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:31.579789+00:00",
+        "elapsed_seconds": 1.0375956960001531,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 1.0300712000000658,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r4-w64-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.4474896239999,
+        "peak_rss_bytes": 60170240,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r4-w64-boolean",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "844aa67799360319bd4071c6518fffc44a171698fdc3e47c33f4dd39aed34893",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:31.135965+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r4-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:45.523793+00:00",
+        "elapsed_seconds": 14.39323362800019,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.11372403700011091,
+        "search_seconds": 14.254198899999892,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 53397,
+          "clauses": 199170,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r8-w16-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.038331236999966,
+        "peak_rss_bytes": 1077264384,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w16-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r8-w16-bv",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "c2bd004406318867bdf802314d4d302cf34e7216fb0496a6400f24471f67cd70",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:45.581899+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:03:56.182587+00:00",
+        "elapsed_seconds": 10.605010080000056,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 10.596724125000037,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r8-w16-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.479209756000046,
+        "peak_rss_bytes": 120250368,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r8-w16-boolean",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "554cbaf59a398c715b96b6e2d802490ce836cec94bdc98ae90b1ee4274dd1c23",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:03:45.614905+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:00.006259+00:00",
+        "elapsed_seconds": 14.396108131999881,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.41707808600017415,
+        "search_seconds": 13.951370475999965,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 113042,
+          "clauses": 405394,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r8-w64-bv",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.73753018299999,
+        "peak_rss_bytes": 1077420032,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r8-w64-bv",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "d9279d29d18af35e3160b770d2fd9781e8ff12eab5bda83d0481b317aa67cafe",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:00.104627+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:13.238396+00:00",
+        "elapsed_seconds": 13.142768068000123,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 8.799327787000038,
+        "search_seconds": 4.327673574000073,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d383-r8-w64-boolean",
+        "delta_bit": 383,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.455081013999916,
+        "peak_rss_bytes": 112189440,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d383-r8-w64-boolean",
+          "delta_bit": 383,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "91d37ed5f15a8190eb3f725dcf35fe3e411f8f2fa5855cabeb1d656e5cdb19cb",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:00.629300+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d383-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d383-r8-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:15.018022+00:00",
+        "elapsed_seconds": 14.39391952799997,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.31499725300000136,
+        "search_seconds": 14.05159436300005,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 113042,
+          "clauses": 405394,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r2-w16-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.690630722999913,
+        "peak_rss_bytes": 259870720,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w16-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r2-w16-bv",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "d2ac31cdd5732516104ffdf45d6dcbb4fa36fd047de99ce7d1e363b59b34e310",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:14.840029+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:29.376022+00:00",
+        "elapsed_seconds": 14.540986859999975,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.35712084100009633,
+        "search_seconds": 14.17279036800005,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r2-w16-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.477656388000014,
+        "peak_rss_bytes": 89800704,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r2-w16-boolean",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "22478f767e27655263b7c77fe5bedca87d7d7bf97590b101ca547cb6350499b9",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:15.093740+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:29.493624+00:00",
+        "elapsed_seconds": 14.405127702000073,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.0895963920002032,
+        "search_seconds": 14.269570005000105,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22601,
+          "clauses": 89968,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r2-w64-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.603205060000164,
+        "peak_rss_bytes": 267149312,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r2-w64-bv",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "9b73bcb2d2446fcfdeed84c1135cc05725a38816ae76bad4f5662ed3302f4751",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:29.535533+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:44.031677+00:00",
+        "elapsed_seconds": 14.501461833999883,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.3754329690000304,
+        "search_seconds": 14.116223459999901,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r2-w64-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.462243888000103,
+        "peak_rss_bytes": 67354624,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r2-w64-boolean",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "fe2c5fb7200a5ca5fa3b4a9904a892a69a94115a6f7d3d187e09d93f369aa18d",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:29.578865+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r2-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:43.951970+00:00",
+        "elapsed_seconds": 14.377815732000045,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.0643545240000094,
+        "search_seconds": 14.296881024999948,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22601,
+          "clauses": 89968,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r4-w16-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.045109169999932,
+        "peak_rss_bytes": 1057722368,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w16-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r4-w16-bv",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "c5fad4e4f6948c8b575304f63141cae8741c8b6b28f43ffb664997a41164b1fa",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:44.034697+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:44.945774+00:00",
+        "elapsed_seconds": 0.9164728200000809,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 0.9085924539999723,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r4-w16-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.455418453999982,
+        "peak_rss_bytes": 80543744,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r4-w16-boolean",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "e63ba71768426df267b971966f58401e9314180780f911ee9b45276924bebd39",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:44.140165+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:58.528577+00:00",
+        "elapsed_seconds": 14.392868910000061,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.11098906200004421,
+        "search_seconds": 14.26473543100019,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 52809,
+          "clauses": 196756,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r4-w64-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.074974806,
+        "peak_rss_bytes": 1332146176,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w64-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r4-w64-bv",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "be24ee8f58c933001709d58e5c1ba441a712813500eb98e1312fa4f02f551012",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:58.604428+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:04:59.623178+00:00",
+        "elapsed_seconds": 1.0233972779999476,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 1.0167107140000553,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r4-w64-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.444676827999956,
+        "peak_rss_bytes": 68403200,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r4-w64-boolean",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "f141d39431bcb90fde0710f63c753b8c2e3e95c68fe53b753d7c207a1c6215ee",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:04:59.078725+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r4-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:05:13.461371+00:00",
+        "elapsed_seconds": 14.387287446999835,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.11982879599986518,
+        "search_seconds": 14.248330486999976,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 52809,
+          "clauses": 196756,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r8-w16-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 13.30402489700009,
+        "peak_rss_bytes": 1077125120,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w16-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r8-w16-bv",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "19473292fde2fc366d3e0c6b9359ec37a9ebc345eccd28c38f6ced8bec3c2b87",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:13.537831+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:05:25.378695+00:00",
+        "elapsed_seconds": 11.847567301000026,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 7.96804212699999,
+        "search_seconds": 3.8662760499998967,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r8-w16-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.477235049,
+        "peak_rss_bytes": 110211072,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r8-w16-boolean",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "ee44789f54116a2d0d10565a8334da9ec1ea7949f8ba61b720bb00ef75ceab8c",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:13.674817+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:05:28.067611+00:00",
+        "elapsed_seconds": 14.39787867799987,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.3246827940001822,
+        "search_seconds": 14.041853758000116,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 112976,
+          "clauses": 405024,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r8-w64-bv",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 13.155487194999978,
+        "peak_rss_bytes": 1077358592,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r8-w64-bv",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "13406f810f5cf2ed81d4aaf3a4b538e80265263331283f85b1194347a7feb444",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:26.840794+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:05:38.609583+00:00",
+        "elapsed_seconds": 11.774717735999957,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 8.296746617000053,
+        "search_seconds": 3.4668696660000933,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d0-r8-w64-boolean",
+        "delta_bit": 0,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.507279675000063,
+        "peak_rss_bytes": 108191744,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d0-r8-w64-boolean",
+          "delta_bit": 0,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "7ba17226779c5c55cd5c6839186caf1fb1f105182e171e3db0e8ceb0c67f14f9",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:28.159421+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d0-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d0-r8-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:05:42.584277+00:00",
+        "elapsed_seconds": 14.430871414999956,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.32488527300006353,
+        "search_seconds": 14.041688126000054,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 112976,
+          "clauses": 405024,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r2-w16-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.623424073000024,
+        "peak_rss_bytes": 263766016,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w16-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r2-w16-bv",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "ae59faed430652755dea88aba72cdc1878891b8bfb21e6cb8ee2d572145cb128",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:39.987511+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:05:54.485027+00:00",
+        "elapsed_seconds": 14.501510932999963,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.24161796599992158,
+        "search_seconds": 14.249568984999996,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r2-w16-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.439931729999898,
+        "peak_rss_bytes": 84959232,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r2-w16-boolean",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "20bc7a1ace17f5a1c5a0e9c982f1160b644804264a6cd52a50ace22868975fde",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:42.714408+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:05:57.053721+00:00",
+        "elapsed_seconds": 14.348340162000113,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.09874427800014018,
+        "search_seconds": 14.227168984000173,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22564,
+          "clauses": 89832,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r2-w64-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.605799234000187,
+        "peak_rss_bytes": 266760192,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r2-w64-bv",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "89a71ef1c56238c1edd5fa4e7b7d7f0063f10fa1854c88e85dbc73a2929e3917",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:54.617800+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:09.091700+00:00",
+        "elapsed_seconds": 14.479026502999886,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.24447563600006106,
+        "search_seconds": 14.223155640999948,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r2-w64-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.452459663999889,
+        "peak_rss_bytes": 64159744,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r2-w64-boolean",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "ff0b6cc728be64b14ede2c75ead6329da0f9915855bacd45cbfe2a07a0cfe387",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:05:57.123670+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r2-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:11.488119+00:00",
+        "elapsed_seconds": 14.36926448700001,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.05369161600015104,
+        "search_seconds": 14.303352798000105,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22564,
+          "clauses": 89832,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r4-w16-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.07454830000006,
+        "peak_rss_bytes": 1510043648,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w16-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r4-w16-bv",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "70131700fbb63d985fc50043cce06e64ee358c409bee46020f2bf14804b32b1c",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:09.221591+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:10.124847+00:00",
+        "elapsed_seconds": 0.907246799999939,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 0.9013185510000312,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r4-w16-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.460614769999893,
+        "peak_rss_bytes": 67903488,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r4-w16-boolean",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "09d630f7a183803279de19d83f13de45e7e7543a3e254b7e648647b6bd9fbeec",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:11.568990+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:25.951829+00:00",
+        "elapsed_seconds": 14.387858571999914,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.15470495399995343,
+        "search_seconds": 14.214765746000012,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 52692,
+          "clauses": 196236,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r4-w64-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.033460089999835,
+        "peak_rss_bytes": 1510580224,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w64-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r4-w64-bv",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "e4f33cf6a5814d70d57ceb302de317fc8c7408b390c80afd28aa2c67d2d38b87",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:24.315990+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:25.283352+00:00",
+        "elapsed_seconds": 0.9723345470001732,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 0.9647109899999577,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r4-w64-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.440372469000067,
+        "peak_rss_bytes": 72040448,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r4-w64-boolean",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "6e50cba4db5187c96eabc82357ed8c13f364256c78c64d15e8443d644086ac48",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:26.033702+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r4-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:40.416872+00:00",
+        "elapsed_seconds": 14.388093157000185,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.13274759599994468,
+        "search_seconds": 14.236664668999993,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 52692,
+          "clauses": 196236,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r8-w16-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 12.391272200999992,
+        "peak_rss_bytes": 1077231616,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w16-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r8-w16-bv",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "514e30cb5cb7e9851b31d77d3cb921a2c682a14d8ae63f20824fd8ebe985de6e",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:39.343597+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:50.314555+00:00",
+        "elapsed_seconds": 10.976235078999935,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 7.642144916000007,
+        "search_seconds": 3.3228833059999943,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r8-w16-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.458584669000174,
+        "peak_rss_bytes": 118870016,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r8-w16-boolean",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "88ce2d27dba18b15825607920c335b1f752127ea05e0d3bbc72f2b922ce6ba68",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:40.471982+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:06:54.867429+00:00",
+        "elapsed_seconds": 14.400299096000026,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.2453441309999107,
+        "search_seconds": 14.128049509999983,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 113042,
+          "clauses": 404760,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r8-w64-bv",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 12.301623513000095,
+        "peak_rss_bytes": 1077440512,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r8-w64-bv",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "c0b7304a74e86f802502bfd44917355af4175c25f5413c784401f6c5bd86ada4",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:51.737911+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:02.678513+00:00",
+        "elapsed_seconds": 10.945344606000162,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 7.724054682000087,
+        "search_seconds": 3.210779965999791,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d1-r8-w64-boolean",
+        "delta_bit": 1,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.492807786999947,
+        "peak_rss_bytes": 113967104,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d1-r8-w64-boolean",
+          "delta_bit": 1,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "e5e8d58ec73935cc7cd3ade1a08136b090ae475f9bd39a7054ea75329f951c17",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:06:54.938687+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d1-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d1-r8-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:09.333207+00:00",
+        "elapsed_seconds": 14.398614456000132,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.3261715890000687,
+        "search_seconds": 14.045085995999898,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 113042,
+          "clauses": 404760,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r2-w16-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.616690122999898,
+        "peak_rss_bytes": 263634944,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w16-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r2-w16-bv",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "52f86a56439b7cd8e1eacc63deee664d831d77300cc588c0d8f1201b43d7a599",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:04.041867+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:18.522526+00:00",
+        "elapsed_seconds": 14.484941891999824,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.24751532499999485,
+        "search_seconds": 14.227329045000033,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r2-w16-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.454269902000078,
+        "peak_rss_bytes": 73351168,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r2-w16-boolean",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "e5b3137dcf49064ac94439df3a5d43856fdb4804f7db19ffaf9a9b3a9128c0c0",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:09.434255+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:23.814789+00:00",
+        "elapsed_seconds": 14.384691162999843,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.051068197999939,
+        "search_seconds": 14.32014390900008,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22512,
+          "clauses": 89654,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r2-w64-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.589108661999944,
+        "peak_rss_bytes": 265084928,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r2-w64-bv",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "8097d3fe860802a3f4fcc16714f466f61091ed3c74f3e9fa717921f686490693",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:18.675484+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:33.149622+00:00",
+        "elapsed_seconds": 14.480675770000062,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.3023916319998534,
+        "search_seconds": 14.166372251999974,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r2-w64-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 2,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.453059275999976,
+        "peak_rss_bytes": 80265216,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r2-w64-boolean",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 2,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "fb7c0cfd957a6282a8a1c82777488f07e6d10f1ef9ef2b0a6106360824ead28f",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:23.913019+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r2-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r2-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:38.279141+00:00",
+        "elapsed_seconds": 14.371379844999865,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.08021200999996836,
+        "search_seconds": 14.27756172599993,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 22512,
+          "clauses": 89654,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r4-w16-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.04346514000008,
+        "peak_rss_bytes": 1062346752,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w16-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r4-w16-bv",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "297809bf1b05c9873e4e6dd44f448902049e543b24e511808a1dd065e1594114",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:33.256805+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:34.234440+00:00",
+        "elapsed_seconds": 0.9823058980000496,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 0.9756596689999242,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r4-w16-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.45956610799999,
+        "peak_rss_bytes": 85487616,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r4-w16-boolean",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "584746968331a46ad663486ca562dc8ef75e253b41a7a7f6ebaae39494613501",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:38.361147+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:52.747461+00:00",
+        "elapsed_seconds": 14.392519509999829,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.13381403399989722,
+        "search_seconds": 14.233092891999831,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 52661,
+          "clauses": 196214,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r4-w64-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "timeout",
+        "stop_reason": "wall clock deadline",
+        "exit_code": -9,
+        "elapsed_seconds": 15.04889973599984,
+        "peak_rss_bytes": 1058152448,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w64-bv.result.json"
+        ],
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r4-w64-bv",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "4e6d3471e7e0f6584bd4599727c24eef0acaa2ee55a73c0e3e93175c6097b832",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:48.322470+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:07:49.598542+00:00",
+        "elapsed_seconds": 1.2811861650000083,
+        "status": "partial",
+        "stop_reason": "query in progress",
+        "result_kind": "unknown",
+        "phase": "searching",
+        "model_build_seconds": 1.273135542999853,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        }
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r4-w64-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 4,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.460784672000045,
+        "peak_rss_bytes": 88301568,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r4-w64-boolean",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 4,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "383b7aa4c7c1a4637dcc9819d61b4a3c14b1006517493e02224d47b88e70c154",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:07:52.825745+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r4-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r4-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:08:07.202660+00:00",
+        "elapsed_seconds": 14.381718811000155,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.12190248599995357,
+        "search_seconds": 14.240904432999969,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 52661,
+          "clauses": 196214,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r8-w16-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 13.52386737200004,
+        "peak_rss_bytes": 1077141504,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w16-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r8-w16-bv",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "734c78b21c40be74a58ec44e0fc58d75938610a44aa4d279f03c640a42e3646f",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:08:03.361085+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w16-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w16-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:08:15.482066+00:00",
+        "elapsed_seconds": 12.12583910599983,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 8.798579445000087,
+        "search_seconds": 3.3179599749998943,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r8-w16-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 16,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.457627561000209,
+        "peak_rss_bytes": 114642944,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w16-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r8-w16-boolean",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 16,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "54edf2086d29a37f379738d83b8dd3719af5a2c1b012a5404fdeb1dcbbbc1942",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:08:07.286668+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w16-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w16-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:08:21.672315+00:00",
+        "elapsed_seconds": 14.390988574999938,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.3061639659999855,
+        "search_seconds": 14.059142742999938,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 112964,
+          "clauses": 404990,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r8-w64-bv",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "bv",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 13.437350599000183,
+        "peak_rss_bytes": 1077149696,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w64-bv.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r8-w64-bv",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "bv",
+          "seconds": 15
+        },
+        "manifest_sha256": "ab4967a11e5b02202c63c6446ffc4b07bfa2d85a485bd3d510d5de61179b5a7e",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:08:16.893787+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w64-bv.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w64-bv.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:08:28.935110+00:00",
+        "elapsed_seconds": 12.046063475999972,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 8.901921356999992,
+        "search_seconds": 3.1345679839998866,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 12,
+          "clauses": null,
+          "constraints": 7,
+          "variable_unit": "BV64; backend bitblast size unavailable"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    },
+    {
+      "query": {
+        "id": "d2-r8-w64-boolean",
+        "delta_bit": 2,
+        "round_start": 0,
+        "round_count": 8,
+        "bound": 64,
+        "method": "boolean",
+        "seconds": 15
+      },
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 14.48189137700001,
+        "peak_rss_bytes": 109871104,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w64-boolean.result.json"
+        ],
+        "log_sha256": "7f51b4fb44dbc72708fac0a474600c2e9d8af4ce3a8b8f1680330454f6a8d68f"
+      },
+      "result": {
+        "schema_version": 1,
+        "experiment_id": "exact-low-weight-query",
+        "manifest": {
+          "id": "d2-r8-w64-boolean",
+          "delta_bit": 2,
+          "round_start": 0,
+          "round_count": 8,
+          "bound": 64,
+          "method": "boolean",
+          "seconds": 15
+        },
+        "manifest_sha256": "b3f5197a23bee004c1149662cad0c5121d7cdc02ba186625d8c094fb8f983992",
+        "fingerprints": {
+          "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+          "tool": "463397483e899e7259f19b8b25b70faf2724828678f615ddb8b37fc8a5bcffaa",
+          "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+        },
+        "binaries": {
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+        },
+        "start_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "start_time": "2026-12-13T15:08:21.748151+00:00",
+        "command": [
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/solver_child.py",
+          "build-p3/solver-comparison/d2-r8-w64-boolean.query.json",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker",
+          "build-p3/solver-comparison/d2-r8-w64-boolean.result.json"
+        ],
+        "seed": "0x4357504833303236",
+        "versions": {
+          "python": "3.12.16"
+        },
+        "memory_method": "process-tree RSS observation, not cgroup enforcement",
+        "end_git_sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+        "end_time": "2026-12-13T15:08:36.141285+00:00",
+        "elapsed_seconds": 14.39791794200005,
+        "status": "complete",
+        "stop_reason": "finite plan completed",
+        "result_kind": "unknown",
+        "verdict": "unknown",
+        "model_build_seconds": 0.2699199950000093,
+        "search_seconds": 14.099880197999937,
+        "replay_seconds": 0,
+        "model_size": {
+          "variables": 112964,
+          "clauses": 404990,
+          "variable_unit": "Boolean including auxiliaries"
+        },
+        "witness": null,
+        "proof_independently_checked": false,
+        "limitations": [
+          "The exact same original 384-bit HW condition is used for both encodings",
+          "Known archived assignments are not provided as solver hints",
+          "UNSAT has no independent certificate checker"
+        ]
+      }
+    }
+  ],
+  "campaign_wall_seconds": 349.192483971,
+  "reserved_query_seconds": 720.0,
+  "max_workers": 2,
+  "limitations": [
+    "Campaign completion is distinct from solved conditions",
+    "Observed child RSS is separate from Linux child address-space limit",
+    "No global minimum HW or maximum differential probability follows"
+  ],
+  "comparison_summary": {
+    "bv": {
+      "executions": {
+        "complete": 15,
+        "timeout": 9
+      },
+      "completed_solver_verdicts": {
+        "unknown": 15,
+        "model_or_search_interrupted": 9
+      },
+      "peak_observed_rss_bytes": 1510580224
+    },
+    "boolean": {
+      "executions": {
+        "complete": 24
+      },
+      "completed_solver_verdicts": {
+        "unknown": 24
+      },
+      "peak_observed_rss_bytes": 120250368
+    }
+  },
+  "prior_archive_replay": {
+    "witnesses": 9,
+    "known_corresponding_p2_conditions": 3,
+    "solver_hints": false,
+    "log_sha256": "cbe846e2f16b1f580cd268dac367503beaf57135c05a552485e8bf964c6d7d14"
+  },
+  "internal_unknown_reason_note": "Initial comparison records the unknown solver verdict without its detailed backend reason; external deadline timeout remains distinct. No unknown is UNSAT."
+}

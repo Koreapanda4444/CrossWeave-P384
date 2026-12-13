@@ -1,0 +1,441 @@
+{
+  "wall_seconds": 900,
+  "memory_bytes": 4294967296,
+  "queries": [
+    {
+      "id": "d383-r2-w16-bv",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r2-w16-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r2-w64-bv",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r2-w64-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r4-w16-bv",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r4-w16-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r4-w64-bv",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r4-w64-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r8-w16-bv",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r8-w16-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r8-w64-bv",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d383-r8-w64-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r2-w16-bv",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r2-w16-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r2-w64-bv",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r2-w64-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r4-w16-bv",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r4-w16-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r4-w64-bv",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r4-w64-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r8-w16-bv",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r8-w16-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r8-w64-bv",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d0-r8-w64-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r2-w16-bv",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r2-w16-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r2-w64-bv",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r2-w64-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r4-w16-bv",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r4-w16-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r4-w64-bv",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r4-w64-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r8-w16-bv",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r8-w16-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r8-w64-bv",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d1-r8-w64-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r2-w16-bv",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r2-w16-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r2-w64-bv",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r2-w64-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 2,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r4-w16-bv",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r4-w16-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r4-w64-bv",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r4-w64-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 4,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r8-w16-bv",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r8-w16-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r8-w64-bv",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "bv",
+      "seconds": 15
+    },
+    {
+      "id": "d2-r8-w64-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 8,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 15
+    }
+  ],
+  "input_model": "exact original paired 384-bit output HW",
+  "known_witness_handling": "three archived P2 assignments replayed separately, never passed as search hints",
+  "order": "delta, round, bound, method as listed"
+}
