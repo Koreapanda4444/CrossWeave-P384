@@ -140,4 +140,12 @@ git log --reverse --format='%H %s'
 | 66 | `02079573ebcb8e803424b8f90ebdacdfb1befdec` | 실제 full/smoke CLI·7200초/자식/RSS감시·누적예산/재개·최종Release/ASan-UBSan35/35·기본library무솔버·6개CI/수동full 통합 |
 | 47-자료수정 | `5adea94ec615fb708ca2816b8ba068ef65aadb91` | 음성 bound가 alias로 섞인 P0 smoke 저장사본을 검증된 원본으로 복원; deep-copy 음성거부·정상witness6개 C/Python 재생 |
 | 67 | `33af9905a217b98254edf42015fbe6dd63ec4723` | full9component/1083.7초 재현·수치 일치; 최종784쌍 직접 배정3건 C/Python/BV 확인·109미해결; 기술 기여/문헌/성능·연구보존 판단 |
-| 68 | 이 행을 포함한 커밋 | 6묶음 최종인계·기본코어 보존·full/closing/검증 지문·실제 수행량/한계·witness9건 질의연결회귀·재현명령/CI상태 기록 |
+| 68 | `c169ca5ce5260137916f04a8d0d0c9385b7d6be7` | 6묶음 최종인계·기본코어 보존·full/closing/검증 지문·실제 수행량/한계·witness9건 질의연결회귀·재현명령/CI상태 기록 |
+
+## 3차 연구 — 69–100
+
+기준 `b6cd6826ca6ac03bb0b5f14c3a1937ee0573defa`의 76개 이력을 보존한다. 각 단계는 검증 뒤 main에 한 커밋씩 즉시 푸시한다. 마지막 행의 SHA는 그 행을 포함한 커밋이다.
+
+| 계획 | 커밋 | 검증 근거 |
+| --- | --- | --- |
+| 69 | 이 행을 포함한 커밋 | 기준 main 76개 이력·69개 규범/코어/벡터/설치/2차 증거 파일 SHA256 확인, 명세 원문 보관; 검증 실행은 70번에서 수행 |
