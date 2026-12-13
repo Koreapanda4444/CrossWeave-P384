@@ -7,9 +7,9 @@ ROT=(1,7,19,31,43,57)
 
 
 class DAG:
-    def __init__(self, width=64):
+    def __init__(self, width=64, xor_limit=8):
         if not 1<=width<=64: raise ValueError('width')
-        self.width=width;self.nodes=[('const',0),('const',1)];self.unique={}
+        self.width=width;self.xor_limit=xor_limit;self.nodes=[('const',0),('const',1)];self.unique={}
         self.inputs=[self.node(('var',i)) for i in range(6*width)]
         self.boundaries={}
 
@@ -25,7 +25,7 @@ class DAG:
             if x==0: continue
             # Preserve exact XOR nodes when flattening would create wide factors.
             # This changes representation only; it prevents long-interval blowup.
-            if self.nodes[x][0]=='xor' and len(stack)+len(parity)+len(self.nodes[x])-1<=8:
+            if self.nodes[x][0]=='xor' and (self.xor_limit is None or len(stack)+len(parity)+len(self.nodes[x])-1<=self.xor_limit):
                 stack.extend(self.nodes[x][1:]);continue
             if x in parity:parity.remove(x)
             else:parity.add(x)

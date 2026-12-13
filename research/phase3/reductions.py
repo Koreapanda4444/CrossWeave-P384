@@ -12,7 +12,8 @@ def finish_first(g,s):
 
 
 def joint():
-    g=dag.DAG();a=g.permute(finish_first(g,g.state()),1,2,label='base')
+    # Preserve the original P3 certificate representation; long models use width8.
+    g=dag.DAG(xor_limit=None);a=g.permute(finish_first(g,g.state()),1,2,label='base')
     roots=[]
     for bit,target in CASES:
         b=g.permute(finish_first(g,g.state(1<<bit)),1,2,label=str(bit))
