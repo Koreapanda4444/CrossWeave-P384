@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "experiment_id": "original-aead-implication-assessment",
+  "manifest": {
+    "input_model": "single hidden uniform key; unique encryption nonces; no intermediate-state oracle",
+    "planned_count": 5
+  },
+  "manifest_sha256": "e267ab6022d74ebc87dc77ba0174a9d1f66bac9b9ebe30e655d6e37c5fe09b95",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "b4214f1637fd03d61c74e95e370e674539e103dc9f92a8da67b271f5755a612f",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "33ed93787b77f56d767ed47f3ddb0953941f4d8f",
+  "start_time": "2026-12-13T15:37:51.668925+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "33ed93787b77f56d767ed47f3ddb0953941f4d8f",
+  "end_time": "2026-12-13T15:37:51.671504+00:00",
+  "elapsed_seconds": 0.0077115419999245205,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "not_run",
+  "completed_assessments": 5,
+  "hypotheses": [
+    {
+      "id": "H1",
+      "property": "P2 E383 -> bit1",
+      "control": "initial IV bit is fixed; nonce cannot set E383",
+      "observation": "P16 intermediateP2 bit not exposed",
+      "result_kind": "not_run"
+    },
+    {
+      "id": "H2",
+      "property": "P3 E186/E187 -> bits299/300 including joint dependence",
+      "control": "initial key bits58/59 are fixed unknown; same-key nonce pair cannot create the difference",
+      "observation": "capacity projection after3rounds not exposed",
+      "result_kind": "not_run"
+    },
+    {
+      "id": "H3",
+      "property": "feedback coalescence",
+      "control": "hidden surviving/domain-adjusted capacity and reachable histories not controlled",
+      "observation": "new accepted tuple required; whole-state equality alone not available",
+      "result_kind": "not_run"
+    },
+    {
+      "id": "H4",
+      "property": "exhaustive low12-bit P12/P16 subspace",
+      "control": "remaining372bits zero is not an available hidden-key initialization condition",
+      "observation": "full-outputHW not exposed",
+      "result_kind": "not_run"
+    },
+    {
+      "id": "H5",
+      "property": "different-length one-step free-state coalescence",
+      "control": "both arbitrary pre-states not supplied by an AEAD interface; full/tail path alignment not established",
+      "observation": "not complete message histories or a valid new tag",
+      "result_kind": "not_run"
+    }
+  ],
+  "basic_game_attack_oracle_queries": 0,
+  "attack_implementation": "not_run: blocked control/observation/reachability preconditions",
+  "algorithm_modified": false,
+  "security_claim": "No quantified security or break of R established",
+  "limitations": [
+    "Known-key/model controls elsewhere are not counted as basic-game attacks",
+    "No guessed2^256 collision cost is inferred without a distribution proof"
+  ]
+}
