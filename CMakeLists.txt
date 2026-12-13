@@ -268,3 +268,7 @@ option(CRYPTO_BUILD_PHASE2_RESEARCH "Build optional second-phase exact research 
 if(CRYPTO_BUILD_PHASE2_RESEARCH)
   add_subdirectory(research/phase2)
 endif()
+option(CRYPTO_BUILD_PHASE3_RESEARCH "Build optional third-phase structural research tools" OFF)
+if(CRYPTO_BUILD_PHASE3_RESEARCH)
+  add_subdirectory(research/phase3)
+endif()

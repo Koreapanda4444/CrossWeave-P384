@@ -1,0 +1,16 @@
+{
+  "wall_seconds": 14400,
+  "max_workers": 2,
+  "memory_bytes": 4294967296,
+  "adjustment": "Pre-execution allocation: 4 GiB observed tree RSS leaves headroom on this 10 GiB host; no cgroup hard limit is claimed",
+  "groups_seconds": {
+    "baseline": 600,
+    "p3_counting": 2400,
+    "structural_constraints": 3600,
+    "statistical_confirmation": 1800,
+    "mode": 1800,
+    "performance": 1800,
+    "replay": 1200,
+    "overhead": 1200
+  }
+}

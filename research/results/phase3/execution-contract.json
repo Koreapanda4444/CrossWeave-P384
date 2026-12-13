@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "experiment_id": "execution-contract",
+  "manifest": {
+    "planned_count": 5,
+    "input_model": "deterministic execution contract"
+  },
+  "manifest_sha256": "95070c03cec003602b414ba8b08b3a8538deb132804f2d05586453cb230fa932",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "095629689fd109145f66e5f68f5c0e6e1f4ff2b86557cdee627ffad6ef77d73f",
+    "model": "6e50e5e1396ef943af925299a558b66c9db81fb153f97312e9eacfe0d19d317e"
+  },
+  "binaries": {},
+  "start_git_sha": "2aa69b902eb684636c60a1724ac1a470b5dd0ee3",
+  "start_time": "2026-12-13T14:46:01.066245+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "2aa69b902eb684636c60a1724ac1a470b5dd0ee3",
+  "end_time": "2026-12-13T14:46:01.336633+00:00",
+  "elapsed_seconds": 0.27403123199997026,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "checks": {
+    "resume": true,
+    "mismatch_rejected": true,
+    "budget_zero": true,
+    "child_timeout": true,
+    "canonical_domains": true
+  },
+  "completed_count": 5,
+  "result_kind": "exact_identity",
+  "limitations": [
+    "RSS sampling is observational, not cgroup enforcement",
+    "Interrupted dispatch conservatively charges reserved budget"
+  ]
+}
