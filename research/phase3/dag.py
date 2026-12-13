@@ -23,7 +23,10 @@ class DAG:
         while stack:
             x=stack.pop()
             if x==0: continue
-            if self.nodes[x][0]=='xor': stack.extend(self.nodes[x][1:]);continue
+            # Preserve exact XOR nodes when flattening would create wide factors.
+            # This changes representation only; it prevents long-interval blowup.
+            if self.nodes[x][0]=='xor' and len(stack)+len(parity)+len(self.nodes[x])-1<=8:
+                stack.extend(self.nodes[x][1:]);continue
             if x in parity:parity.remove(x)
             else:parity.add(x)
         if not parity:return 0

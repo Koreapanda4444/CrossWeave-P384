@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "experiment_id": "projected-count-validation",
+  "manifest": {
+    "planned_count": 4104,
+    "free_bit_cap": 12,
+    "input_model": "reduced-width arithmetic and original P2 carry window"
+  },
+  "manifest_sha256": "ce452107d8268ecb92ddbf7d305f58e8a97d85e69b49471ecc8b931faa9401f0",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "fbc43e46ac009060ae0805406693e7a9c7e7cea5f6dc02ee3b6cf34efedb639d",
+    "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+  },
+  "binaries": {},
+  "start_git_sha": "3f79acf83a29b62b5847a8738df2acaf17076c8a",
+  "start_time": "2026-12-13T15:00:52.966343+00:00",
+  "command": [
+    "research/phase3/check_counting.py"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "3f79acf83a29b62b5847a8738df2acaf17076c8a",
+  "end_time": "2026-12-13T15:00:53.008487+00:00",
+  "elapsed_seconds": 0.04606039899999814,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "exact_count",
+  "completed_count": 4104,
+  "free_assignment_checks": 32768,
+  "cnf_count": {
+    "result_kind": "exact_count",
+    "projected_models": 64,
+    "support_bits": 7,
+    "free_original_bits": 5,
+    "full_numerator": 2048,
+    "denominator": 4096,
+    "auxiliary_variables": 25,
+    "complete": true
+  },
+  "elimination_count": {
+    "result_kind": "exact_count",
+    "numerator": 2048,
+    "denominator": 4096,
+    "probability": "1/2",
+    "elimination_order": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+    ],
+    "max_intermediate_width": 7,
+    "max_factor_entries": 128,
+    "free_original_bits": 5
+  },
+  "p2_controls": [
+    {
+      "initial": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 68
+    },
+    {
+      "initial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 68
+    },
+    {
+      "initial": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 54
+    },
+    {
+      "initial": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 54
+    },
+    {
+      "initial": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 54
+    },
+    {
+      "initial": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 54
+    },
+    {
+      "initial": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 68
+    },
+    {
+      "initial": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "numerator": 39289489618433790105878528,
+      "denominator": 79228162514264337593543950336,
+      "max_factor_states": 68
+    }
+  ],
+  "backend": {
+    "python-sat": "1.8.dev24",
+    "solver": "MiniSat 2.2",
+    "licenses": "PySAT MIT, MiniSat MIT",
+    "documentation": "https://pysathq.github.io/docs/html/api/solvers.html"
+  },
+  "limitations": [
+    "This step validates new adapters; P2 is an existing positive control, not a new result",
+    "No independent UNSAT proof checker is used"
+  ]
+}

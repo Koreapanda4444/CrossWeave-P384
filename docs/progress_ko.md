@@ -159,4 +159,5 @@ git log --reverse --format='%H %s'
 | 76 | `82f2b0239a55c1c0b08470582f021f913485236d` | 새 도메인 8,388,608쌍·공동base1,048,576개 완료; 주변 family8·결합 Fisher family1 사전동결, 4셀[1021416,14091,10208,2861] 및 입력digest 보존 |
 | 77 | `4d9c3f9642a170eb104ad8cf41097286e47883c5` | 실제 좌표변환·두 사건 반례·넓은 부분경계·새 주변/결합 통계와 계수 실패 범위 보고, 정확성/표본/미해결 구분 및 재현 명령 연결 |
 | 78 | `5232960f67872f2a737642acef7278e754224af8` | 공유 a/b·회전AND·carry를 보존한 CNF 관계, 축소 폭6에서12,288쌍 완전열거 및 실제64bit MSB96조건UNSAT; 독립곱 음성대조와 기존P2 회귀 통과 |
-| 79 | 이 행을 포함한 커밋 | 실제384bit paired CNF·전체출력HW totalizer와 가정기반 tightening/loosening; 알려진P0/P1 SAT/UNSAT8조건 BV일치, 모든 중간상태 C/Python 재생 통과 |
+| 79 | `3f79acf83a29b62b5847a8738df2acaf17076c8a` | 실제384bit paired CNF·전체출력HW totalizer와 가정기반 tightening/loosening; 알려진P0/P1 SAT/UNSAT8조건 BV일치, 모든 중간상태 C/Python 재생 통과 |
+| 80 | 이 행을 포함한 커밋 | 실제 역순열과 두 중간상태를 연결, 32쌍 P3/중간구간/P12/P16 C·Python·CNF 대조; 잘못된 차분만의 연결·RC 재시작 거부, XOR폭 제한과 관련 회귀 재검증 |

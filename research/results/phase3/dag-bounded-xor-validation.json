@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "experiment_id": "shared-dag-validation",
+  "manifest": {
+    "planned_count": 350,
+    "states": 70,
+    "intervals": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        12,
+        4
+      ]
+    ],
+    "input_model": "384-bit deterministic full states plus six lane MSB boundaries"
+  },
+  "manifest_sha256": "8bb8d9a2d9fbff1e2b7fc97ce2143fd0ed8a44ce924ce51fd5f3a59ae3ee0b23",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "fbc43e46ac009060ae0805406693e7a9c7e7cea5f6dc02ee3b6cf34efedb639d",
+    "model": "921a5b114da6b621cade940af541becbb9cdea1838ff2c8a7bc1372265d4d946"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1"
+  },
+  "start_git_sha": "3f79acf83a29b62b5847a8738df2acaf17076c8a",
+  "start_time": "2026-12-13T15:00:52.045584+00:00",
+  "command": [
+    "research/phase3/check_dag.py",
+    "build-p3/research/phase3/phase3_worker",
+    "--output",
+    "build-p3/bounded-xor-dag-validation.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "3f79acf83a29b62b5847a8738df2acaf17076c8a",
+  "end_time": "2026-12-13T15:00:52.916131+00:00",
+  "elapsed_seconds": 0.8755739169998833,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "completed_count": 350,
+  "model_sizes": [
+    {
+      "start": 0,
+      "count": 0,
+      "nodes": 386
+    },
+    {
+      "start": 0,
+      "count": 1,
+      "nodes": 3503
+    },
+    {
+      "start": 0,
+      "count": 2,
+      "nodes": 6623
+    },
+    {
+      "start": 0,
+      "count": 3,
+      "nodes": 9740
+    },
+    {
+      "start": 12,
+      "count": 4,
+      "nodes": 12883
+    }
+  ],
+  "negative_controls": [
+    "parallel lane update rejected",
+    "RC removal rejected"
+  ],
+  "limitations": [
+    "Finite four-way comparison; reachability is not exact logical dependence"
+  ]
+}
