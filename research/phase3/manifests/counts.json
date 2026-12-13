@@ -1,0 +1,22 @@
+{
+  "input_model": "384-bit uniform original state; bijective post-even coordinates",
+  "event_order": ["A", "B", "A0B0", "A0B1", "A1B0", "A1B1"],
+  "original_denominator_bits": 384,
+  "max_enumerated_models": 1000,
+  "partition_bits": 4,
+  "partition_solver_seconds": 0.5,
+  "queries": [
+    {"id":"exact-A", "event":0,"mode":"enumerate","seconds":30},
+    {"id":"exact-B", "event":1,"mode":"enumerate","seconds":30},
+    {"id":"exact-00","event":2,"mode":"enumerate","seconds":30},
+    {"id":"exact-01","event":3,"mode":"enumerate","seconds":30},
+    {"id":"exact-10","event":4,"mode":"enumerate","seconds":30},
+    {"id":"exact-11","event":5,"mode":"enumerate","seconds":30},
+    {"id":"partition-A", "event":0,"mode":"partition","seconds":60},
+    {"id":"partition-B", "event":1,"mode":"partition","seconds":60},
+    {"id":"partition-00","event":2,"mode":"partition","seconds":60},
+    {"id":"partition-01","event":3,"mode":"partition","seconds":60},
+    {"id":"partition-10","event":4,"mode":"partition","seconds":60},
+    {"id":"partition-11","event":5,"mode":"partition","seconds":60}
+  ]
+}
