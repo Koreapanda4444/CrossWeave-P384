@@ -155,15 +155,16 @@ jobs:
         run: |
           cmake --build build-phase3 --parallel 2
           ctest --test-dir build-phase3 --output-on-failure
-      - name: Verify archived full component hashes
+      - name: Verify archived result hashes
         run: |
           python - <<'PY'
           import hashlib, json, pathlib
           root = pathlib.Path('research/results/phase3').resolve()
-          index = json.loads((root / 'full-component-index.json').read_text())
-          for name, expected in index['files'].items():
-              path = (root / name).resolve()
-              assert path.is_relative_to(root)
-              assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, name
-          print('Verified', len(index['files']), 'archived full components')
+          for index_name in ('full-component-index.json', 'evidence-index.json'):
+              index = json.loads((root / index_name).read_text())
+              for name, expected in index['files'].items():
+                  path = (root / name).resolve()
+                  assert path.is_relative_to(root)
+                  assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, name
+              print('Verified', len(index['files']), 'files from', index_name)
           PY

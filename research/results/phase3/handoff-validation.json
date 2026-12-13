@@ -1,0 +1,256 @@
+{
+  "status": "complete",
+  "result_kind": "finite_plan_handoff",
+  "baseline_sha": "b6cd6826ca6ac03bb0b5f14c3a1937ee0573defa",
+  "baseline_actual_commits": 76,
+  "last_verified_local_sha_before_closing": "6deb6eccd13ce7ba4b90fa110738c5bf74eadf50",
+  "last_verified_remote_sha_before_closing": "6deb6eccd13ce7ba4b90fa110738c5bf74eadf50",
+  "closing_commit": "resolve by the document-specific git log command; no circular embedded self hash",
+  "expected_actual_commits_after_closing": 110,
+  "logical_steps": [
+    {
+      "plan": 69,
+      "sha": "f521c55d934cffab8be0569bc39c2b6fd2265adc",
+      "title": "docs: define third-phase research scope and execution plan"
+    },
+    {
+      "plan": 70,
+      "sha": "292e5b945c4003574b82b9fe6184426f861120b5",
+      "title": "test: reproduce the completed research baseline"
+    },
+    {
+      "plan": 71,
+      "sha": "cf1fd36683b15ef95ad20b4b5ab42ea6e2ed812d",
+      "title": "feat: add bounded structural research execution"
+    },
+    {
+      "plan": 72,
+      "sha": "f868b295484a041164af57c6e72cfd8c0bcde38b",
+      "title": "feat: represent shared bit-level permutation dependencies"
+    },
+    {
+      "plan": 73,
+      "sha": "3d45fc7d046b9f3bc6eefd3fca1617b45eba6394",
+      "title": "test: validate exact carry and projected counting models"
+    },
+    {
+      "plan": 74,
+      "sha": "1b28556e66c2ead79b830d437d8b5cd7864479a5",
+      "title": "feat: derive reduced expressions for the two p3 projections"
+    },
+    {
+      "plan": 75,
+      "sha": "87d25883acabb5c1a5c1d54fb24c1a60667bfbd7",
+      "title": "test: evaluate exact and bounded p3 event counts"
+    },
+    {
+      "plan": 76,
+      "sha": "82f2b0239a55c1c0b08470582f021f913485236d",
+      "title": "test: confirm p3 events on new paired-state samples"
+    },
+    {
+      "plan": 77,
+      "sha": "4d9c3f9642a170eb104ad8cf41097286e47883c5",
+      "title": "docs: report the mechanism and limits of p3 differentials"
+    },
+    {
+      "plan": 78,
+      "sha": "5232960f67872f2a737642acef7278e754224af8",
+      "title": "feat: encode exact local xor differential constraints"
+    },
+    {
+      "plan": 79,
+      "sha": "3f79acf83a29b62b5847a8738df2acaf17076c8a",
+      "title": "feat: add incremental boolean permutation constraints"
+    },
+    {
+      "plan": 80,
+      "sha": "e0bef0a3cd171b08689ae1e04ca2314e7f86f65c",
+      "title": "feat: connect forward and inverse round constraints"
+    },
+    {
+      "plan": 81,
+      "sha": "915e1da0fd760fc074419d36c1fba7f2c57a4069",
+      "title": "test: compare structural constraints with the prior solver"
+    },
+    {
+      "plan": 82,
+      "sha": "2914e767a42209175b4817c5543d84ddd59a5fb8",
+      "title": "feat: evaluate bounded low-weight differential conditions"
+    },
+    {
+      "plan": 83,
+      "sha": "4a5b691979095598f5298978ab155407309f1a35",
+      "title": "test: verify scoped probability and weight bounds"
+    },
+    {
+      "plan": 84,
+      "sha": "b88a78915ef45a3a9fa017bea761d78e1b35a496",
+      "title": "feat: select structurally motivated projection candidates"
+    },
+    {
+      "plan": 85,
+      "sha": "dc3533800c7e0fa24b0cc25d465b00e18ddbb654",
+      "title": "test: evaluate selected longer-round projections"
+    },
+    {
+      "plan": 86,
+      "sha": "b2069d56a145068ac3522a9f9595a8cdc100a169",
+      "title": "docs: assess the available permutation security bounds"
+    },
+    {
+      "plan": 87,
+      "sha": "455d070c739cd0501babad1a819c4e85966f51d6",
+      "title": "docs: specify correlated-permutation aead security games"
+    },
+    {
+      "plan": 88,
+      "sha": "9e6e450fcaa6346cd2c069e65d0800c4ab0532cf",
+      "title": "feat: implement consistent ideal-mode experiment models"
+    },
+    {
+      "plan": 89,
+      "sha": "6bfd866d82f7786cbb84cc5fb7aa36040064e29a",
+      "title": "test: formalize framing and state-transition conditions"
+    },
+    {
+      "plan": 90,
+      "sha": "43cc23bc382527a08ed1656b72205a47467044d1",
+      "title": "docs: derive conditional privacy and authenticity bounds"
+    },
+    {
+      "plan": 91,
+      "sha": "6b372a89c1355937c1f6bb574ef3386067f8a3df",
+      "title": "test: validate mode lemmas on bounded independent models"
+    },
+    {
+      "plan": 92,
+      "sha": "33ed93787b77f56d767ed47f3ddb0953941f4d8f",
+      "title": "docs: evaluate usage bounds and multi-user accounting"
+    },
+    {
+      "plan": 93,
+      "sha": "de0985104149b88045c5e8b370cee777308d88e9",
+      "title": "docs: assess practical implications for the original aead"
+    },
+    {
+      "plan": 94,
+      "sha": "88e53112a0d813d10c3e3a951d708847600c93b7",
+      "title": "test: isolate fixed-round permutation implementation costs"
+    },
+    {
+      "plan": 95,
+      "sha": "8a8772acdbf326b5cd16a45599b7486b158b7379",
+      "title": "feat: implement compatible fixed-round scalar candidates"
+    },
+    {
+      "plan": 96,
+      "sha": "2a91b02d88d1f943f64331b3b3845fffddc1ed48",
+      "title": "test: evaluate scalar correctness and paired performance"
+    },
+    {
+      "plan": 97,
+      "sha": "3173c81932faef638ad40a3fc63d8f6a21354c04",
+      "title": "feat: adopt the verified fixed-round implementation"
+    },
+    {
+      "plan": 98,
+      "sha": "2060d34bd582e84e832499f77b656726e7a2105b",
+      "title": "test: integrate third-phase evidence and reproducibility checks"
+    },
+    {
+      "plan": 99,
+      "sha": "41c7e783c98f64dcea160fe49310cdf9c2d862da",
+      "title": "docs: assess the cryptographic contribution and evidence"
+    },
+    {
+      "plan": 100,
+      "sha": null,
+      "title": "docs: finalize reproducible third-phase research handoff",
+      "resolution": "git log -1 --format=%H -- docs/phase3_handoff_ko.md"
+    }
+  ],
+  "additional_fix_commits": [
+    {
+      "sha": "2aa69b902eb684636c60a1724ac1a470b5dd0ee3",
+      "title": "fix: preserve the reproduced baseline validation evidence"
+    },
+    {
+      "sha": "6deb6eccd13ce7ba4b90fa110738c5bf74eadf50",
+      "title": "fix: restore artifact retention to the upload configuration"
+    }
+  ],
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "9e99c68c95976afe34ee7aa773759b0c633555b231653f682363bb3bd46bb999",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "fresh_release_ctest": "43/43",
+  "fresh_asan_ubsan_ctest": "43/43",
+  "local_leak_detection": "ptrace failure; excluded locally, remote default sanitizer passed",
+  "ci_last_verified_before_closing": {
+    "sha": "6deb6eccd13ce7ba4b90fa110738c5bf74eadf50",
+    "run_id": 49135978925,
+    "jobs": [
+      {
+        "name": "Exact second-phase regressions",
+        "id": 151149720527,
+        "conclusion": "success"
+      },
+      {
+        "name": "windows-2025 / MSVC",
+        "id": 151149720763,
+        "conclusion": "success"
+      },
+      {
+        "name": "ubuntu-24.04 / gcc",
+        "id": 151149720767,
+        "conclusion": "success"
+      },
+      {
+        "name": "sanitizers",
+        "id": 151149720777,
+        "conclusion": "success"
+      },
+      {
+        "name": "Exact third-phase regressions",
+        "id": 151149720781,
+        "conclusion": "success"
+      },
+      {
+        "name": "macos-15 / clang",
+        "id": 151149720811,
+        "conclusion": "success"
+      },
+      {
+        "name": "ubuntu-24.04 / clang",
+        "id": 151149720829,
+        "conclusion": "success"
+      },
+      {
+        "name": "Manual bounded second-phase campaign",
+        "id": 151149722379,
+        "conclusion": "skipped"
+      }
+    ],
+    "source": "GitHub Actions REST /actions/runs/{id}/jobs; all jobs completed"
+  },
+  "closing_ci": "same workflow triggered by closing SHA; inspect that run after push",
+  "full_groups": "7/7",
+  "full_elapsed_seconds": 1361.7050724740002,
+  "full_observed_tree_peak_rss_bytes": 1606205440,
+  "full_source_tree": "a3603143cae4309c86d20ccd37eb02128b913bd6",
+  "full_archive_verified_files": 9,
+  "algorithm_changed": false,
+  "public_api_changed": false,
+  "implementation_decision": "adopted; confirmation1.7121142349978025x",
+  "unresolved": [
+    "P3 exact probabilities",
+    "useful long-round full-domain bounds",
+    "complete privacy/authentication bounds for original mode"
+  ],
+  "full_round_security_established": false,
+  "practical_use_recommended": false,
+  "external_independent_cryptographic_review": "not performed",
+  "research_code_changed_after_frozen_full": false
+}

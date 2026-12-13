@@ -180,4 +180,5 @@ git log --reverse --format='%H %s'
 | 97 | `3173c81932faef638ad40a3fc63d8f6a21354c04` | 사전확인기준 충족 후보A 생산반영·새core da64374·수식/API호환 보존; 반영후38/38·독립대조·witness/부분공간 재생과 새동일host OpenSSL API12조건 완료 |
 | 98 | `2060d34bd582e84e832499f77b656726e7a2105b` | 새Git없는소스 Release/ASan-UBSan43/43·실제SIGINT/별도session자식/RSS·resume식별자·archive 통과; full7/7 1361.705초·peak1,606,205,440B·80질의미해결과7메모리unknown 보존; Linux3차CI 추가 |
 | 99 | `41c7e783c98f64dcea160fe49310cdf9c2d862da` | 1/2차 대비 새 구조·동시사건·CNF 비용·범위계수·조건부모드·1.712배 구현 개선을 증거별 평가; 실제R안전성/정확P3/긴라운드경계 미해결과 문헌·외부검토 한계 명시 |
-| 99 | 이 행을 포함한 커밋 | CI 실행 블록에 섞인 보관 기간 설정을 upload-artifact 위치로 복구; 원격43/43·9/9 통과 로그 및 수정 블록 실제 실행 보존 |
+| 99 | `6deb6eccd13ce7ba4b90fa110738c5bf74eadf50` | CI 실행 블록에 섞인 보관 기간 설정을 upload-artifact 위치로 복구; 원격43/43·9/9 통과 로그 및 수정 블록 실제 실행 보존 |
+| 100 | 이 행을 포함한 커밋 | 69–100↔SHA·별도수정2개·실제110개 이력 인계; 7개 자동CI 성공/수동skipped·새소스43/43·full7/7·증거52개 해시·한영README 검증; 최종 SHA는 문서 commit으로 해소 |
