@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "experiment_id": "fixed-round-candidate-initial-validation",
+  "manifest": {
+    "input_model": "isolated candidate; public API, all prefix comparisons and archived witnesses",
+    "planned_count": 14680
+  },
+  "manifest_sha256": "c323315eafaded25813e8236a91a9dce219bcea0f47b9fdedc0fd03dfe25a5ed",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "af3c04d1755b5d1bb4784fad2c1eba9a80d8d673f2c1df124c533c9fece753bc",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_candidate_worker": "676d6c41b6c359dbb67e828d5fb4a1dd48c8851e0c92684cf6ec9016e8617f97",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/CMakeFiles/phase3_baseline.dir/baseline_p384.c.o": "0309fc7fcf26838988e87020a0899b140fb3262fcee17d0fadba964b2478a4a1",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/CMakeFiles/phase3_candidate.dir/fixed_candidate.c.o": "a4d9bf9b51993456972e150222e2c952dfeb34d9b0ac5be3890562b05aed8f38"
+  },
+  "start_git_sha": "88e53112a0d813d10c3e3a951d708847600c93b7",
+  "start_time": "2026-12-13T15:43:37.499039+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "88e53112a0d813d10c3e3a951d708847600c93b7",
+  "end_time": "2026-12-13T15:43:37.505149+00:00",
+  "elapsed_seconds": 0.01282937399992079,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "completed_count": 14680,
+  "public_permutation_comparisons": 13472,
+  "public_aead_comparisons": 400,
+  "argument_contract_cases": 799,
+  "private_model": {
+    "schema_version": 1,
+    "experiment_id": "phase2-model-check",
+    "manifest_hash": "7440e92179992ac0a9a019eea0ea3173469918d8aa11cf698f9642f6dc651b77",
+    "manifest": {
+      "input_model": "fixed boundary/carry and domain-separated deterministic full-state inputs; BV64",
+      "dataset_id": "model-check-v1",
+      "round_start": null,
+      "round_count": null,
+      "intervals": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          0
+        ]
+      ],
+      "planned_count": 1176,
+      "options": {
+        "solver": "concrete simplification; no SAT query"
+      }
+    },
+    "git_sha": "88e53112a0d813d10c3e3a951d708847600c93b7",
+    "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool_fingerprint": "edbf3d58f15fc6d28a73fb4f722ee04d848310eef7fb456b3c06575312d306f3",
+    "round_start": null,
+    "round_count": null,
+    "input_model": "fixed boundary/carry and domain-separated deterministic full-state inputs; BV64",
+    "dataset_id": "model-check-v1",
+    "seed": "0x4357504832303236",
+    "planned_count": 1176,
+    "completed_count": 1176,
+    "query_count": 0,
+    "status": "complete",
+    "stop_reason": "finite manifest completed",
+    "elapsed_seconds": 4.5676571399999375,
+    "peak_memory_bytes": 43753472,
+    "compiler_or_solver_version": {
+      "solver": "5.4.1.0",
+      "python": "3.12.16"
+    },
+    "options": {
+      "solver": "concrete simplification; no SAT query"
+    },
+    "counts_or_witness": {
+      "three_way_states": 1176,
+      "constants_checked": 32,
+      "invalid_interval_cases": 5,
+      "truncated_record_rejected": true
+    },
+    "statistical_family": null,
+    "log_p": null,
+    "limitations": [
+      "Finite implementation comparison, not a universal equivalence proof",
+      "Widths 4/8 only validate arithmetic semantics, not cipher strength",
+      "Peak memory measures this Python process, not child C processes; unavailable on Windows",
+      "No full-round security or AEAD attack claim"
+    ]
+  },
+  "legacy_archive": {
+    "status": "complete",
+    "positive_witnesses": 9,
+    "query_bindings_verified": true,
+    "negative_control_rejected": true,
+    "positive_fixture_not_mutated": true
+  },
+  "generated_source_sha256": "f03d22e70d67acda106046485cdd0768ff91f6031daa799c06fdc195365feb8d",
+  "frozen_baseline_source_sha256": "37af44f52b04e53b5b7fb88bbf741118b8388515167dc8cb16ca5ee06b20f748",
+  "full_regression_status": "not_run until step96",
+  "production_core_changed": false,
+  "object_text": {
+    "baseline": 4905,
+    "candidate": 9785
+  },
+  "limitations": [
+    "Smoke latencies do not authorize adoption",
+    "All original per-round scratch cleanup and final state cleanup calls are preserved"
+  ]
+}

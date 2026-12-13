@@ -174,4 +174,5 @@ git log --reverse --format='%H %s'
 | 91 | `6b372a89c1355937c1f6bb574ef3386067f8a3df` | 새toy P64/Q32표·16,384짧은조합·49,152오류tag·독립전이147,456조건 검증; 재사용tag의 실패조건화 반례 보존, 내부교차검토와 외부검토/실제폭증명을 구분 |
 | 92 | `33ed93787b77f56d767ed47f3ddb0953941f4d8f` | 공유table qP/sigma·독립사용자 key충돌의 정확유리수 회계 검증; 완전모드경계 부재로 2^-32/48/64 사용량역산 not_run·실제키수명한도 미발행 |
 | 93 | `de0985104149b88045c5e8b370cee777308d88e9` | H1–H5의 nonce/IV/key/capacity·관측·전체경로 장벽 평가; P3의존성/부분공간/자유전이 반례를 기본게임공격으로 세지 않고 0질의·not_run 및 R경계 미확보 보존 |
-| 94 | 이 행을 포함한 커밋 | GCC/Clang 실제Release 생성코드·8전체API profile·분리micro5×5 비용 측정; 단일상수회전 후보A·9ABBA×2·99%/10%하한·코드크기2배 기준을 구현전 동결 |
+| 94 | `88e53112a0d813d10c3e3a951d708847600c93b7` | GCC/Clang 실제Release 생성코드·8전체API profile·분리micro5×5 비용 측정; 단일상수회전 후보A·9ABBA×2·99%/10%하한·코드크기2배 기준을 구현전 동결 |
+| 95 | 이 행을 포함한 커밋 | portableC11 상수라운드 후보A 격리·생성기일치 검증; 순열13,472/AEAD400/인자799·private1176·보관witness9 통과, baseline4905B/candidate9785B 및 binary/source동결; 생산코어 유지 |
