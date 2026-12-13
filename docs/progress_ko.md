@@ -149,4 +149,5 @@ git log --reverse --format='%H %s'
 | 계획 | 커밋 | 검증 근거 |
 | --- | --- | --- |
 | 69 | `f521c55d934cffab8be0569bc39c2b6fd2265adc` | 기준 main 76개 이력·69개 규범/코어/벡터/설치/2차 증거 파일 SHA256 확인, 명세 원문 보관; 검증 실행은 70번에서 수행 |
-| 70 | 이 행을 포함한 커밋 | 새 GCC14.2/OpenSSL3.5.10 Release·ASan/UBSan37/37, 순열13472/AEAD400/보관witness9, 설치·Python없이library검사 통과; 기준원격CI6success |
+| 70 | `292e5b945c4003574b82b9fe6184426f861120b5` | 새 GCC14.2/OpenSSL3.5.10 Release·ASan/UBSan37/37, 순열13472/AEAD400/보관witness9, 설치·Python없이library검사 통과; 기준원격CI6success |
+| 70 | 이 행을 포함한 커밋 | 70번 검증로그 SHA256·도구버전·LSan ptrace실패와 실제 완료량 기록 복구; 기록작성 경로오류를 별도 수정 |

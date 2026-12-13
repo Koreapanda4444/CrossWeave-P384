@@ -1,0 +1,27 @@
+{
+  "start_git_sha": "f521c55d934cffab8be0569bc39c2b6fd2265adc",
+  "end_git_sha": "292e5b945c4003574b82b9fe6184426f861120b5",
+  "result_kind": "sample_observation",
+  "status": "complete",
+  "release_ctest": "37/37",
+  "asan_ubsan_ctest": "37/37",
+  "independent_permutation_cases": 13472,
+  "independent_aead_cases": 400,
+  "archive_witnesses": 9,
+  "installed_consumer": true,
+  "python_disabled_library_only_consumer": true,
+  "local_lsan": "full suite detect_leaks=0; separate detect_leaks=1 probe failed with ptrace limitation",
+  "versions": {
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "python": "3.12.16"
+  },
+  "logs_sha256": {
+    "release": "ed67e380b5322ef8ab517a4f635e17e755bcd75470a16784e677dea9a45a35a4",
+    "sanitizers": "afc93675c3827b2357f80064daa4ec3aac4ed01083752f49c0439d631e7bc898"
+  },
+  "lsan_probe_sha256": "a6d55f753cfe63b1b3fbe0062b8500cd80b9960f92ad3ef64bd5fa94b454ad1e",
+  "remote_baseline_ci_run": 47147640164,
+  "remote_baseline_ci": "six success; manual full skipped; not new phase-three CI",
+  "record_correction": "70 validation completed before commit; record writer relative path failed; this separate fix restores actual log-bound summary"
+}
