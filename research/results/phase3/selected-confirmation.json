@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "experiment_id": "selected-longer-round-confirmation",
+  "manifest": {
+    "input_model": "uniform original states; delta/output-mask parity",
+    "rounds": [
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "max_per_round": 4,
+    "datasets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "samples_per_cell": 1048576,
+    "source_sha256": {
+      "p3-reductions.json": "5e9e204d6b8642c13f664736565f3c08c221b73e059ef687a3a4f104c9399962",
+      "solver-comparison.json": "4bcd42f12c9681ad27df644ea5f912b0272b93b165f150a33f4ce7b4151a2e62",
+      "solver-longer.json": "3921aaa85d6d94e95d42ab6b3624505ba032075153fcd6154a20faf833581111",
+      "scoped-bounds.json": "2cf47fcbc5e8f9ee89b6c1067ca3b4ce9c2035f7fb5627cfb2b24b7e1d5a1b82"
+    },
+    "criterion": "an exact projected relation or verified intermediate condition at the selected actual interval; no isolated full-state assignment",
+    "selected": [],
+    "family_cells": 0,
+    "planned_pairs": 0
+  },
+  "manifest_sha256": "e451de048fa731daef68ff4cd8ff13e28c37e15239923861a5c560da78072a3a",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "8586fb431fa557abded9ae0c3c5b18aef00f42a408e14d9ac6bf3d125ccff786",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "b88a78915ef45a3a9fa017bea761d78e1b35a496",
+  "start_time": "2026-12-13T15:28:02.092813+00:00",
+  "command": [
+    "research/phase3/selected_confirmation.py"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "b88a78915ef45a3a9fa017bea761d78e1b35a496",
+  "end_time": "2026-12-13T15:28:02.095905+00:00",
+  "elapsed_seconds": 0.007478911000362132,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "not_run",
+  "planned_count": 0,
+  "completed_count": 0,
+  "statistical_family": null,
+  "reason": "No structurally supported projection hypothesis at any frozen longer round",
+  "selection_controls": {
+    "cap_and_deterministic_ties": true,
+    "point_only_rejected": true,
+    "unverified_provenance_rejected": true,
+    "synthetic_records_are_not_research_candidates": true
+  },
+  "random_filler_used": false,
+  "limitations": [
+    "No longer-round non-significance or security claim is made from zero tests"
+  ]
+}
