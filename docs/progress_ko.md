@@ -170,4 +170,5 @@ git log --reverse --format='%H %s'
 | 87 | `455d070c739cd0501babad1a819c4e85966f51d6` | R/I-Q/I-PQ의 공유table·합성역순서·LR/INT·nonce/반복검증/재생제외·다중사용자 규칙과 qE/qV/qP/qQ/sigma/u 동결; 공개고정순열의 이상화환원 한계 명시 |
 | 88 | `9e6e450fcaa6346cd2c069e65d0800c4ab0532cf` | 384bit 단일P sparse lazy table·실제Q/독립Q·합성역순서와 실제AEAD전이 모델;108경계조건·R C/Python36건·Q64건·toy512건·LR/nonce/재생제외 통과 |
 | 89 | `6bfd866d82f7786cbb84cc5fb7aa36040064e29a` | 프레이밍961개·독립전이147,456조건·실제384bit256건 검증, 길이다른 단일전이의 자유상태 합류반례 C/Python 보존; 숨은K 도달·완성경로·위조와 구분 |
-| 90 | 이 행을 포함한 커밋 | 상관P/Q의 fresh-output tag fiber·TV·관측전key-hit 국소정리 도출; 실패검증반복/적응이력/합류·공유table Bad항 미상계로 완전privacy/auth 경계 미해결 명시 |
+| 90 | `43cc23bc382527a08ed1656b72205a47467044d1` | 상관P/Q의 fresh-output tag fiber·TV·관측전key-hit 국소정리 도출; 실패검증반복/적응이력/합류·공유table Bad항 미상계로 완전privacy/auth 경계 미해결 명시 |
+| 91 | 이 행을 포함한 커밋 | 새toy P64/Q32표·16,384짧은조합·49,152오류tag·독립전이147,456조건 검증; 재사용tag의 실패조건화 반례 보존, 내부교차검토와 외부검토/실제폭증명을 구분 |

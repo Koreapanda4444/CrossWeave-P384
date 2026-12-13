@@ -53,3 +53,21 @@ AEAD 관측 이전에 공개 table 접근만 한 이력은 숨은 독립 K와 �
 아직 처리하지 못한 항은 AEAD 관측 뒤 숨은 key-input 적중, 도달 가능한 capacity 합류, reused final entry의 조건부 tag 분포, 공개 역질의의 노출 및 사용자 간 공유-table 사건이다. 각 개별 항의 상계가 없으므로 capacity256의 birthday 수나 tag128의 추측확률을 전체 모드 보안식으로 발행하지 않는다. I-PQ를 더 강한 이상화로 분리해도 이 누락을 해결했다고 주장할 수 없다. 완전한 privacy 환원과 두 이상화의 완전한 authenticity 정리는 모두 미해결이다.
 
 `mode-proof-attempt.json`과 `mode_bounds.py`는 정확 유리수 계산·표본공간 경계 및 이 국소 정리를 보존한다. 수학적 논증과 소형 검사는 외부 독립 감사나 기계 검증된 전체 정리의 대체물이 아니다.
+
+## 독립 계산 절차와 축소 모형 검토
+
+8bit toy는 rate/key/nonce/tag가 각각2bit, capacity6bit, IV4bit인 별도 규격이다. Q는 rotate3 XOR0xa7 또는 독립 lazy permutation이다. 실제 구조와 공통인 것은 공유 P, Q∘P, XOR key 주입, full/tail 후 P 호출, ciphertext 대입, 항상 실행하는 빈 tail, tag projection이다. 상태 폭·IV 비율·domain 상수·실제 Q의 ARX 구조·carry 및 공격 복잡도는 동형이 아니다.
+
+| 항목 | 실제 모드 | 독립 toy |
+| --- | --- | --- |
+| state/rate/capacity | 384/128/256bit | 8/2/6bit |
+| key/nonce/tag | 각각128bit | 각각2bit |
+| IV | 128bit 고정 | 4bit 고정 |
+| domain | 실제0x11/12/21/22/31 | 별도3bit 값1..5 |
+| Q | 실제r12..15 | rotate3 XOR0xa7 또는 독립 랜덤표 |
+
+I-Q32개와 I-PQ32개 실험의 P64표/Q32표, 총96개 새 표를 사용했다. 각 key4개·nonce4개·AD4종·메시지4종의16,384개 짧은 조합을 검사했다. 49,152개 잘못된 tag를 거부했고, 공유 table의 전체256점 forward/inverse 일관성과 잘못된 역합성 순서의 반례를 확인했다. 별도6bit 전이147,456조건과961프레임을 합친 주 조합 수는164,801개로2^18 이하이다. 이것은 실제 모든 AEAD 이력의 전수 검사가 아니다.
+
+두 번째 검토 절차는 같은 tag에 반복 검증한 뒤의 조건부 분포를 직접 열거했다. 균등2bit 숨은 tag에 서로 다른 실패 guess를0/1/2/3개 본 후 다음 성공확률은 각각1/4,1/3,1/2,1이다. 새 tag의1/4를 모든 재사용 시도에 그대로 적용하는 주장은 첫 실패 뒤 이미 틀린다. 이 최초 실패 전제의 반례를 `mode-independent-review.json`에 보존했다. 이를 실제 CrossWeave 공격으로 발표하지 않는다.
+
+비트별 좌표 조건과 정수 state map, 새 출력 fiber 계수와 별도 latent-tag 조건부 열거를 대조했다. 이는 내부 계산 절차의 교차 검토이며 외부 전문가 검토를 받았다는 의미가 아니다. 국소 정리의 전제가 유지되는 실제 이력의 확률은 여전히 상계하지 못했다.
