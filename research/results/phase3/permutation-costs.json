@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "experiment_id": "fixed-round-implementation-costs",
+  "manifest": {
+    "planned_count": 33,
+    "input_model": "inclusive fullAPI profile8conditions and five fixed micro-costs\u00d7five samples; exploratory, not adoption measurements"
+  },
+  "manifest_sha256": "be4519c4add35db94c35f7c31135cfea3262a15d32f74f584d82e93809705090",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "49f7f5b432ded65be92c63f97ff22682b8d6815ad501ebd799f040bc709b3e8b",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/CMakeFiles/crossweave.dir/src/crossweave_p384.c.o": "24e13d01b39fadfc99104f95a7f13e7a2d614869eefad91e1676652bdc4da6cb",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3-clang-baseline/CMakeFiles/crossweave.dir/src/crossweave_p384.c.o": "ff71767cf3c76d9a052b78f879ce89a2267432460f3f8998200c541ed1167864"
+  },
+  "start_git_sha": "de0985104149b88045c5e8b370cee777308d88e9",
+  "start_time": "2026-12-13T15:41:25.202678+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "de0985104149b88045c5e8b370cee777308d88e9",
+  "end_time": "2026-12-13T15:41:25.224326+00:00",
+  "elapsed_seconds": 0.027686948999871674,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "completed_count": 33,
+  "profile": {
+    "boundary": "complete one-shot AEAD; inclusive overlapping wrapper timers",
+    "rows": [
+      {
+        "message_bytes": 16,
+        "ad_bytes": 32,
+        "operation": "encrypt",
+        "p12_calls": 5,
+        "p16_calls": 2,
+        "clean_calls": 102,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 6670.0,
+        "permutation_inclusive_ns": 6150.0,
+        "clean_inclusive_ns": 2372.001,
+        "alloc_inclusive_ns": 30.0,
+        "free_inclusive_ns": 80.0,
+        "validation_inclusive_ns": 30.0
+      },
+      {
+        "message_bytes": 16,
+        "ad_bytes": 32,
+        "operation": "decrypt",
+        "p12_calls": 5,
+        "p16_calls": 2,
+        "clean_calls": 102,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 7270.0,
+        "permutation_inclusive_ns": 6139.0,
+        "clean_inclusive_ns": 2394.001,
+        "alloc_inclusive_ns": 20.0,
+        "free_inclusive_ns": 70.0,
+        "validation_inclusive_ns": 50.0
+      },
+      {
+        "message_bytes": 1024,
+        "ad_bytes": 32,
+        "operation": "encrypt",
+        "p12_calls": 68,
+        "p16_calls": 2,
+        "clean_calls": 921,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 59228.0,
+        "permutation_inclusive_ns": 57056.0,
+        "clean_inclusive_ns": 21621.997,
+        "alloc_inclusive_ns": 30.0,
+        "free_inclusive_ns": 110.0,
+        "validation_inclusive_ns": 40.0
+      },
+      {
+        "message_bytes": 1024,
+        "ad_bytes": 32,
+        "operation": "decrypt",
+        "p12_calls": 68,
+        "p16_calls": 2,
+        "clean_calls": 921,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 59269.0,
+        "permutation_inclusive_ns": 57084.999,
+        "clean_inclusive_ns": 21592.999,
+        "alloc_inclusive_ns": 30.0,
+        "free_inclusive_ns": 101.0,
+        "validation_inclusive_ns": 31.0
+      },
+      {
+        "message_bytes": 16384,
+        "ad_bytes": 32,
+        "operation": "encrypt",
+        "p12_calls": 1028,
+        "p16_calls": 2,
+        "clean_calls": 13401,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 1084396.0,
+        "permutation_inclusive_ns": 1056074.006,
+        "clean_inclusive_ns": 487991.003,
+        "alloc_inclusive_ns": 60.0,
+        "free_inclusive_ns": 611.0,
+        "validation_inclusive_ns": 170.0
+      },
+      {
+        "message_bytes": 16384,
+        "ad_bytes": 32,
+        "operation": "decrypt",
+        "p12_calls": 1028,
+        "p16_calls": 2,
+        "clean_calls": 13401,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 921924.0,
+        "permutation_inclusive_ns": 891164.001,
+        "clean_inclusive_ns": 368691.002,
+        "alloc_inclusive_ns": 50.0,
+        "free_inclusive_ns": 621.0,
+        "validation_inclusive_ns": 30.0
+      },
+      {
+        "message_bytes": 1048576,
+        "ad_bytes": 32,
+        "operation": "encrypt",
+        "p12_calls": 65540,
+        "p16_calls": 2,
+        "clean_calls": 852057,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 62752126.0,
+        "permutation_inclusive_ns": 60530222.976,
+        "clean_inclusive_ns": 22021849.895,
+        "alloc_inclusive_ns": 8713.0,
+        "free_inclusive_ns": 72698.0,
+        "validation_inclusive_ns": 310.0
+      },
+      {
+        "message_bytes": 1048576,
+        "ad_bytes": 32,
+        "operation": "decrypt",
+        "p12_calls": 65540,
+        "p16_calls": 2,
+        "clean_calls": 852057,
+        "allocation_calls": 1,
+        "free_calls": 1,
+        "validation_calls": 1,
+        "total_ns": 62323567.0,
+        "permutation_inclusive_ns": 59861764.968,
+        "clean_inclusive_ns": 21557021.919,
+        "alloc_inclusive_ns": 381.0,
+        "free_inclusive_ns": 36524.0,
+        "validation_inclusive_ns": 261.0
+      }
+    ]
+  },
+  "micro": {
+    "iterations": 16384,
+    "samples": [
+      {
+        "mode": "serialization_xor_cleanup",
+        "ns": [
+          8.715,
+          10.923,
+          11.587,
+          8.742,
+          8.739
+        ]
+      },
+      {
+        "mode": "rounds12_cleanup",
+        "ns": [
+          232.293,
+          192.263,
+          189.951,
+          202.081,
+          202.71
+        ]
+      },
+      {
+        "mode": "rounds16_cleanup",
+        "ns": [
+          267.712,
+          258.097,
+          265.687,
+          271.418,
+          254.807
+        ]
+      },
+      {
+        "mode": "permute12",
+        "ns": [
+          213.786,
+          204.494,
+          214.577,
+          208.83,
+          204.903
+        ]
+      },
+      {
+        "mode": "permute16",
+        "ns": [
+          275.649,
+          293.67,
+          276.649,
+          276.42,
+          281.209
+        ]
+      }
+    ],
+    "checksum": 964392133315679237
+  },
+  "micro_medians": {
+    "serialization_xor_cleanup": 8.742,
+    "rounds12_cleanup": 202.081,
+    "rounds16_cleanup": 265.687,
+    "permute12": 208.83,
+    "permute16": 276.649
+  },
+  "compiled": {
+    "GCC": {
+      "object_sha256": "24e13d01b39fadfc99104f95a7f13e7a2d614869eefad91e1676652bdc4da6cb",
+      "disassembly_sha256": "1fa176e4e8210c3a098f0c4981cd2562f174b8503f7b8c343092ab6d88146b8b",
+      "flags": "# CMAKE generated file: DO NOT EDIT!\n# Generated by \"Unix Makefiles\" Generator, CMake Version 4.5\n\n# compile C with /usr/bin/cc\nC_DEFINES = \n\nC_INCLUDES = -I/workspace/scratch/adcc48dc4c60/CrossWeave-P384/include -I/workspace/scratch/adcc48dc4c60/CrossWeave-P384/src\n\nC_FLAGS = -O3 -DNDEBUG -std=c11 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -Werror\n\n",
+      "variable_rotate_occurrences": 28,
+      "text_size_output": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n   4905\t      0\t      0\t   4905\t   1329\t/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/CMakeFiles/crossweave.dir/src/crossweave_p384.c.o\n"
+    },
+    "Clang": {
+      "object_sha256": "ff71767cf3c76d9a052b78f879ce89a2267432460f3f8998200c541ed1167864",
+      "disassembly_sha256": "53a6e3d780b92a42a667c5d5f7eccbed61675372386146ddbc6cc3c860f42dce",
+      "flags": "# CMAKE generated file: DO NOT EDIT!\n# Generated by \"Unix Makefiles\" Generator, CMake Version 4.5\n\n# compile C with /workspace/scratch/adcc48dc4c60/p3_helpers/clang-cc\nC_DEFINES = \n\nC_INCLUDES = -I/workspace/scratch/adcc48dc4c60/CrossWeave-P384/include -I/workspace/scratch/adcc48dc4c60/CrossWeave-P384/src\n\nC_FLAGS = -O3 -DNDEBUG -std=c11 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -Werror\n\n",
+      "variable_rotate_occurrences": 16,
+      "text_size_output": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n   2291\t      0\t      0\t   2291\t    8f3\t/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3-clang-baseline/CMakeFiles/crossweave.dir/src/crossweave_p384.c.o\n"
+    }
+  },
+  "initial_micro_during_dependency_setup": {
+    "iterations": 16384,
+    "samples": [
+      {
+        "mode": "serialization_xor_cleanup",
+        "ns": [
+          8.935,
+          8.99,
+          8.974,
+          9.724,
+          8.968
+        ]
+      },
+      {
+        "mode": "rounds12_cleanup",
+        "ns": [
+          207.935,
+          206.335,
+          202.726,
+          219.916,
+          206.321
+        ]
+      },
+      {
+        "mode": "rounds16_cleanup",
+        "ns": [
+          259.1,
+          295.661,
+          263.664,
+          309.388,
+          299.306
+        ]
+      },
+      {
+        "mode": "permute12",
+        "ns": [
+          232.568,
+          200.699,
+          210.934,
+          221.923,
+          217.93
+        ]
+      },
+      {
+        "mode": "permute16",
+        "ns": [
+          301.875,
+          273.108,
+          281.79,
+          293.129,
+          314.891
+        ]
+      }
+    ],
+    "checksum": 964392133315679237
+  },
+  "clang_version": "clang version 22.1.8\nTarget: x86_64-unknown-linux6.18.64-gnu2.41.0\nThread model: posix\nInstalledDir: /home/agent/.local/lib/python3.12/site-packages/ziglang\n",
+  "candidate_manifest_sha256": "b1301bd10ab53491444f8c50375116be8764220863e7d951b01a505587d75e22",
+  "limitations": [
+    "Inclusive wrapper timings overlap; do not sum percentages",
+    "Serialization cost includes fixed XOR/checksum and cleanse bookkeeping",
+    "Round-only loops preserve state between iterations and exclude final per-permutation state cleanup",
+    "Clang22 bundled inZig0.17.1 uses its reported native target, not identicalGCC codegen options"
+  ]
+}

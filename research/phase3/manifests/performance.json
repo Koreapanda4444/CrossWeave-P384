@@ -1,0 +1,36 @@
+{
+  "candidate_count": 1,
+  "candidate": "A: generated constant rotations in16 public round cases; sequential lanes retained; all original round scratch/state cleanse calls preserved",
+  "candidate_B": "not created: serialization/bookkeeping small; no distinct compatible state-format hypothesis beyondA",
+  "blocks": 9,
+  "order": [
+    "A",
+    "B",
+    "B",
+    "A"
+  ],
+  "message_bytes": [
+    16,
+    1024,
+    16384,
+    1048576
+  ],
+  "ad_bytes": 32,
+  "operations": [
+    "encrypt",
+    "decrypt"
+  ],
+  "bootstrap_seed": 4852435394542849871,
+  "bootstrap_repetitions": 20000,
+  "confidence": 0.99,
+  "geometric_lower_min": 1.1,
+  "condition_lower_min": 0.97,
+  "max_text_ratio": 2.0,
+  "run_seconds": 430,
+  "candidate_total_measurement_seconds": 900,
+  "total_performance_group_seconds": 1800,
+  "pilot": "separate nineABBA; never used to authorize adoption",
+  "confirmation": "new nineABBA on frozen identical source/binaries; no repeating for low performance",
+  "input_model": "canonical phase3 performance case -> first16SHAKE bytes test key; per-invocation newcase; nonce counter unique inside invocation; fixed public plaintext/ad patterns in benchmark.c",
+  "worker_policy": "No other research workers during measurement"
+}
