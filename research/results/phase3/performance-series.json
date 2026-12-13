@@ -1,0 +1,72 @@
+{
+  "status": "complete",
+  "executions": [
+    {
+      "phase": "pilot",
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 77.56908299899987,
+        "peak_rss_bytes": 24608768,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/performance.py",
+          "--baseline",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_baseline_benchmark",
+          "--candidate",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_candidate_benchmark",
+          "--baseline-object",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/CMakeFiles/phase3_baseline.dir/baseline_p384.c.o",
+          "--candidate-object",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/CMakeFiles/phase3_candidate.dir/fixed_candidate.c.o",
+          "--manifest",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/manifests/performance.json",
+          "--phase",
+          "pilot",
+          "--output",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/results/phase3/performance-pilot.json",
+          "--checkpoint",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/performance-series/pilot.checkpoint.json"
+        ],
+        "log_sha256": "b4e043978b43720951777768204de8d44c15f07e636dd8377e1f3a52039aa9b0"
+      }
+    },
+    {
+      "phase": "confirmation",
+      "execution": {
+        "status": "complete",
+        "stop_reason": "command finished",
+        "exit_code": 0,
+        "elapsed_seconds": 76.96116793099918,
+        "peak_rss_bytes": 25219072,
+        "memory_method": "50ms Linux /proc PPid tree sampling; possible overshoot; unsupported elsewhere",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/performance.py",
+          "--baseline",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_baseline_benchmark",
+          "--candidate",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_candidate_benchmark",
+          "--baseline-object",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/CMakeFiles/phase3_baseline.dir/baseline_p384.c.o",
+          "--candidate-object",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/CMakeFiles/phase3_candidate.dir/fixed_candidate.c.o",
+          "--manifest",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/manifests/performance.json",
+          "--phase",
+          "confirmation",
+          "--output",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/results/phase3/performance-confirmation.json",
+          "--checkpoint",
+          "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/performance-series/confirmation.checkpoint.json"
+        ],
+        "log_sha256": "11c60f4c125e52f3f86301f18150b0906279fcd87e50d8227c211678b1c67f77"
+      }
+    }
+  ],
+  "elapsed_seconds": 154.53159159900042,
+  "measurement_repetition_after_low_performance": false,
+  "selection_source": "confirmation only"
+}

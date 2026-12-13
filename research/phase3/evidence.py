@@ -71,7 +71,7 @@ class Record:
                          seed=hex(SEED), versions={'python':platform.python_version(),
                            'z3-solver':importlib.metadata.version('z3-solver'),
                            'python-sat':importlib.metadata.version('python-sat')},
-                         memory_method='process-tree RSS observation, not cgroup enforcement')
+                         memory_method='not measured by this record; associated external execution records explicitly report any sampled tree RSS')
 
     def finish(self, data, status='complete', reason='finite plan completed'):
         return dict(self.base, end_git_sha=git(), end_time=datetime.now(timezone.utc).isoformat(),

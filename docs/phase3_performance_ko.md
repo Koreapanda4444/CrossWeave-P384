@@ -6,8 +6,31 @@
 
 GCC14.2와 Zig0.17.1에 포함된 Clang22.1.8의 실제 Release object·옵션·disassembly SHA256을 기록했다. 기존 코드에는 공개 r/i 계산에 따른 modulo용 multiply/shift와 variable rotate가 남는다. Clang의 native target과 GCC 기본 target을 같은 compiler 설정으로 비교하지 않는다.
 
-이를 근거로 A 한 개, 공개16라운드의 상수 rotate 및 순차 lane 갱신 후보만 평가한다. 기존 규범·정리 호출·word/byte 계약은 유지한다. serialization/bookkeeping은 rounds에 비해 작고 A가 이미 lane 표현을 다루므로 독립 근거 없는 B를 만들지 않는다. 구현은95번에서 격리하며 이 문단은 결과를 미리 채택하지 않는다.
+이를 근거로 A 한 개, 공개16라운드의 상수 rotate 및 순차 lane 갱신 후보만 평가한다. 기존 규범·정리 호출·word/byte 계약은 유지한다. serialization/bookkeeping은 rounds에 비해 작고 A가 이미 lane 표현을 다루므로 독립 근거 없는 B를 만들지 않는다. 95번에서 연구 전용으로 격리 구현했다. 이 비용 기준만으로 미리 채택하지 않았다.
 
 `manifests/performance.json`을 후보 구현·측정 전에 동결했다. 후보 하나의9ABBA pilot와 별도9ABBA 확인, AD32·메시지16/1024/16384/1048576의 암호화/정상복호8조건, 동일 block index를 함께 재표집하는 seed 고정20,000회 paired bootstrap99%다. pilot은 채택에 쓰지 않는다. 확인 기하평균 하한≥1.10, 모든 조건의 pointwise 하한≥0.97, object text≤2배, 정확성/계약/설치/sanitizer 검증 모두 통과해야 채택한다. 낮은 성능으로 기준을 완화하거나 확인을 반복하지 않는다. 후보 측정 합계900초·전체 성능 그룹1800초 상한이며 다른 연구 worker 종료 뒤 측정한다.
 
 실제 비용과 compiler artifact 근거는 `permutation-costs.json`에 있다. 하드웨어별 SIMD/어셈블리나 기존 schedule-table·LE64 블록 경로를 새 후보로 재제출하지 않는다.
+
+## 전체 정확성·안전성 검증과 확인 실측
+
+후보를 실제 생산 라이브러리 자리에 넣은 새 소스 사본에서 Release38/38·ASan/UBSan38/38, 순열13,472·AEAD400 독립 대조, 보관 witness9개, 모든 argument/overlap/error atomicity·실제16MiB 경계·설치/export consumer·Python 없는 library-only 구성을 검증했다. 새 구조 모델과 실제 모드/전이도 이 사본의 C worker로 재검증했다. 로컬 LSan은 실제 ptrace 오류로 제외했으며 ASan/UBSan 통과와 별개다.
+
+GCC/Clang 실제 object/disassembly와 source에서 비밀 index/분기를 발견하지 못했다. dispatch r·lane index는 공개이고 private fallback의 variable rotate도 공개r/i에 따른다. 전체8조건의 실제 cw_clean·순열·할당/반환/검증 호출 수는 baseline과 동일했다. 이를 정리 제거에 따른 속도 향상으로 해석하지 않는다. 외부OpenSSL·다른CPU·물리 부채널까지 포함한 constant-time 증명은 아니다.
+
+후보의 새 phase3 SHAKE key/order fixture로 fixed-vs-random key와 all-fail tag-first-vs-last 각2^20관측을 실행했다. C/Python prefix가 일치하고 두 Welch t는 각각−0.904748/−0.923914로 |t|>4.5 신호가 관측되지 않았다. 같은 절차의 음성 관측이며 timing 안전성 증명이 아니다. dudect executable/code는 사용하지 않았다.
+
+다른 연구 worker를 종료한 뒤 동일GCC14.2·OpenSSL3.5.10·host·affinity에서9ABBA pilot와 별도9ABBA 확인을 한 번씩 수행했다. 총154.532초, 각144 benchmark 호출이며 생성 test key·case·nonce counter/warmup/checksum·실패 출력 보존·compiler/host/clock/load를 기록했다. pilot의 기하평균은1.692073배, 별도 확인은1.712114배였다. 확인99% paired bootstrap 구간은[1.677227,1.751439]로 사전 하한1.10을 충족한다. 8조건 중 가장 낮은 pointwise 구간 하한도1.630033≥0.97이다. object text는4905→9785B로1.994903배이며2.0배 이하다. 모든 사전 조건이 충족돼 후보는 채택 가능 상태다. 이 절에서는 아직 생산 코어를 바꾸지 않았다.
+
+| M 바이트 | 작업 | 확인 기하평균 ratio | pointwise99% 구간 |
+| --- | --- | --- | --- |
+| 16 | encrypt | 1.723474 | [1.658166, 1.786991] |
+| 16 | decrypt | 1.701398 | [1.630033, 1.770150] |
+| 1024 | encrypt | 1.713382 | [1.653736, 1.763375] |
+| 1024 | decrypt | 1.720911 | [1.664050, 1.772288] |
+| 16384 | encrypt | 1.703682 | [1.640613, 1.757317] |
+| 16384 | decrypt | 1.721982 | [1.679847, 1.778749] |
+| 1048576 | encrypt | 1.701820 | [1.633724, 1.759117] |
+| 1048576 | decrypt | 1.710441 | [1.633810, 1.782863] |
+
+표의 ratio는 baseline latency/candidate latency이고 API 전체 throughput 개선이다. 조건 구간을 동시 신뢰구간이라고 하지 않는다. 객체 text에는 readonly 영역이 포함되며 compiler/architecture에 따라 달라진다. raw ABBA·latency·실패·heap 측정은 `performance-pilot.json`/`performance-confirmation.json`, 전체 회귀는 `performance-validation.json`, 생성 코드/정리 검토는 `candidate-compiled-review.json`, 타이밍은 `candidate-timing.json`, 유한 예산은 `performance-series.json`에 있다. 새 확인의 낮은 결과를 이유로 반복 측정하거나 기준을 조정하지 않았다.

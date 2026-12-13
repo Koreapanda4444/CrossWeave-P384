@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "experiment_id": "fixed-round-candidate-evaluation",
+  "manifest": {
+    "input_model": "frozen correctness and same-host separate9ABBA confirmation; one candidate",
+    "decision_rule": {
+      "candidate_count": 1,
+      "candidate": "A: generated constant rotations in16 public round cases; sequential lanes retained; all original round scratch/state cleanse calls preserved",
+      "candidate_B": "not created: serialization/bookkeeping small; no distinct compatible state-format hypothesis beyondA",
+      "blocks": 9,
+      "order": [
+        "A",
+        "B",
+        "B",
+        "A"
+      ],
+      "message_bytes": [
+        16,
+        1024,
+        16384,
+        1048576
+      ],
+      "ad_bytes": 32,
+      "operations": [
+        "encrypt",
+        "decrypt"
+      ],
+      "bootstrap_seed": 4852435394542849871,
+      "bootstrap_repetitions": 20000,
+      "confidence": 0.99,
+      "geometric_lower_min": 1.1,
+      "condition_lower_min": 0.97,
+      "max_text_ratio": 2.0,
+      "run_seconds": 430,
+      "candidate_total_measurement_seconds": 900,
+      "total_performance_group_seconds": 1800,
+      "pilot": "separate nineABBA; never used to authorize adoption",
+      "confirmation": "new nineABBA on frozen identical source/binaries; no repeating for low performance",
+      "input_model": "canonical phase3 performance case -> first16SHAKE bytes test key; per-invocation newcase; nonce counter unique inside invocation; fixed public plaintext/ad patterns in benchmark.c",
+      "worker_policy": "No other research workers during measurement"
+    }
+  },
+  "manifest_sha256": "64a5536aa89412301fe170333f5c2afb8e7f0fb027d170b9d54f04531787b5d0",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "98ad5c618a019a87be7a1e7104680b3163e55cc4db8ea4f49c66812d2cfa4856",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "8a8772acdbf326b5cd16a45599b7486b158b7379",
+  "start_time": "2026-12-13T15:55:21.675475+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": "8a8772acdbf326b5cd16a45599b7486b158b7379",
+  "end_time": "2026-12-13T15:55:21.678552+00:00",
+  "elapsed_seconds": 0.01007259800007887,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "all_required_checks_passed": true,
+  "performance_gate_passed": true,
+  "eligible_for_adoption": true,
+  "production_adopted": false,
+  "confirmation_ratio": {
+    "point": 1.7121142349978025,
+    "interval": [
+      1.6772269264550212,
+      1.7514388917647794
+    ]
+  },
+  "minimum_condition_lower": 1.630033360827459,
+  "object_text_bytes": {
+    "baseline": 4905,
+    "candidate": 9785
+  },
+  "measurement_seconds": 154.53159159900042,
+  "source_and_binaries_frozen": true,
+  "limitations": [
+    "Adoption is a later explicit implementation commit",
+    "Finite paired bootstrap99 interval, not a performance guarantee",
+    "No cipher design or security improvement claim"
+  ]
+}

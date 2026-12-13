@@ -53,9 +53,12 @@ def environment():
                 openssl=subprocess.check_output(['openssl','version'],text=True).strip())
 
 
-def run(baseline,candidate,base_object,candidate_object,plan,phase):
+def run(baseline,candidate,base_object,candidate_object,plan,phase,checkpoint=None):
     rec=evidence.Record('fixed-round-performance-'+phase,plan,[baseline,candidate]);begun=time.monotonic()
     env=environment();raw=[];blocks=[];binaries={'A':baseline,'B':candidate}
+    def flush():
+        if checkpoint:evidence.save(checkpoint,dict(rec.base,status='partial',phase=phase,completed_invocations=len(raw),blocks=blocks,raw_invocations=raw))
+    flush()
     for block in range(plan['blocks']):
         measurements={label:{(n,op):[] for n in plan['message_bytes'] for op in plan['operations']} for label in binaries}
         for position,label in enumerate(plan['order']):
@@ -68,6 +71,7 @@ def run(baseline,candidate,base_object,candidate_object,plan,phase):
                 row=json.loads(subprocess.check_output([str(binaries[label]),'CrossWeave',str(plan['ad_bytes']),str(n)],text=True,timeout=remaining,env=process_env))
                 assert row['failure_output_unchanged'] and row['checksum']>0
                 raw.append(dict(block=block,position=position,variant=label,input_case_id=case,test_key_hex=test_key,measurement=row))
+                flush()
                 for op in plan['operations']:measurements[label][(n,op)] += row[op+'_ns']
         rows=[]
         for n in plan['message_bytes']:
@@ -79,7 +83,11 @@ def run(baseline,candidate,base_object,candidate_object,plan,phase):
     passed=geo['interval'][0]>=plan['geometric_lower_min'] and all(x['interval'][0]>=plan['condition_lower_min'] for x in conditions) and size_b<=plan['max_text_ratio']*size_a
     latencies={}
     for label,exe in binaries.items():
-        latencies[label]={mode:json.loads(subprocess.check_output([str(exe),mode,'0','0'],text=True,timeout=30)) for mode in ['P12','P16']}
+        latencies[label]={}
+        for mode in ['P12','P16']:
+            remaining=plan['run_seconds']-(time.monotonic()-begun)
+            if remaining<=0:raise TimeoutError('performance deadline includes summaries and latency checks')
+            latencies[label][mode]=json.loads(subprocess.check_output([str(exe),mode,'0','0'],text=True,timeout=min(30,remaining)))
     return rec.finish(dict(result_kind='sample_observation',completed_count=len(raw),planned_count=plan['blocks']*4*len(plan['message_bytes']),
                           phase=phase,environment=env,blocks=blocks,conditions=conditions,geometric_ratio=geo,
                           object_text_bytes=dict(baseline=size_a,candidate=size_b),performance_gate_passed=passed,
@@ -90,5 +98,5 @@ def run(baseline,candidate,base_object,candidate_object,plan,phase):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--baseline',type=pathlib.Path,required=True);p.add_argument('--candidate',type=pathlib.Path,required=True)
     p.add_argument('--baseline-object',type=pathlib.Path,required=True);p.add_argument('--candidate-object',type=pathlib.Path,required=True)
-    p.add_argument('--manifest',type=pathlib.Path,required=True);p.add_argument('--phase',choices=['pilot','confirmation'],required=True);p.add_argument('--output',type=pathlib.Path,required=True);a=p.parse_args()
-    d=run(a.baseline.resolve(),a.candidate.resolve(),a.baseline_object,a.candidate_object,json.loads(a.manifest.read_text()),a.phase);evidence.save(a.output,d);print(d['geometric_ratio'],d['performance_gate_passed'])
+    p.add_argument('--manifest',type=pathlib.Path,required=True);p.add_argument('--phase',choices=['pilot','confirmation'],required=True);p.add_argument('--output',type=pathlib.Path,required=True);p.add_argument('--checkpoint',type=pathlib.Path,required=True);a=p.parse_args()
+    d=run(a.baseline.resolve(),a.candidate.resolve(),a.baseline_object,a.candidate_object,json.loads(a.manifest.read_text()),a.phase,a.checkpoint);evidence.save(a.output,d);print(d['geometric_ratio'],d['performance_gate_passed'])

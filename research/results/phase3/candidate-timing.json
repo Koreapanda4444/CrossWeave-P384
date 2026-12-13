@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "experiment_id": "fixed-round-candidate-timing",
+  "manifest": {
+    "observations_per_experiment": 1048576,
+    "per_experiment_seconds": 150,
+    "total_seconds": 300,
+    "classes": [
+      "fixed-zero-vs-SHAKE-random-key",
+      "all-fail-tag-first-vs-last"
+    ],
+    "key_case": "timing-random-keys",
+    "order_case": "timing-class-order",
+    "serialization": "canonicalphase3 prefix; round_start0/count16/datasetmode/chunk; key16bytes per index and class1byte per index",
+    "seed": "0x4357504833303236",
+    "chunk_size": 4096,
+    "warmup_calls_per_experiment": 512
+  },
+  "manifest_sha256": "553273a291b909fd2edb5cb605fdef6affb0676d740acfea7ee289d8aee367a5",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "fb39405fe9250cd4d532312fb91c204724181178a5c1e437df66b1c226e5421d",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_candidate_timing": "abe1308ed732875acc6e1b92da76e737d83496b29aceffe42a97b47899709063"
+  },
+  "start_git_sha": "8a8772acdbf326b5cd16a45599b7486b158b7379",
+  "start_time": "2026-12-13T15:49:19.539102+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "8a8772acdbf326b5cd16a45599b7486b158b7379",
+  "end_time": "2026-12-13T15:49:21.706581+00:00",
+  "elapsed_seconds": 2.17524929999945,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "completed_count": 2097152,
+  "measurement": {
+    "first_key_hex": "1d01fb23519b1ecc5dd886a4d2180510",
+    "first_order_hex": "adf31d8590526c4d",
+    "timer": "CLOCK_MONOTONIC",
+    "affinity_status": 0,
+    "planned_per_experiment": 1048576,
+    "warmup_calls_per_experiment": 512,
+    "experiments": [
+      {
+        "name": "fixed-vs-random-key",
+        "completed": 1048576,
+        "class_counts": [
+          524997,
+          523579
+        ],
+        "mean_ns": [
+          977.275132221,
+          983.713753623
+        ],
+        "variance_ns2": [
+          5812600.620166206,
+          20719414.47918594
+        ],
+        "welch_t": -0.904747538,
+        "signal_abs_t_gt_4_5": false
+      },
+      {
+        "name": "all-fail-tag-first-vs-last",
+        "completed": 1048576,
+        "class_counts": [
+          524401,
+          524175
+        ],
+        "mean_ns": [
+          936.111837529,
+          939.855006547
+        ],
+        "variance_ns2": [
+          1299810.168164717,
+          7304580.396820483
+        ],
+        "welch_t": -0.923914258,
+        "signal_abs_t_gt_4_5": false
+      }
+    ],
+    "checksum": 363552745
+  },
+  "requested_affinity": [
+    0
+  ],
+  "generator_c_python_prefix_checked": true,
+  "limitations": [
+    "Timing diagnostic on one shared host, not a constant-time proof",
+    "Repeated public nonce is a test fixture, not recommended use",
+    "No dudect executable/code used",
+    "No stochastic timing pass/fail criterion"
+  ]
+}

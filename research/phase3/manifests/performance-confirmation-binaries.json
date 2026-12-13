@@ -1,0 +1,13 @@
+{
+  "benchmark_binaries": {
+    "phase3_baseline_benchmark": "db24209abf3d2ff856db1e918dac9fddbfd13a1fe900b4a712ad68002c0cd3fd",
+    "phase3_candidate_benchmark": "41a6f1369b7750c2f9828e97a576d2ecb0e76fa5d496ba2146a609c32890f129"
+  },
+  "candidate_source_sha256": "f03d22e70d67acda106046485cdd0768ff91f6031daa799c06fdc195365feb8d",
+  "performance_manifest_sha256": "b1301bd10ab53491444f8c50375116be8764220863e7d951b01a505587d75e22",
+  "initial_binding_sha256": "ac7c8761e756e080402ea70261e3169e4a578df677c9289a138e12ae10d6637a",
+  "new_timing_binary_sha256": "abe1308ed732875acc6e1b92da76e737d83496b29aceffe42a97b47899709063",
+  "timing_note": "phase3 SHAKE key/class domains replace the initial inherited phase2 PRNG fixture; benchmark binaries unchanged",
+  "core_correctness_verified": true,
+  "frozen_before_pilot_and_confirmation": true
+}
