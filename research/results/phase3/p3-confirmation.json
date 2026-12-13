@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "experiment_id": "p3-independent-confirmation",
+  "manifest": {
+    "marginals": [
+      {
+        "case_id": "confirm-A",
+        "input_bit": 186,
+        "output_bit": 299,
+        "datasets": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples": 1048576
+      },
+      {
+        "case_id": "confirm-B",
+        "input_bit": 187,
+        "output_bit": 300,
+        "datasets": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples": 1048576
+      }
+    ],
+    "joint": {
+      "case_id": "joint-AB",
+      "joint": true,
+      "datasets": [
+        0
+      ],
+      "samples": 1048576
+    },
+    "marginal_family": 8,
+    "marginal_null_probability": 0.5,
+    "fwer_per_family": 0.01,
+    "independence": {
+      "family": 1,
+      "test": "two-sided Fisher conditional hypergeometric",
+      "cell_order": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "same_base": true
+    },
+    "chunk_size": 4096,
+    "wall_seconds": 1800
+  },
+  "manifest_sha256": "3391b0fcee72194f18046e5edf25ed76c37a4211812c6e2286ae3f032642ef4c",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "86e8d0f1e3a53c8d8435a3b13f96bf04645b2ff2ead04bdbaa022407e3db152a",
+    "model": "d9edc549c15557c0c771dd776133a44031004db3bd1f269252b10e60c262824d"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_diff_worker": "b2997a4770e4cd353115a45b0fb0b7bcb9af7fedea1725ae5b2e99599fbf20c8",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_joint_worker": "a93c5a07676d890f79b1dccb381fb3d0cbbf827d8afd8772ab9acec1289d4e59"
+  },
+  "start_git_sha": "87d25883acabb5c1a5c1d54fb24c1a60667bfbd7",
+  "start_time": "2026-12-13T14:54:38.732184+00:00",
+  "command": [
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/phase3/confirm.py",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_diff_worker",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_joint_worker",
+    "--output",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/research/results/phase3/p3-confirmation.json",
+    "--work",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/confirmation"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "87d25883acabb5c1a5c1d54fb24c1a60667bfbd7",
+  "end_time": "2026-12-13T14:54:44.627933+00:00",
+  "elapsed_seconds": 5.899750988000051,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "planned_pairs": 8388608,
+  "completed_pairs": 8388608,
+  "marginals": [
+    {
+      "cell": {
+        "case_id": "confirm-A",
+        "dataset": 0,
+        "n": 1048576,
+        "k": 13268
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 13268,
+        "rate": 0.012653350830078125,
+        "correlation": 0.9746932983398438,
+        "wilson_pointwise_99": [
+          0.012375257719609232,
+          0.012937611303077136
+        ],
+        "log_p": -655659.8026821085,
+        "bonferroni_log_p": -655657.7232405668,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    },
+    {
+      "cell": {
+        "case_id": "confirm-A",
+        "dataset": 1,
+        "n": 1048576,
+        "k": 13152
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 13152,
+        "rate": 0.012542724609375,
+        "correlation": 0.97491455078125,
+        "wilson_pointwise_99": [
+          0.01226584820215399,
+          0.012825769779098835
+        ],
+        "log_p": -656165.7370282634,
+        "bonferroni_log_p": -656163.6575867217,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    },
+    {
+      "cell": {
+        "case_id": "confirm-A",
+        "dataset": 2,
+        "n": 1048576,
+        "k": 13249
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 13249,
+        "rate": 0.012635231018066406,
+        "correlation": 0.9747295379638672,
+        "wilson_pointwise_99": [
+          0.012357336815931574,
+          0.01291929281203723
+        ],
+        "log_p": -655742.600661974,
+        "bonferroni_log_p": -655740.5212204324,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    },
+    {
+      "cell": {
+        "case_id": "confirm-A",
+        "dataset": 3,
+        "n": 1048576,
+        "k": 13394
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 13394,
+        "rate": 0.012773513793945312,
+        "correlation": 0.9744529724121094,
+        "wilson_pointwise_99": [
+          0.01249410533320917,
+          0.013059088096551562
+        ],
+        "log_p": -655111.4167966846,
+        "bonferroni_log_p": -655109.3373551429,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    },
+    {
+      "cell": {
+        "case_id": "confirm-B",
+        "dataset": 0,
+        "n": 1048576,
+        "k": 16775
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 16775,
+        "rate": 0.015997886657714844,
+        "correlation": 0.9680042266845703,
+        "wilson_pointwise_99": [
+          0.015685328447922475,
+          0.016316569905000355
+        ],
+        "log_p": -640812.8319211992,
+        "bonferroni_log_p": -640810.7524796575,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    },
+    {
+      "cell": {
+        "case_id": "confirm-B",
+        "dataset": 1,
+        "n": 1048576,
+        "k": 16994
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 16994,
+        "rate": 0.016206741333007812,
+        "correlation": 0.9675865173339844,
+        "wilson_pointwise_99": [
+          0.015892162162987868,
+          0.016527442897468977
+        ],
+        "log_p": -639912.1861414758,
+        "bonferroni_log_p": -639910.1066999341,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    },
+    {
+      "cell": {
+        "case_id": "confirm-B",
+        "dataset": 2,
+        "n": 1048576,
+        "k": 16716
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 16716,
+        "rate": 0.015941619873046875,
+        "correlation": 0.9681167602539062,
+        "wilson_pointwise_99": [
+          0.01562960848631106,
+          0.016259757009330914
+        ],
+        "log_p": -641055.9669249635,
+        "bonferroni_log_p": -641053.8874834218,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    },
+    {
+      "cell": {
+        "case_id": "confirm-B",
+        "dataset": 3,
+        "n": 1048576,
+        "k": 16376
+      },
+      "statistics": {
+        "n": 1048576,
+        "k": 16376,
+        "rate": 0.01561737060546875,
+        "correlation": 0.9687652587890625,
+        "wilson_pointwise_99": [
+          0.015308530309500584,
+          0.01593234075435343
+        ],
+        "log_p": -642461.2302715523,
+        "bonferroni_log_p": -642459.1508300107,
+        "bonferroni_family": 8,
+        "significant_fwer_001": true,
+        "null_probability": 0.5
+      }
+    }
+  ],
+  "joint": {
+    "base_states": 1048576,
+    "difference_evaluations": 2097152,
+    "cells": [
+      1021416,
+      14091,
+      10208,
+      2861
+    ],
+    "independence": {
+      "null": "A and B independent on same base",
+      "test": "two-sided Fisher exact conditional test; stable numerical recurrence",
+      "log_p": -5329.076821616011,
+      "family": 1,
+      "observed_11": 2861,
+      "expected_11_if_independent": 211.28243255615234
+    }
+  },
+  "input_chunks": 2304,
+  "input_digest_manifest_sha256": "07e448e7a4635553750c9259cba7ec47c696ca48a46019fe11bdf05c7c51d3e8",
+  "limitations": [
+    "No exact P3 probability is inferred from samples",
+    "Marginal family eight and independence family one are separate",
+    "Domains and counts fixed before execution"
+  ]
+}

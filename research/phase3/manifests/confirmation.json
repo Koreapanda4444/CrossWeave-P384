@@ -1,0 +1,52 @@
+{
+  "marginals": [
+    {
+      "case_id": "confirm-A",
+      "input_bit": 186,
+      "output_bit": 299,
+      "datasets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "samples": 1048576
+    },
+    {
+      "case_id": "confirm-B",
+      "input_bit": 187,
+      "output_bit": 300,
+      "datasets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "samples": 1048576
+    }
+  ],
+  "joint": {
+    "case_id": "joint-AB",
+    "joint": true,
+    "datasets": [
+      0
+    ],
+    "samples": 1048576
+  },
+  "marginal_family": 8,
+  "marginal_null_probability": 0.5,
+  "fwer_per_family": 0.01,
+  "independence": {
+    "family": 1,
+    "test": "two-sided Fisher conditional hypergeometric",
+    "cell_order": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "same_base": true
+  },
+  "chunk_size": 4096,
+  "wall_seconds": 1800
+}
