@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "experiment_id": "correlated-ideal-model-contract",
+  "manifest": {
+    "input_model": "R/I-Q/I-PQ actual384-bit mode; finite boundary regressions; independent8-bit toy controls",
+    "planned_count": 108,
+    "models": [
+      "R",
+      "I-Q",
+      "I-PQ"
+    ],
+    "lengths": [
+      0,
+      1,
+      15,
+      16,
+      17,
+      32
+    ]
+  },
+  "manifest_sha256": "45df18b4d18077bb261838037fb3ea3f4178aa480149fb44f699b58976f03d72",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "9844501ce220bae59313dde0145aa8d22b79fcf69373607e856f6b36c7105647",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_worker": "61be8adf6c3bcff8e91aa5d53147a5afecc119e0afc8b9171e6b55e30080e6a1",
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/aead_runner": "3f4416b1d405c6fb60ffdc465a7850b16a76c5e10d27be969edddc60afdc2b36"
+  },
+  "start_git_sha": "455d070c739cd0501babad1a819c4e85966f51d6",
+  "start_time": "2026-12-13T15:32:28.372578+00:00",
+  "command": [
+    "research/phase3/check_modes.py",
+    "build-p3/research/phase3/phase3_worker",
+    "--output",
+    "research/results/phase3/ideal-model-contract.json"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "455d070c739cd0501babad1a819c4e85966f51d6",
+  "end_time": "2026-12-13T15:32:28.593682+00:00",
+  "elapsed_seconds": 0.22603029899983085,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "completed_count": 108,
+  "actual_q_c_python_cases": 64,
+  "r_c_python_aead_cases": 36,
+  "models": [
+    {
+      "model": "R",
+      "cases": 36,
+      "internal_sigma": 776
+    },
+    {
+      "model": "I-Q",
+      "cases": 36,
+      "internal_sigma": 776
+    },
+    {
+      "model": "I-PQ",
+      "cases": 36,
+      "internal_sigma": 776
+    }
+  ],
+  "toy_controls": {
+    "status": "complete",
+    "result_kind": "sample_observation",
+    "toy_state_bits": 8,
+    "random_table_pairs": 2,
+    "independently_seeded_p_tables": 2,
+    "independently_seeded_q_tables": 1,
+    "completed_short_transcripts": 512,
+    "wrong_tags_rejected": 1536,
+    "table_records": [
+      {
+        "model": "I-Q",
+        "index": 0,
+        "seed": "0xa8030c075826c9c5993cc248a331295f",
+        "p_table_entries": 256,
+        "q_random": false,
+        "internal_permutation_calls": 6408,
+        "public_queries": 1024,
+        "incorrect_inverse_order_rejected": {
+          "x": 255,
+          "wrong": 114
+        }
+      },
+      {
+        "model": "I-PQ",
+        "index": 0,
+        "seed": "0x51afb7f6d83ab955d03b73776731c997",
+        "p_table_entries": 256,
+        "q_random": true,
+        "internal_permutation_calls": 6408,
+        "public_queries": 1024,
+        "incorrect_inverse_order_rejected": {
+          "x": 255,
+          "wrong": 17
+        }
+      }
+    ],
+    "fresh_fibre_exhaustive_counts": [
+      {
+        "used_outputs": 0,
+        "key": 0,
+        "counts": {
+          "3": 64,
+          "2": 64,
+          "1": 64,
+          "0": 64
+        },
+        "upper": "1/4"
+      },
+      {
+        "used_outputs": 0,
+        "key": 1,
+        "counts": {
+          "2": 64,
+          "3": 64,
+          "0": 64,
+          "1": 64
+        },
+        "upper": "1/4"
+      },
+      {
+        "used_outputs": 0,
+        "key": 2,
+        "counts": {
+          "1": 64,
+          "0": 64,
+          "3": 64,
+          "2": 64
+        },
+        "upper": "1/4"
+      },
+      {
+        "used_outputs": 0,
+        "key": 3,
+        "counts": {
+          "0": 64,
+          "1": 64,
+          "2": 64,
+          "3": 64
+        },
+        "upper": "1/4"
+      },
+      {
+        "used_outputs": 1,
+        "key": 0,
+        "counts": {
+          "3": 63,
+          "2": 64,
+          "1": 64,
+          "0": 64
+        },
+        "upper": "64/255"
+      },
+      {
+        "used_outputs": 1,
+        "key": 1,
+        "counts": {
+          "2": 63,
+          "3": 64,
+          "0": 64,
+          "1": 64
+        },
+        "upper": "64/255"
+      },
+      {
+        "used_outputs": 1,
+        "key": 2,
+        "counts": {
+          "1": 63,
+          "0": 64,
+          "3": 64,
+          "2": 64
+        },
+        "upper": "64/255"
+      },
+      {
+        "used_outputs": 1,
+        "key": 3,
+        "counts": {
+          "0": 63,
+          "1": 64,
+          "2": 64,
+          "3": 64
+        },
+        "upper": "64/255"
+      },
+      {
+        "used_outputs": 7,
+        "key": 0,
+        "counts": {
+          "3": 57,
+          "2": 64,
+          "1": 64,
+          "0": 64
+        },
+        "upper": "64/249"
+      },
+      {
+        "used_outputs": 7,
+        "key": 1,
+        "counts": {
+          "2": 57,
+          "3": 64,
+          "0": 64,
+          "1": 64
+        },
+        "upper": "64/249"
+      },
+      {
+        "used_outputs": 7,
+        "key": 2,
+        "counts": {
+          "1": 57,
+          "0": 64,
+          "3": 64,
+          "2": 64
+        },
+        "upper": "64/249"
+      },
+      {
+        "used_outputs": 7,
+        "key": 3,
+        "counts": {
+          "0": 57,
+          "1": 64,
+          "2": 64,
+          "3": 64
+        },
+        "upper": "64/249"
+      },
+      {
+        "used_outputs": 63,
+        "key": 0,
+        "counts": {
+          "2": 33,
+          "1": 64,
+          "0": 64,
+          "3": 32
+        },
+        "upper": "64/193"
+      },
+      {
+        "used_outputs": 63,
+        "key": 1,
+        "counts": {
+          "3": 33,
+          "0": 64,
+          "1": 64,
+          "2": 32
+        },
+        "upper": "64/193"
+      },
+      {
+        "used_outputs": 63,
+        "key": 2,
+        "counts": {
+          "0": 33,
+          "3": 64,
+          "2": 64,
+          "1": 32
+        },
+        "upper": "64/193"
+      },
+      {
+        "used_outputs": 63,
+        "key": 3,
+        "counts": {
+          "1": 33,
+          "2": 64,
+          "3": 64,
+          "0": 32
+        },
+        "upper": "64/193"
+      },
+      {
+        "used_outputs": 127,
+        "key": 0,
+        "counts": {
+          "0": 33,
+          "3": 32,
+          "2": 32,
+          "1": 32
+        },
+        "upper": "64/129"
+      },
+      {
+        "used_outputs": 127,
+        "key": 1,
+        "counts": {
+          "1": 33,
+          "2": 32,
+          "3": 32,
+          "0": 32
+        },
+        "upper": "64/129"
+      },
+      {
+        "used_outputs": 127,
+        "key": 2,
+        "counts": {
+          "2": 33,
+          "1": 32,
+          "0": 32,
+          "3": 32
+        },
+        "upper": "64/129"
+      },
+      {
+        "used_outputs": 127,
+        "key": 3,
+        "counts": {
+          "3": 33,
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "upper": "64/129"
+      }
+    ],
+    "limitations": [
+      "Deterministic finite toy instantiations are not a proof at384 bits",
+      "Fixed toy Q is rotate3 XORa7, not the real four-round Q",
+      "No privacy/authenticity advantage is inferred from these controls"
+    ]
+  },
+  "limitations": [
+    "Actual-width R is independently compared with the established Python oracle; C correctness baseline is separate",
+    "Ideal experiments use deterministic test instantiations of uniform-rank lazy sampling",
+    "No complete mode security theorem follows from round trips"
+  ]
+}
