@@ -1,0 +1,544 @@
+{
+  "schema_version": 1,
+  "experiment_id": "adopted-api-baseline-comparison",
+  "manifest": {
+    "input_model": "same hostGCCRelease/OpenSSL wholeAPI; fixed AD32, four message sizes, fresh deterministic testkey per invocation",
+    "algorithms": [
+      "CrossWeave",
+      "AES-128-GCM",
+      "ChaCha20-Poly1305"
+    ],
+    "sizes": [
+      16,
+      1024,
+      16384,
+      1048576
+    ],
+    "planned_count": 12
+  },
+  "manifest_sha256": "eb7e92ef5072d5a0761eb774e9328c75644fcdb100512094203263c9c9ec4d0b",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "738332639a87452dabf67501e34e26d6129cd79aa9f93bb268e49361b5ad31f3",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {
+    "/workspace/scratch/adcc48dc4c60/CrossWeave-P384/build-p3/research/phase3/phase3_candidate_benchmark": "41a6f1369b7750c2f9828e97a576d2ecb0e76fa5d496ba2146a609c32890f129"
+  },
+  "start_git_sha": "2a91b02d88d1f943f64331b3b3845fffddc1ed48",
+  "start_time": "2026-12-13T15:58:40.553016+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": "2a91b02d88d1f943f64331b3b3845fffddc1ed48",
+  "end_time": "2026-12-13T15:58:42.282202+00:00",
+  "elapsed_seconds": 1.7353413060000094,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "completed_count": 12,
+  "rows": [
+    {
+      "input_case_id": "adopted-api-CrossWeave-message16",
+      "test_key_hex": "3592d2e41d906e14358ca353416a5f38",
+      "measurement": {
+        "algorithm": "CrossWeave",
+        "key_bytes": 16,
+        "nonce_bytes": 16,
+        "ad_bytes": 32,
+        "message_bytes": 16,
+        "iterations": 2048,
+        "temporary_heap_bytes": 16,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          996.675,
+          1102.003,
+          974.968,
+          985.692,
+          971.125
+        ],
+        "decrypt_ns": [
+          1047.567,
+          936.224,
+          953.422,
+          983.805,
+          1164.088
+        ],
+        "failure_ns": [
+          934.297,
+          983.561,
+          928.904,
+          1040.667,
+          934.659
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 2848111
+      }
+    },
+    {
+      "input_case_id": "adopted-api-CrossWeave-message1024",
+      "test_key_hex": "1dda3a3ea8fa47f8f2cdddbafc8b4fa0",
+      "measurement": {
+        "algorithm": "CrossWeave",
+        "key_bytes": 16,
+        "nonce_bytes": 16,
+        "ad_bytes": 32,
+        "message_bytes": 1024,
+        "iterations": 2048,
+        "temporary_heap_bytes": 1024,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          8640.007,
+          8997.82,
+          8634.246,
+          9252.271,
+          8936.728
+        ],
+        "decrypt_ns": [
+          8705.04,
+          8692.257,
+          8582.963,
+          8884.228,
+          9075.401
+        ],
+        "failure_ns": [
+          8744.621,
+          8909.226,
+          9080.595,
+          9169.375,
+          9017.189
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 5291448
+      }
+    },
+    {
+      "input_case_id": "adopted-api-CrossWeave-message16384",
+      "test_key_hex": "cfd02843b18abff457e17876bf84f274",
+      "measurement": {
+        "algorithm": "CrossWeave",
+        "key_bytes": 16,
+        "nonce_bytes": 16,
+        "ad_bytes": 32,
+        "message_bytes": 16384,
+        "iterations": 255,
+        "temporary_heap_bytes": 16384,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          131964.027,
+          131271.345,
+          131935.392,
+          128970.898,
+          134376.404
+        ],
+        "decrypt_ns": [
+          135578.859,
+          132039.075,
+          132585.973,
+          132365.878,
+          130278.455
+        ],
+        "failure_ns": [
+          135039.114,
+          132807.082,
+          130543.788,
+          131478.439,
+          129291.769
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 654952
+      }
+    },
+    {
+      "input_case_id": "adopted-api-CrossWeave-message1048576",
+      "test_key_hex": "0ef95732c18b7e66c21537a878bce9de",
+      "measurement": {
+        "algorithm": "CrossWeave",
+        "key_bytes": 16,
+        "nonce_bytes": 16,
+        "ad_bytes": 32,
+        "message_bytes": 1048576,
+        "iterations": 4,
+        "temporary_heap_bytes": 1048576,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          8383039.75,
+          8046736.25,
+          8409847.25,
+          8487881.0,
+          8860929.25
+        ],
+        "decrypt_ns": [
+          8181637.25,
+          8539803.5,
+          8263374.0,
+          8205410.25,
+          8453352.0
+        ],
+        "failure_ns": [
+          8052164.5,
+          8250597.5,
+          8304906.0,
+          8214461.25,
+          8543543.75
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 11087
+      }
+    },
+    {
+      "input_case_id": "adopted-api-AES-128-GCM-message16",
+      "test_key_hex": "b79ba06f8c3d2d50122401ffc4acf5d1",
+      "measurement": {
+        "algorithm": "AES-128-GCM",
+        "key_bytes": 16,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 16,
+        "iterations": 2048,
+        "temporary_heap_bytes": 16,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          454.579,
+          451.507,
+          473.669,
+          455.435,
+          454.872
+        ],
+        "decrypt_ns": [
+          504.663,
+          498.017,
+          493.66,
+          517.147,
+          493.078
+        ],
+        "failure_ns": [
+          510.678,
+          490.672,
+          489.724,
+          491.606,
+          497.719
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 2846497
+      }
+    },
+    {
+      "input_case_id": "adopted-api-AES-128-GCM-message1024",
+      "test_key_hex": "6c35d3d975e33aad193edbcd330a77ce",
+      "measurement": {
+        "algorithm": "AES-128-GCM",
+        "key_bytes": 16,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 1024,
+        "iterations": 2048,
+        "temporary_heap_bytes": 1024,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          604.964,
+          645.806,
+          596.362,
+          604.255,
+          701.783
+        ],
+        "decrypt_ns": [
+          654.735,
+          608.093,
+          617.229,
+          614.744,
+          626.872
+        ],
+        "failure_ns": [
+          630.08,
+          622.676,
+          618.93,
+          627.59,
+          606.333
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 5291957
+      }
+    },
+    {
+      "input_case_id": "adopted-api-AES-128-GCM-message16384",
+      "test_key_hex": "4f7b825324752bb89543117c87cb6628",
+      "measurement": {
+        "algorithm": "AES-128-GCM",
+        "key_bytes": 16,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 16384,
+        "iterations": 255,
+        "temporary_heap_bytes": 16384,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          1854.529,
+          1792.867,
+          1850.522,
+          1840.745,
+          1780.22
+        ],
+        "decrypt_ns": [
+          1976.631,
+          1815.647,
+          1757.286,
+          1873.298,
+          1806.886
+        ],
+        "failure_ns": [
+          1776.529,
+          1686.827,
+          1684.118,
+          1753.71,
+          1689.302
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 654848
+      }
+    },
+    {
+      "input_case_id": "adopted-api-AES-128-GCM-message1048576",
+      "test_key_hex": "716ab0f72e783e0c45da26dda4b9ac73",
+      "measurement": {
+        "algorithm": "AES-128-GCM",
+        "key_bytes": 16,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 1048576,
+        "iterations": 4,
+        "temporary_heap_bytes": 1048576,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          131132.75,
+          88041.25,
+          121513.5,
+          90590.0,
+          94565.75
+        ],
+        "decrypt_ns": [
+          88852.5,
+          166317.75,
+          88937.75,
+          95482.25,
+          103409.25
+        ],
+        "failure_ns": [
+          81867.0,
+          74889.25,
+          97805.5,
+          69919.25,
+          78867.5
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 10252
+      }
+    },
+    {
+      "input_case_id": "adopted-api-ChaCha20-Poly1305-message16",
+      "test_key_hex": "511f66e9ce1cc0873beccf5e3ff03a84f227ab2a52bd4c1f7b3282d913cd3cf4",
+      "measurement": {
+        "algorithm": "ChaCha20-Poly1305",
+        "key_bytes": 32,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 16,
+        "iterations": 2048,
+        "temporary_heap_bytes": 16,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          758.64,
+          748.195,
+          752.728,
+          754.508,
+          746.023
+        ],
+        "decrypt_ns": [
+          766.298,
+          773.711,
+          770.376,
+          768.45,
+          773.569
+        ],
+        "failure_ns": [
+          774.699,
+          760.904,
+          760.713,
+          756.909,
+          768.807
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 2830109
+      }
+    },
+    {
+      "input_case_id": "adopted-api-ChaCha20-Poly1305-message1024",
+      "test_key_hex": "5fa9fde4997edbc75986ebebf30bd256a7e244372ec362b873aad4e763cddc17",
+      "measurement": {
+        "algorithm": "ChaCha20-Poly1305",
+        "key_bytes": 32,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 1024,
+        "iterations": 2048,
+        "temporary_heap_bytes": 1024,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          938.605,
+          967.56,
+          949.652,
+          954.518,
+          958.371
+        ],
+        "decrypt_ns": [
+          989.174,
+          991.174,
+          1010.637,
+          1015.712,
+          994.729
+        ],
+        "failure_ns": [
+          953.154,
+          1006.989,
+          1025.356,
+          989.316,
+          987.683
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 5298384
+      }
+    },
+    {
+      "input_case_id": "adopted-api-ChaCha20-Poly1305-message16384",
+      "test_key_hex": "38b086db50fdd129e096abf75262137bec40416b91a059b4f340c0bee0ec7784",
+      "measurement": {
+        "algorithm": "ChaCha20-Poly1305",
+        "key_bytes": 32,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 16384,
+        "iterations": 255,
+        "temporary_heap_bytes": 16384,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          4677.753,
+          4623.867,
+          4868.118,
+          4481.345,
+          4460.882
+        ],
+        "decrypt_ns": [
+          4577.722,
+          4500.157,
+          4494.384,
+          4593.51,
+          4577.878
+        ],
+        "failure_ns": [
+          4400.871,
+          4406.565,
+          4430.835,
+          4373.576,
+          4390.424
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 661510
+      }
+    },
+    {
+      "input_case_id": "adopted-api-ChaCha20-Poly1305-message1048576",
+      "test_key_hex": "dbeccecde1179af54ffd47f63ab1d1ee4e1625e57e63745de8bd5da5645d4cf8",
+      "measurement": {
+        "algorithm": "ChaCha20-Poly1305",
+        "key_bytes": 32,
+        "nonce_bytes": 12,
+        "ad_bytes": 32,
+        "message_bytes": 1048576,
+        "iterations": 4,
+        "temporary_heap_bytes": 1048576,
+        "warmup_calls": 8,
+        "encrypt_ns": [
+          249151.25,
+          403543.75,
+          253870.75,
+          249131.25,
+          263029.25
+        ],
+        "decrypt_ns": [
+          280280.25,
+          249915.0,
+          264396.5,
+          251785.0,
+          253335.0
+        ],
+        "failure_ns": [
+          233610.5,
+          229777.25,
+          229847.5,
+          229599.75,
+          231955.5
+        ],
+        "failure_output_unchanged": true,
+        "checksum": 9761
+      }
+    }
+  ],
+  "openssl_configuration": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)\nbuilt on: Tue Dec  1 21:17:49 2026 UTC\nplatform: debian-amd64\noptions:  bn(64,64)\ncompiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -fzero-call-used-regs=used-gpr -Wa,--noexecstack -g -O2 -Werror=implicit-function-declaration -ffile-prefix-map=/build/reproducible-path/openssl-3.5.10=. -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -DOPENSSL_USE_NODELETE -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DZLIB -DZSTD -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2\nOPENSSLDIR: \"/usr/lib/ssl\"\nENGINESDIR: \"/usr/lib/x86_64-linux-gnu/engines-3\"\nMODULESDIR: \"/usr/lib/x86_64-linux-gnu/ossl-modules\"\nSeeding source: os-specific\nCPUINFO: OPENSSL_ia32cap=0xfffa3203078bffff:0x00405fc6f1bf07ab:0x0000003020000110:0x0000000000000000:0x0000000000000000\n",
+  "limitations": [
+    "One host; defaultOpenSSL hardware acceleration not disabled",
+    "CW/AES keys128bit,ChaCha key256bit; CW nonce128bit versus baseline96bit",
+    "Same wholeAPI boundary includes initialization/validation/allocation; not primitive-only throughput",
+    "Temporary heap field is payload storage only, not all EVP allocator use",
+    "New host measurements do not overwrite older baseline results",
+    "APIbaseline comparison inherits available affinity; controlled ABBA confirmation was separately CPU-bound"
+  ],
+  "performance_confirmation_environment_reference": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "available_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "requested_affinity": [
+      0
+    ],
+    "observed_clock_khz": null,
+    "governor": null,
+    "load_average": [
+      0.74462890625,
+      0.35546875,
+      0.4501953125
+    ],
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "environment": {
+    "affinity_policy": "inherited; this separate API comparison did not explicitly bind aCPU",
+    "inherited_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "compiler_openssl_cpu_reference": "stable host/compiler identity above; referenced load/clock samples belong to the earlier confirmation, not this API run"
+  }
+}

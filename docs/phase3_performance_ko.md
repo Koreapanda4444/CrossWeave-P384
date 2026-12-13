@@ -34,3 +34,13 @@ GCC/Clang 실제 object/disassembly와 source에서 비밀 index/분기를 발�
 | 1048576 | decrypt | 1.710441 | [1.633810, 1.782863] |
 
 표의 ratio는 baseline latency/candidate latency이고 API 전체 throughput 개선이다. 조건 구간을 동시 신뢰구간이라고 하지 않는다. 객체 text에는 readonly 영역이 포함되며 compiler/architecture에 따라 달라진다. raw ABBA·latency·실패·heap 측정은 `performance-pilot.json`/`performance-confirmation.json`, 전체 회귀는 `performance-validation.json`, 생성 코드/정리 검토는 `candidate-compiled-review.json`, 타이밍은 `candidate-timing.json`, 유한 예산은 `performance-series.json`에 있다. 새 확인의 낮은 결과를 이유로 반복 측정하거나 기준을 조정하지 않았다.
+
+## 검증된 구현 채택
+
+97번에서 사전 기준을 충족한 A를 생산 `src/crossweave_p384.c`에 채택했다. 규범 수식·상수·라운드·padding/domain·공개 API는 바꾸지 않았다. 원래 코어 지문 e0fd759…와 과거 결과는 보존하며 새 코어 지문은 `da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7`다. 새 소스는 앞선 격리 ASan/UBSan38/38 사본과 정확히 같은 지문이다. 실제 반영 뒤 Release38/38·독립 대조·기존witness9·P3고정-support192점·새trajectory8개·실제전이 반례를 다시 확인했다.
+
+채택 뒤 같은 host/compiler/OpenSSL에서 새 전체API 비교12조건을 수행했다. `adopted-api-baselines.json`에 새 SHAKE test key/case·warmup·fresh nonce·checksum·암호화/복호화/실패 raw5표본과 환경을 기록했다. AES-128-GCM/ChaCha20-Poly1305의 OpenSSL 가속을 끄지 않았으며 key/nonce 폭 차이와 EVP 내부 할당 비용의 한계를 명시한다. 이전 다른 시점의 baseline을 새 host 측정으로 대체하지 않았다. 이 비교는 채택 기준을 다시 조정하는 측정이 아니다.
+
+최종 판정은 호환 구현의 속도 개선이다. 실제 R의 안전성이나 기본게임 경계를 강화한 결과가 아니다.
+
+별도 OpenSSL API 비교는 상속된 affinity에서 실행했고 CPU를 명시적으로 고정하지 않았다. 채택 판정에 사용한 ABBA의 고정 affinity와 구분하며, 그때의 clock/load 관측을 새 API 실행의 측정값이라고 쓰지 않는다.

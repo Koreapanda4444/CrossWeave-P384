@@ -1,0 +1,100 @@
+"""Replay positive evidence, bindings, and the frozen performance decision."""
+import argparse
+import copy
+import json
+import math
+import pathlib
+import subprocess
+import sys
+import evidence
+import witness
+
+
+def performance_replay(root):
+    import performance
+    pilot=json.loads((root/'performance-pilot.json').read_text());confirm=json.loads((root/'performance-confirmation.json').read_text())
+    validation=json.loads((root/'performance-validation.json').read_text());decision=json.loads((root/'performance-decision.json').read_text())
+    assert validation['all_required_checks_passed']
+    for data in [pilot,confirm]:
+        plan=data['manifest'];conditions,geo=performance.intervals(data['blocks'],plan)
+        assert len(data['raw_invocations'])==144 and len(data['blocks'])==9
+        assert all(row['measurement']['checksum']>0 and row['measurement']['failure_output_unchanged'] for row in data['raw_invocations'])
+        for actual,expected in zip(geo['interval'],data['geometric_ratio']['interval']):assert abs(actual-expected)<1e-10
+        for actual,expected in zip(conditions,data['conditions']):
+            assert actual['condition']==expected['condition']
+            assert all(abs(a-b)<1e-10 for a,b in zip(actual['interval'],expected['interval']))
+        sizes=data['object_text_bytes']
+        gate=geo['interval'][0]>=1.10 and all(c['interval'][0]>=.97 for c in conditions) and sizes['candidate']<=2*sizes['baseline']
+        assert gate==data['performance_gate_passed']
+    assert pilot['phase']=='pilot' and not pilot['decision_eligible']
+    assert confirm['phase']=='confirmation' and confirm['decision_eligible']
+    assert (decision['decision']=='adopted')==confirm['performance_gate_passed']
+    return dict(status='complete',result_kind='exact_identity',actual_measurement_repeated=False,
+                replayed_invocations=288,decision=decision['decision'],confirmation_gate=confirm['performance_gate_passed'],
+                limitations=['Recomputes archived statistics and criteria; it is not a new timing/performance measurement'])
+
+
+def run(worker,root,transition_worker=None):
+    import count_child,reductions,confirm
+    # Fresh interpreter keeps the historical phase2 evidence module independent.
+    code='import sys,pathlib,json;sys.path.insert(0,sys.argv[1]);import replay_archive;print(json.dumps(replay_archive.run(pathlib.Path(sys.argv[2]),pathlib.Path(sys.argv[3]))))'
+    legacy=json.loads(subprocess.check_output([sys.executable,'-c',code,str(evidence.ROOT/'research/phase2'),str(worker),str(root.parent/'phase2')],text=True,timeout=60))
+    assert legacy['positive_witnesses']==9
+    g,events=count_child.roots();points=0
+    counts=json.loads((root/'p3-counts.json').read_text())
+    for row in counts['queries']:
+        data=row.get('result')
+        if not data or data['result_kind']!='certified_interval':continue
+        index=row['query']['event'];support=g.support([events[index]])
+        assert len(support)==data['support_bits']
+        assert len(data['regions'])==16
+        for region in data['regions']:
+            assert region['true_numerator']+region['false_numerator']+region['unclassified_numerator']==region['total_numerator']
+            seen=set()
+            for point in region['points']:
+                value=int.from_bytes(bytes.fromhex(point['value_hex']),'little')
+                assignment=tuple((value>>i)&1 for i in support);assert assignment not in seen;seen.add(assignment)
+                assert sum(((value>>i)&1)<<j for j,i in enumerate(support[:4]))==region['prefix']
+                assert point['mass_numerator']==1<<(384-len(support))
+                assert g.evaluate(value)[events[index]]==point['event_value']
+                ab=count_child.replay(g,value,worker);assert ab==[point['A'],point['B']]
+                points+=1
+    replayed=0
+    for name in ['solver-comparison.json','solver-longer.json']:
+        d=json.loads((root/name).read_text())
+        for row in d['queries']:
+            result=row.get('result')
+            if not result or result.get('verdict')!='sat':continue
+            w=result['witness'];q=row['query'];assert w['round_start']==q.get('round_start',0) and w['round_count']==q['round_count'] and w['bound']==q['bound']
+            assert int.from_bytes(bytes.fromhex(w['delta_hex']),'little')==1<<q['delta_bit']
+            witness.verify(w,worker);replayed+=1
+    scoped=json.loads((root/'scoped-bounds.json').read_text())
+    for row in scoped['conditions']:witness.verify(row['minimum_example'],worker);replayed+=1
+    positive=scoped['conditions'][0]['minimum_example'];before=evidence.digest(positive);bad=copy.deepcopy(positive);bad['bound']=positive['output_hw']-1
+    try:witness.verify(bad,worker)
+    except AssertionError:pass
+    else:raise AssertionError('invalid negative witness accepted')
+    assert evidence.digest(positive)==before
+    confirmation=json.loads((root/'p3-confirmation.json').read_text());assert confirmation['completed_pairs']==8388608
+    assert sum(confirmation['joint']['cells'])==1048576
+    fisher=confirm.fisher(confirmation['joint']['cells']);assert abs(fisher['log_p']-confirmation['joint']['independence']['log_p'])<1e-6
+    record_hashes=0
+    def check_manifest(obj):
+        nonlocal record_hashes
+        if isinstance(obj,dict):
+            if 'manifest_sha256' in obj and 'manifest' in obj:assert evidence.digest(obj['manifest'])==obj['manifest_sha256'];record_hashes+=1
+            for value in obj.values():check_manifest(value)
+        elif isinstance(obj,list):
+            for value in obj:check_manifest(value)
+    for path in root.glob('*.json'):check_manifest(json.loads(path.read_text()))
+    return dict(status='complete',result_kind='exact_identity',legacy_witnesses=9,p3_fixed_support_points=points,
+                new_trajectory_witnesses=replayed,negative_control_rejected=True,positive_fixture_preserved=True,
+                statistical_counts_and_fisher_recomputed=True,manifest_records_verified=record_hashes,
+                limitations=['Historical source identities stay historical; current binary replays semantic witnesses','Archived subspace certificates require the original P3 expression representation'])
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--worker',type=pathlib.Path,required=True);p.add_argument('--results',type=pathlib.Path,default=evidence.ROOT/'research/results/phase3');p.add_argument('--transition-worker',type=pathlib.Path);p.add_argument('--output',type=pathlib.Path);a=p.parse_args()
+    d=run(a.worker.resolve(),a.results,a.transition_worker)
+    if a.output:evidence.save(a.output,d)
+    print(json.dumps(d))

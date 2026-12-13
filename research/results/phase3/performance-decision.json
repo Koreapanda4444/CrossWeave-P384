@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "experiment_id": "fixed-round-implementation-decision",
+  "manifest": {
+    "input_model": "frozen compatible candidate and complete confirmation decision",
+    "criterion_sha256": "b1301bd10ab53491444f8c50375116be8764220863e7d951b01a505587d75e22"
+  },
+  "manifest_sha256": "934d45d7b3235ca80d0c151f078355e45e47e5e57d766962c13bd2b1526ed208",
+  "fingerprints": {
+    "core": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+    "tool": "738332639a87452dabf67501e34e26d6129cd79aa9f93bb268e49361b5ad31f3",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "2a91b02d88d1f943f64331b3b3845fffddc1ed48",
+  "start_time": "2026-12-13T15:58:42.292404+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "not measured by this record; associated external execution records explicitly report any sampled tree RSS",
+  "end_git_sha": "2a91b02d88d1f943f64331b3b3845fffddc1ed48",
+  "end_time": "2026-12-13T15:58:42.294096+00:00",
+  "elapsed_seconds": 0.0060166940002091,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "sample_observation",
+  "decision": "adopted",
+  "algorithm_changed": false,
+  "public_api_changed": false,
+  "old_core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "new_core_fingerprint": "da64374d64d7478f5ecbbe4ef7dacdf22d25d0664f72d2ae4ad3951938a9daf7",
+  "confirmation": {
+    "point": 1.7121142349978025,
+    "interval": [
+      1.6772269264550212,
+      1.7514388917647794
+    ]
+  },
+  "all_required_checks_passed": true,
+  "post_adoption_release_ctest": "38/38",
+  "matching_isolated_asan_ubsan": "38/38 with exact samecorefingerprint",
+  "post_adoption_archive": {
+    "status": "complete",
+    "result_kind": "exact_identity",
+    "legacy_witnesses": 9,
+    "p3_fixed_support_points": 192,
+    "new_trajectory_witnesses": 8,
+    "negative_control_rejected": true,
+    "positive_fixture_preserved": true,
+    "statistical_counts_and_fisher_recomputed": true,
+    "manifest_records_verified": 128,
+    "limitations": [
+      "Historical source identities stay historical; current binary replays semantic witnesses",
+      "Archived subspace certificates require the original P3 expression representation"
+    ]
+  },
+  "post_adoption_framing_sha256": "5b00797b850b15665b82045e854d0790a92a634af90717518f88ceac1a9a1051",
+  "api_baselines_sha256": "3f9b6b730e6ed66a59f4e3e7e87695c4f21321535deaf3cddc20ec736ac21503",
+  "ctest_log_sha256": "af875811e6a4e3ae6db2e0ee710f0aac0eea4ed50245f29f86b6842871cce2e2",
+  "limitations": [
+    "Performance improvement only; no cryptographic security gain",
+    "Earlier source fingerprints/results retained unchanged",
+    "No release/tag/license or API expansion"
+  ]
+}
