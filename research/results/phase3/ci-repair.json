@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "failed_run": 49135382207,
+  "failed_job": 151147914710,
+  "failed_sha": "41c7e783c98f64dcea160fe49310cdf9c2d862da",
+  "cause": "retention-days: 14 was accidentally included in the phase3 shell block, exit127 after successful checks",
+  "observed_ctest": "43/43",
+  "observed_archive_hashes": "9/9",
+  "repair": "restore retention-days under phase2_full upload-artifact.with; phase3 shell ends at heredoc",
+  "local_validation": "executed the exact entire corrected phase3 YAML run block successfully",
+  "research_code_changed": false
+}
