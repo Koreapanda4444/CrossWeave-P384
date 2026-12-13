@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "experiment_id": "conditional-mode-proof-attempt",
+  "manifest": {
+    "input_model": "one lazy-sampled uniform384-bit P and fixed bijective Q; full prior table history; adaptive next input must be unassigned",
+    "complete_mode_bound": false
+  },
+  "manifest_sha256": "d52082afc49239d376f7e42100602dbc8460b6c7e0c7538c161e95f1dce0b905",
+  "fingerprints": {
+    "core": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+    "tool": "a7e812526162fd40acbe7197ffe7f78119fe2c6de28703badcd51c4af2ce5e04",
+    "model": "53304f65cc6eaf7a12b7cb1d301a7b82567ed0fffc38868084335ea34e2864d0"
+  },
+  "binaries": {},
+  "start_git_sha": "6bfd866d82f7786cbb84cc5fb7aa36040064e29a",
+  "start_time": "2026-12-13T15:35:10.268274+00:00",
+  "command": [
+    "-"
+  ],
+  "seed": "0x4357504833303236",
+  "versions": {
+    "python": "3.12.16",
+    "z3-solver": "5.4.1.0",
+    "python-sat": "1.8.dev24"
+  },
+  "memory_method": "process-tree RSS observation, not cgroup enforcement",
+  "end_git_sha": "6bfd866d82f7786cbb84cc5fb7aa36040064e29a",
+  "end_time": "2026-12-13T15:35:10.272221+00:00",
+  "elapsed_seconds": 0.009337957000298047,
+  "status": "complete",
+  "stop_reason": "finite plan completed",
+  "result_kind": "conditional_theorem",
+  "local_theorems": [
+    "fresh tag fibre at most2^256/(2^384-d), capped at1",
+    "uniform-unused versus uniform-full output total variation d/2^384, deterministic projections contract TV",
+    "pre-AEAD public table hits against hidden independent key at most qP/2^128",
+    "independent-user key collision at most choose(u,2)/2^128, capped at1"
+  ],
+  "finite_formula_controls": {
+    "fresh_fibre_lemma": true,
+    "total_variation_lemma": true,
+    "key_collision_union_bound": true,
+    "complete_mode_bound": false,
+    "usage_inversion": "not_run: complete privacy/authenticity bounds are not established",
+    "unresolved_terms": [
+      "adaptive hidden-key input hits after AEAD observations",
+      "state/capacity coalescence under hidden reachable histories",
+      "reused final primitive entries including repeated failed verification",
+      "shared-table multi-user cross events"
+    ],
+    "limitations": [
+      "Local fresh-output lemmas do not bound the probability of their premises",
+      "No unknown term is replaced by zero"
+    ]
+  },
+  "complete_privacy_bound": "unknown",
+  "complete_authenticity_bound": "unknown",
+  "independent_external_review": false,
+  "proof_certificate": "not machine checked; algebraic arguments documented",
+  "unresolved": [
+    "adaptive hidden-key input hits after AEAD observations",
+    "state/capacity coalescence under hidden reachable histories",
+    "reused final primitive entries including repeated failed verification",
+    "shared-table multi-user cross events"
+  ]
+}
