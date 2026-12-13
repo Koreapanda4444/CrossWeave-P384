@@ -29,7 +29,8 @@ class Exact:
         assumptions=self.bound(w)
         if fixed is not None:assumptions += [(n+1)*(1 if (fixed>>i)&1 else -1) for i,n in enumerate(self.g.inputs)]
         begun=time.monotonic();ans=limited(self.solver,assumptions,seconds)
-        result=dict(verdict='sat' if ans is True else 'unsat' if ans is False else 'unknown',search_seconds=time.monotonic()-begun)
+        result=dict(verdict='sat' if ans is True else 'unsat' if ans is False else 'unknown',search_seconds=time.monotonic()-begun,
+                    solver_reason='timer interruption of solve_limited' if ans is None else 'solver decision')
         if ans:
             values=set(self.solver.get_model());result['input_value']=sum(int(n+1 in values)<<i for i,n in enumerate(self.g.inputs))
         return result

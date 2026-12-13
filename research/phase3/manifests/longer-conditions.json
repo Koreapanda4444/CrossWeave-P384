@@ -1,0 +1,301 @@
+{
+  "queries": [
+    {
+      "id": "d383-r3-w16-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d383-r3-w64-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d383-r6-w16-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d383-r6-w64-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d383-r12-w16-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d383-r12-w64-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r3-w16-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r3-w64-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r6-w16-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r6-w64-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r12-w16-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r12-w64-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r3-w16-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r3-w64-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r6-w16-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r6-w64-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r12-w16-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r12-w64-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r3-w16-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r3-w64-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 3,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r6-w16-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r6-w64-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 6,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r12-w16-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r12-w64-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 12,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d383-r16-w16-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d383-r16-w64-boolean",
+      "delta_bit": 383,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r16-w16-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d0-r16-w64-boolean",
+      "delta_bit": 0,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r16-w16-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d1-r16-w64-boolean",
+      "delta_bit": 1,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r16-w16-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 16,
+      "method": "boolean",
+      "seconds": 60
+    },
+    {
+      "id": "d2-r16-w64-boolean",
+      "delta_bit": 2,
+      "round_start": 0,
+      "round_count": 16,
+      "bound": 64,
+      "method": "boolean",
+      "seconds": 60
+    }
+  ],
+  "wall_seconds": 2700,
+  "memory_bytes": 4294967296,
+  "input_model": "original 384-bit paired states, full output HW",
+  "method_selection": "Boolean exact encoding selected after zero solutions in both methods: all24 builds/searches completed and lower observed RSS than BV; no probability/security implication",
+  "comparison_reserved_seconds": 720,
+  "this_reserved_seconds": 1920,
+  "total_reserved_within_structural_group": 2640,
+  "optional_retries": 0,
+  "reason_no_retries": "80 explicit finite queries are the chosen campaign; optional additional eight attempts not dispatched"
+}

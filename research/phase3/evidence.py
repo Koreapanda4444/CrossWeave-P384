@@ -1,5 +1,6 @@
 """Phase-three provenance, canonical inputs and atomic evidence writes."""
 import hashlib
+import importlib.metadata
 import json
 import pathlib
 import platform
@@ -67,7 +68,9 @@ class Record:
                          manifest_sha256=digest(manifest), fingerprints=fingerprints(),
                          binaries={str(p):sha(p) for p in binaries}, start_git_sha=git(),
                          start_time=datetime.now(timezone.utc).isoformat(), command=sys.argv,
-                         seed=hex(SEED), versions={'python':platform.python_version()},
+                         seed=hex(SEED), versions={'python':platform.python_version(),
+                           'z3-solver':importlib.metadata.version('z3-solver'),
+                           'python-sat':importlib.metadata.version('python-sat')},
                          memory_method='process-tree RSS observation, not cgroup enforcement')
 
     def finish(self, data, status='complete', reason='finite plan completed'):
