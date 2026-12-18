@@ -78,6 +78,8 @@ def original_bytes(relative):
 def verify():
     """Verify original blobs, relocated evidence, and the live cipher/reference."""
     info = catalog()
+    archive = ROOT / 'research/evidence' / info['source_archive']
+    assert hashlib.sha256(archive.read_bytes()).hexdigest() == info['source_archive_sha256'], 'historical source archive changed'
     source = original_sources()
     evidence = live = archived = 0
     for row in info['records']:
