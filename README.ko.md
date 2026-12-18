@@ -4,40 +4,25 @@
 
 ## 소개
 
-CrossWeave-P384는 384비트 순열과 고정 P12/P16을 사용하는 AEAD 후보의 C11 연구 구현입니다. 유한한 1·2·3차 연구를 완료했습니다. [규범 명세](docs/spec_ko.md)가 알고리즘·직렬화·공개 계약을 정의합니다.
-
-축소 라운드 관측과 구현 검증은 전라운드·실제 AEAD 안전성의 증명이 아닙니다.
+CrossWeave-P384는 고정 P12/P16 인터페이스와 AEAD 모드를 제공하는384비트 순열다. 규범 정의·구현·독립 검증·분석 도구와 실험 증거를 함께 제공한다. 연구 프로젝트이며 전체 라운드 안전성과 상용 사용 적합성은 입증되지 않았다.
 
 ## 구현
 
-[`crossweave.h`](include/crossweave.h)는 `crossweave_p384_12`, `crossweave_p384_16`, `crossweave_encrypt`, `crossweave_decrypt` 네 함수를 제공합니다.
+C11·OpenSSL 3 라이브러리는 P12·P16 및 키·nonce·tag·rate가 각각16바이트인 AEAD를 제공한다. AD와 메시지 한도는 각각16MiB다. 채택된 고정 라운드 구현은 규범 순열과 공개 계약을 보존한다. 공개 헤더는 `include/crossweave.h`다.
 
-| 항목 | 크기 |
-| --- | --- |
-| 상태 | 48바이트 |
-| 키·nonce·별도 tag | 각각16바이트 |
-| AEAD rate / capacity | 16 / 32바이트 |
-| 메시지·부가 데이터 상한 | 각각16 MiB |
-
-암호문 길이는 평문과 같습니다. 정확한 in-place를 지원하고 부분 중첩을 거부합니다. 실패 시 호출자 출력을 보존하며 복호화는 전체 tag 검증 뒤에 평문을 공개합니다. 비어 있지 않은 데이터에는 해제 전 소거하는 임시 버퍼를 사용합니다. 호출 간 공유 가변 상태는 없습니다. 키별 nonce 고유성은 호출자 책임이며 [API 안내](docs/api_ko.md)에 계약을 설명합니다.
-
-라이브러리는 소거와 tag 비교에 OpenSSL을 사용하고 RC·IV는 저장된 상수 배열입니다. 채택한 상수 라운드 스칼라 구현은 규범 수식과 정리 계약을 보존합니다. 과거 baseline·후보 소스는 명시적으로 켜는 연구 target으로 분리돼 있으며 설치하지 않습니다.
+C11·CMake3.20 이상·OpenSSL3을 사용한다. 테스트·연구에는 Python3.11 이상이 필요하며 저장 연구의 기준은 Python3.12다. 라이브러리 전용 빌드에는 Python·solver가 필요하지 않다. 연구 인터페이스와 비교 후보는 설치 공개 라이브러리에 포함하지 않는다.
 
 ## 연구 결과
 
-| 연구 | 보존한 결과 |
-| --- | --- |
-| 1차 | 독립 순열·AEAD 대조, 지역 관계, 축소 라운드 투영 관측, 프레이밍·성능 실험. |
-| 2차 | 균등 전체 상태의 E383 → bit1에 대한 정확 P2 확률 `279168614401 / 562949953421312`, 공유 carry 계수, P3 신호 확인 및 제한된 차분·선형·cube·회전·모드 분석. |
-| 3차 | P3 좌표 축약과 같은 입력 사건의 의존성, exact Boolean 제약·범위가 한정된 완전열거, 상관 순열 모드와 국소 조건부 정리, 호환 상수 라운드 최적화. |
+- 균등 전체 상태의 P2 투영 사건 E383→bit1 확률은 정확히 `279168614401/562949953421312`다.
+- P3 좌표 축약은 공유 의존성을 유지한다. 독립 주변·공동 표본에서 편향과 의존성을 확인했으며 유용한 정확 P3 확률은 확보하지 못했다.
+- 정확 Boolean/CNF 모델·제한 solver 비교·4096상태 부분공간 전수 계산은 명시한 범위의 사실이다. 전체 P12/P16 안전성 경계가 아니며 미해결·미실행 상태를 보존한다.
+- AEAD 프레이밍과 상관 순열 게임의 조건부 보조정리를 얻었다. 전체 LR/INT 경계와 운용 키 수명은 확보하지 못했다.
+- 채택한 호환 구현은 기록된 확인환경에서 전체API 기하평균1.712114배,99% paired-bootstrap구간[1.677227,1.751439]의 속도 개선을 보였다.
 
-P3의 정확 확률과 유용한 전체 영역의 긴 라운드·모드 경계는 여전히 미해결입니다. 저장된 만족 배정과 자유 상태의 합류 사례는 명시된 범위의 증거입니다. 원래 전라운드의 키 복구·위조 결과를 얻지 못했습니다. [연구 평가](docs/phase3_assessment_ko.md)와 [최종 인계](docs/phase3_handoff_ko.md)에 주장과 한계를 설명합니다.
-
-채택한 구현은 독립 정확성·계약·설치·sanitizer 검증을 통과했습니다. 기록한 동일 host GCC Release의 별도9ABBA 확인에서8조건 전체API throughput 기하평균 **1.712배**, 99% paired bootstrap 구간 **[1.677,1.751]**을 측정했습니다. [성능 보고](docs/phase3_performance_ko.md)에 사전 규칙·원시 측정·compiler/host 한계를 보존했습니다. 구현 개선이며 알고리즘은 같습니다.
+[통합 암호분석](docs/cryptanalysis_ko.md)은 각 주장에 가정·증명·원시 counts·미해결 결과를 연결한다. 상세 연구 문서는 한국어로 제공한다.
 
 ## 빌드 및 사용
-
-CMake3.20 이상, C11 컴파일러와 OpenSSL3.x 개발 파일이 필요합니다. 테스트에는 Python3.11 이상이 필요하고 라이브러리 전용 빌드에는 Python·solver가 필요하지 않습니다.
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
@@ -45,55 +30,25 @@ cmake --build build --config Release --parallel 2
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-공개 라이브러리를 설치하고 CMake 패키지로 사용하는 예입니다.
+라이브러리 전용은 `-DBUILD_TESTING=OFF`를 사용한다. `cmake --install build --config Release --prefix /your/prefix`로 공개 라이브러리와CMake package를 설치한다. 외부 소비자는 `find_package(CrossWeaveP384 CONFIG REQUIRED)`와 `CrossWeaveP384::crossweave`를 사용한다. 소유권·버퍼·오류·예제는 [API](docs/api_ko.md)에 있다.
+
+## 검증 및 재현
 
 ```sh
-cmake -S . -B build-lib -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
-cmake --build build-lib --config Release
-cmake --install build-lib --config Release --prefix /your/prefix
-cmake -S examples/consumer -B build-consumer -DCMAKE_PREFIX_PATH=/your/prefix
-cmake --build build-consumer --config Release
-ctest --test-dir build-consumer -C Release --output-on-failure
-```
-
-소비자는 `find_package(CrossWeaveP384 CONFIG REQUIRED)`와 `CrossWeaveP384::crossweave`를 사용합니다. [독립 예제](examples/consumer/main.c)는 설치된 헤더로 순열·AEAD KAT와 인증 실패를 검증합니다. GNU 표준 설치 디렉터리를 설정할 수 있습니다. 라이브러리·공개 헤더·CMake 패키지 정보만 설치하며 OpenSSL은 외부 의존성입니다. 필요하면 `OPENSSL_ROOT_DIR`를 지정합니다.
-
-## 선택 연구 및 검증
-
-연구·벤치마크 옵션은 기본 OFF입니다. 통합 Linux 연구 구성은 고정 의존성을 사용합니다.
-
-```sh
-python -m pip install -r research/phase2/requirements.txt -r research/phase3/requirements.txt
-cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON -DCRYPTO_BUILD_PHASE3_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
+python -m pip install -r research/requirements.txt
+cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_BUILD_EXACT_RESEARCH=ON -DCRYPTO_BUILD_STRUCTURAL_RESEARCH=ON
 cmake --build build-research --config Release --parallel 2
 ctest --test-dir build-research -C Release --output-on-failure
-cmake --build build-research --config Release --target phase3-smoke phase3-archive-check
+python -m research list
+python -m research verify
 ```
 
-새 소스 사본의 통합 Release·ASan/UBSan에서 각각 **43/43**을 통과했습니다. 순열 결과·역변환13,472건과 AEAD400사례, 실패 원자성·실제 최대 길이·동시성·패키지 이동 설치·Python 탐색을 차단한 구성을 포함합니다. [GitHub Actions](https://github.com/Koreapanda4444/CrossWeave-P384/actions)는 Linux GCC/Clang·macOS·Windows 공개 native 빌드, 기본 누수 검사의 sanitizer와 별도2/3차 정확 연구 회귀를 실행합니다. 로컬 LSan은 ptrace로 프로세스 검사가 차단돼 원격 기본 누수 검사와 구분합니다.
+연구 옵션의 기본값은OFF다. `python -m research run EXPERIMENT --help`로 기존 실행기를 선택하며 등록 입력·예산을 바꾸지 않는다. smoke와 저장 증거 재생은 장시간 full캠페인을 반복하지 않는다.
 
-위 연구 의존성을 설치한 뒤 통합 Linux sanitizer를 실행하는 예입니다.
-
-```sh
-cmake -S . -B build-sanitize -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON -DCRYPTO_BUILD_PHASE3_RESEARCH=ON -DCRYPTO_ENABLE_SANITIZERS=ON
-cmake --build build-sanitize --parallel 2
-ctest --test-dir build-sanitize --output-on-failure
-```
-
-smoke·archive target은 유한한 결정적 검사입니다. 전체 캠페인은 명시적으로 실행합니다.
-
-```sh
-python research/phase3/run.py --suite full --build-dir build-research --config Release --manifest research/phase3/manifests/full.json --output build-research/phase3-full
-```
-
-checkpoint는 manifest·소스/코어/도구·저장 입력·바이너리를 결합합니다. `--resume`는 같은 식별자에서만 허용하며 예약 예산과 중단 상태를 보존합니다. 식별자가 바뀌면 새 출력 디렉터리를 사용합니다. timing·통계 유의성은 기본 CI의 확률적 통과 조건에 넣지 않습니다. [실행 안내](docs/phase3_execution_ko.md)에 전체 유한 실행과 자원 제어의 한계를 설명합니다.
+`research/`의 도구와 결과는 주제별로, 공유 실행·출처 코드는 `research/common`에 둔다. [증거 목록](research/evidence/catalog.json)은 원본 경로·크기·SHA-256·Git blob과 현재 위치를 연결한다. 불변 결과·등록·역사적ID의 바이트를 보존한다. source archive는 hash에 묶인 원래 소스와 방법론을 보존하며 현재 리팩토링 도구와 구별한다. checkpoint는 일치하는 identity에서만 재개할 수 있다.
 
 ## 문서
 
-- [규범 명세](docs/spec_ko.md) · [API·설치](docs/api_ko.md)
-- [1차 분석](docs/security_ko.md) · [2차 인계](docs/phase2_handoff_ko.md)
-- [P3 구조](docs/phase3_structure_ko.md) · [순열 경계](docs/phase3_bounds_ko.md)
-- [AEAD 모델](docs/phase3_aead_ko.md) · [성능](docs/phase3_performance_ko.md)
-- [실행](docs/phase3_execution_ko.md) · [평가](docs/phase3_assessment_ko.md) · [최종 인계](docs/phase3_handoff_ko.md)
-
-상세 연구 문서는 한국어로 유지합니다. 소유자가 배포 라이선스를 선택하지 않은 상태입니다. OpenSSL3의 Apache-2.0과 선택 solver 의존성의 각 라이선스는 별도로 적용됩니다.
+- [규범 사양](docs/spec_ko.md) · [API](docs/api_ko.md) · [구현](docs/implementation_ko.md)
+- [암호분석](docs/cryptanalysis_ko.md) · [보안 평가](docs/security_ko.md)
+- [실험 방법론](docs/research-methodology_ko.md) · [빌드·검증](docs/validation_ko.md) · [성능](docs/performance_ko.md)

@@ -1,0 +1,4 @@
+# Optional research tools; not a public-library dependency.
+z3-solver==5.4.1.0
+python-sat==1.8.dev24
+six==1.17.0

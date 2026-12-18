@@ -1,6 +1,14 @@
 """Reproduce the discarded LE64 experiment in a generated build-only source tree."""
+
+# Allow direct script execution and qualified package imports from any working directory.
+import sys as _sys
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]
+if str(_REPO_ROOT) not in _sys.path:
+    _sys.path.insert(0, str(_REPO_ROOT))
+from research.common.layout import resolve as _relocate, command_arg as _command_arg, copy_group as _copy_group
 import argparse,pathlib,shutil,subprocess,hashlib,json
-ROOT=pathlib.Path(__file__).resolve().parents[1]
+ROOT=_REPO_ROOT
 
 def candidate(text):
     old='    for(size_t j=0;j<16;++j) s[j]^=block[j];'
@@ -26,10 +34,10 @@ def candidate(text):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--directory',type=pathlib.Path,default=ROOT/'build/full-block-trial');a=p.parse_args();dest=a.directory.resolve()
     if not dest.is_relative_to(ROOT/'build'):raise ValueError('experiment directory must be under build/')
-    source=dest/'source';build=dest/'build';source.mkdir(parents=True,exist_ok=True)
-    for name in ('src','include','tests','research','bench'):shutil.copytree(ROOT/name,source/name,dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__'))
+    source=dest/'source';build=dest/'build';_relocate(source).mkdir(parents=True, exist_ok=True)
+    for name in ('src','include','tests','research','bench'):_copy_group(ROOT/name,source/name,dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__'))
     shutil.copyfile(ROOT/'CMakeLists.txt',source/'CMakeLists.txt')
-    path=source/'src/crossweave_aead.c';path.write_text(candidate(path.read_text()))
-    print(json.dumps({'candidate_aead_sha256':hashlib.sha256(path.read_bytes()).hexdigest()}),flush=True)
-    commands=[['cmake','-S',str(source),'-B',str(build),'-DCMAKE_BUILD_TYPE=Release','-DBUILD_TESTING=ON','-DCRYPTO_BUILD_RESEARCH=ON','-DCRYPTO_BUILD_BENCHMARKS=ON'],['cmake','--build',str(build),'--config','Release','--parallel','2'],['ctest','--test-dir',str(build),'-C','Release','--output-on-failure'],['cmake','--build',str(build),'--config','Release','--target','bench']]
+    path=source/'src/crossweave_aead.c';_relocate(path).write_text(candidate(_relocate(path).read_text()))
+    print(json.dumps({'candidate_aead_sha256': hashlib.sha256(_relocate(path).read_bytes()).hexdigest()}), flush=True)
+    commands=[['cmake','-S',str(_command_arg(source)),'-B',str(_command_arg(build)),'-DCMAKE_BUILD_TYPE=Release','-DBUILD_TESTING=ON','-DCRYPTO_BUILD_RESEARCH=ON','-DCRYPTO_BUILD_BENCHMARKS=ON'],['cmake','--build',str(_command_arg(build)),'--config','Release','--parallel','2'],['ctest','--test-dir',str(_command_arg(build)),'-C','Release','--output-on-failure'],['cmake','--build',str(_command_arg(build)),'--config','Release','--target','bench']]
     for command in commands:subprocess.run(command,check=True)

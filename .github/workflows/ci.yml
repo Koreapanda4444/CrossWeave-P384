@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       run_full_research:
-        description: Run the bounded7200-second second-phase campaign
+        description: Run the bounded7200-second exact campaign
         type: boolean
         default: false
 permissions:
@@ -83,8 +83,8 @@ jobs:
           UBSAN_OPTIONS: halt_on_error=1
         run: ctest --test-dir build-sanitize --output-on-failure
 
-  phase2:
-    name: Exact second-phase regressions
+  exact-research:
+    name: Exact permutation regressions
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -97,16 +97,16 @@ jobs:
       - name: Install optional research dependencies
         run: |
           sudo apt-get update && sudo apt-get install -y libssl-dev
-          python -m pip install -r research/phase2/requirements.txt
+          python -m pip install -r research/requirements.txt
       - name: Configure research without scalar candidate
-        run: cmake -S . -B build-phase2 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON
+        run: cmake -S . -B build-exact-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_BUILD_EXACT_RESEARCH=ON
       - name: Build and deterministic checks
         run: |
-          cmake --build build-phase2 --parallel 2
-          ctest --test-dir build-phase2 --output-on-failure
-          cmake --build build-phase2 --target phase2-smoke
-  phase2_full:
-    name: Manual bounded second-phase campaign
+          cmake --build build-exact-research --parallel 2
+          ctest --test-dir build-exact-research --output-on-failure
+          cmake --build build-exact-research --target research-exact-smoke
+  exact_full:
+    name: Manual bounded exact campaign
     if: github.event_name == 'workflow_dispatch' && inputs.run_full_research
     runs-on: ubuntu-24.04
     timeout-minutes: 135
@@ -120,22 +120,22 @@ jobs:
       - name: Install optional research dependencies
         run: |
           sudo apt-get update && sudo apt-get install -y libssl-dev
-          python -m pip install -r research/phase2/requirements.txt
+          python -m pip install -r research/requirements.txt
       - name: Configure and build
         run: |
-          cmake -S . -B build-phase2 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON
-          cmake --build build-phase2 --parallel 2
+          cmake -S . -B build-exact-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_EXACT_RESEARCH=ON
+          cmake --build build-exact-research --parallel 2
       - name: Full finite campaign
-        run: cmake --build build-phase2 --target phase2-full
+        run: cmake --build build-exact-research --target research-exact-full
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: bounded-phase2-research
-          path: build-phase2/phase2-full
+          name: bounded-exact_research
+          path: build-exact-research/research-exact-full
           retention-days: 14
 
-  phase3:
-    name: Exact third-phase regressions
+  structural-research:
+    name: Structural and mode regressions
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -148,23 +148,12 @@ jobs:
       - name: Install optional structural dependencies
         run: |
           sudo apt-get update && sudo apt-get install -y libssl-dev
-          python -m pip install -r research/phase3/requirements.txt
+          python -m pip install -r research/requirements.txt
       - name: Configure research with the adopted production core
-        run: cmake -S . -B build-phase3 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2_RESEARCH=ON -DCRYPTO_BUILD_PHASE3_RESEARCH=ON -DCRYPTO_BUILD_PHASE3_CANDIDATE=OFF
+        run: cmake -S . -B build-structural-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_EXACT_RESEARCH=ON -DCRYPTO_BUILD_STRUCTURAL_RESEARCH=ON -DCRYPTO_BUILD_FIXED_ROUND_REFERENCE=OFF
       - name: Build and deterministic regressions
         run: |
-          cmake --build build-phase3 --parallel 2
-          ctest --test-dir build-phase3 --output-on-failure
-      - name: Verify archived result hashes
-        run: |
-          python - <<'PY'
-          import hashlib, json, pathlib
-          root = pathlib.Path('research/results/phase3').resolve()
-          for index_name in ('full-component-index.json', 'evidence-index.json'):
-              index = json.loads((root / index_name).read_text())
-              for name, expected in index['files'].items():
-                  path = (root / name).resolve()
-                  assert path.is_relative_to(root)
-                  assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, name
-              print('Verified', len(index['files']), 'files from', index_name)
-          PY
+          cmake --build build-structural-research --parallel 2
+          ctest --test-dir build-structural-research --output-on-failure
+      - name: Verify immutable evidence and relocation map
+        run: python -m research verify

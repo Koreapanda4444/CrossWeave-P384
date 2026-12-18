@@ -186,7 +186,7 @@ if(BUILD_TESTING)
 endif()
 if(CRYPTO_BUILD_RESEARCH)
   find_package(Python3 3.11 REQUIRED COMPONENTS Interpreter)
-  add_executable(omitted_ad research/omitted_ad.c)
+  add_executable(omitted_ad research/aead/omitted_ad.c)
   target_include_directories(omitted_ad PRIVATE src tests)
   target_link_libraries(omitted_ad PRIVATE crossweave cw_options OpenSSL::Crypto)
   if(BUILD_TESTING)
@@ -194,41 +194,41 @@ if(CRYPTO_BUILD_RESEARCH)
   endif()
 endif()
 if(CRYPTO_BUILD_RESEARCH)
-  add_executable(local_runner research/local_runner.c)
-  target_include_directories(local_runner PRIVATE src tests)
+  add_executable(local_runner research/structural/local_runner.c)
+  target_include_directories(local_runner PRIVATE src tests research/common)
   target_link_libraries(local_runner PRIVATE crossweave cw_options)
   if(BUILD_TESTING)
-    add_test(NAME local_msb_relations COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/local_relations.py $<TARGET_FILE:local_runner>)
+    add_test(NAME local_msb_relations COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/structural/local_relations.py $<TARGET_FILE:local_runner>)
   endif()
 endif()
 if(CRYPTO_BUILD_RESEARCH)
-  add_executable(differential_worker research/differential_worker.c)
-  target_include_directories(differential_worker PRIVATE src tests)
+  add_executable(differential_worker research/differential/baseline_worker.c)
+  target_include_directories(differential_worker PRIVATE src tests research/common)
   target_link_libraries(differential_worker PRIVATE crossweave cw_options)
   add_custom_target(research-discovery
-    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/experiments.py $<TARGET_FILE:differential_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/discovery.json
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/differential/baseline_sampling.py $<TARGET_FILE:differential_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/discovery.json
     DEPENDS differential_worker VERBATIM)
   if(BUILD_TESTING)
-    add_test(NAME differential_experiment_contract COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/check_experiments.py $<TARGET_FILE:differential_worker>)
+    add_test(NAME differential_experiment_contract COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/tests/research/test_baseline_sampling.py $<TARGET_FILE:differential_worker>)
   endif()
 endif()
 if(CRYPTO_BUILD_RESEARCH)
   add_custom_target(research-fixed
-    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/fixed_hypothesis.py $<TARGET_FILE:differential_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/fixed-hypothesis.json
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/differential/fixed_hypothesis.py $<TARGET_FILE:differential_worker> --output ${CMAKE_CURRENT_BINARY_DIR}/fixed-hypothesis.json
     DEPENDS differential_worker VERBATIM)
 endif()
 if(CRYPTO_BUILD_RESEARCH)
-  add_executable(framing_runner research/framing_runner.c tests/permutation_test.c)
+  add_executable(framing_runner research/aead/framing_runner.c tests/permutation_test.c)
   target_include_directories(framing_runner PRIVATE src tests)
   target_link_libraries(framing_runner PRIVATE crossweave cw_options)
   if(BUILD_TESTING)
-    add_test(NAME framing_smoke COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/framing.py $<TARGET_FILE:framing_runner> $<TARGET_FILE:aead_runner> --smoke --output ${CMAKE_CURRENT_BINARY_DIR}/framing-smoke.json)
+    add_test(NAME framing_smoke COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/aead/framing.py $<TARGET_FILE:framing_runner> $<TARGET_FILE:aead_runner> --smoke --output ${CMAKE_CURRENT_BINARY_DIR}/framing-smoke.json)
   endif()
 endif()
 if(CRYPTO_BUILD_RESEARCH)
   foreach(mode smoke full)
     add_custom_target(research-${mode}
-      COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/run.py --mode ${mode}
+      COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/experiments/framing_suite.py --mode ${mode}
         --worker $<TARGET_FILE:differential_worker> --local-runner $<TARGET_FILE:local_runner>
         --framing-runner $<TARGET_FILE:framing_runner> --omitted-ad $<TARGET_FILE:omitted_ad>
         --aead-runner $<TARGET_FILE:aead_runner> --output ${CMAKE_CURRENT_BINARY_DIR}/research-${mode}/result.json
@@ -263,12 +263,18 @@ if(CRYPTO_BUILD_BENCHMARKS)
     DEPENDS crossweave_benchmark VERBATIM)
 endif()
 
-# Solver-based research stays separate from the production library and phase1 tools.
-option(CRYPTO_BUILD_PHASE2_RESEARCH "Build optional second-phase exact research tools" OFF)
-if(CRYPTO_BUILD_PHASE2_RESEARCH)
-  add_subdirectory(research/phase2)
+# Exact and structural tools stay separate from the production library.
+option(CRYPTO_BUILD_EXACT_RESEARCH "Build optional exact permutation analysis tools" OFF)
+if(CRYPTO_BUILD_EXACT_RESEARCH)
+  include(cmake/ExactResearch.cmake)
 endif()
-option(CRYPTO_BUILD_PHASE3_RESEARCH "Build optional third-phase structural research tools" OFF)
-if(CRYPTO_BUILD_PHASE3_RESEARCH)
-  add_subdirectory(research/phase3)
+option(CRYPTO_BUILD_STRUCTURAL_RESEARCH "Build optional structural and AEAD-model tools" OFF)
+if(CRYPTO_BUILD_STRUCTURAL_RESEARCH)
+  include(cmake/StructuralResearch.cmake)
+endif()
+
+if(BUILD_TESTING)
+  add_test(NAME evidence_relocation COMMAND ${Python3_EXECUTABLE}
+    ${CMAKE_CURRENT_SOURCE_DIR}/tests/test_evidence_layout.py)
+  set_tests_properties(evidence_relocation PROPERTIES TIMEOUT 60)
 endif()

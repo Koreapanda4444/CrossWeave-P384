@@ -1,0 +1,6 @@
+{
+  "framing": "research.experiments.framing_suite",
+  "permutation": "research.experiments.permutation_suite",
+  "structural": "research.experiments.structure_suite",
+  "witnesses": "research.evidence.replay_structure"
+}
