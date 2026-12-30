@@ -1,0 +1,33 @@
+{
+  "classification": "TESTED_LOCAL_REMOTE_PENDING",
+  "required_jobs": 7,
+  "native_platform_jobs": 5,
+  "native_profiles": [
+    "Debug",
+    "Release"
+  ],
+  "local_native": {
+    "status": "passed",
+    "os": "Linux",
+    "architecture": "x86_64",
+    "C_profiles": {
+      "Release": {
+        "tests": 30,
+        "failures": 0
+      }
+    },
+    "Rust_KAT": "passed",
+    "three_language_interoperability": "passed"
+  },
+  "maximum_only": {
+    "status": "passed",
+    "cases": 6
+  },
+  "pinned": {
+    "Lean": "4.19.0",
+    "Rust": "1.85.1",
+    "action_refs": "40-character commit SHA"
+  },
+  "legacy_workflow": "definitions preserved; manual only; not executed or counted",
+  "remote_state": "observe actual run after this commit is pushed"
+}

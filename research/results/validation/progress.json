@@ -162,9 +162,16 @@
   },
   {
     "step": 122,
-    "sha": null,
+    "sha": "8dddb77ad66d3ee68cbe1cdac4bef04feb4505ee",
     "message": "test: validate portability and installed consumer compatibility",
     "validation": "GCC14.2 and bundled Clang18.1.6 Debug/Release:30/30 each; standalone C11 headers and relocated installs; Python/Cargo/Rust/Lean denied in library-only consumers; nonlocal CI pending",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 123,
+    "sha": null,
+    "message": "ci: integrate formal correctness and interoperability checks",
+    "validation": "New assurance workflow statically validated; portable native harness Release30/30 plus Rust/interop and maximum-only6 cases passed locally; seven remote jobs pending after push; legacy definitions manual only",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

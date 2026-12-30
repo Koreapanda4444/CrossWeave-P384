@@ -34,12 +34,13 @@ def main():
     ap.add_argument('--c-runner', required=True, type=Path)
     ap.add_argument('--rust-runner', required=True, type=Path)
     ap.add_argument('--maximum', action='store_true')
+    ap.add_argument('--maximum-only', action='store_true')
     ap.add_argument('--maximum-python', action='store_true')
     ap.add_argument('--output', type=Path)
     args = ap.parse_args()
     c, rust, py = args.c_runner.resolve(), args.rust_runner.resolve(), oracle()
     start=time.monotonic(); digest=hashlib.sha256(); p_count=0
-    for index in range(260):
+    for index in range(0 if args.maximum_only else 260):
         state = bytes(48) if index==0 else bytes([255])*48 if index==1 else bytes(range(48)) if index==2 else bytes([128])*48 if index==3 else fixture('permutation',index,48)
         for op, rounds in enumerate((12,16)):
             expected=py.permute(state,rounds)
@@ -47,7 +48,7 @@ def main():
             assert invoke(rust,bytes([op])+state)==expected
             digest.update(expected);p_count+=1
     case_count=cross=negative=0
-    for a in LENGTHS:
+    for a in ([] if args.maximum_only else LENGTHS):
         for m in LENGTHS:
             i=case_count;key=fixture('key',i,16);nonce=i.to_bytes(16,'little')
             ad=fixture('ad',i,a);plaintext=fixture('message',i,m)
@@ -70,7 +71,7 @@ def main():
             digest.update(pc+pt);negative+=3;case_count+=1
     print(f'normal matrix: {case_count} cases, {cross} cross decryptions',flush=True)
     maximum=[]
-    if args.maximum or args.maximum_python:
+    if args.maximum or args.maximum_python or args.maximum_only:
         pairs=[(MAXIMUM-1,0),(MAXIMUM,0),(0,MAXIMUM-1),(0,MAXIMUM),
                (MAXIMUM-1,MAXIMUM-1),(MAXIMUM,MAXIMUM)]
         for i,(a,m) in enumerate(pairs):
@@ -102,12 +103,12 @@ def main():
         if len(malformed)==49: malformed+=b'\x01'
         invoke(c,malformed,2);invoke(rust,malformed,2)
     result={'status':'passed','fixture_domain':'CrossWeave/assurance/interop/v1/',
-            'permutation_states':260,'permutation_outputs_per_implementation':p_count,
+            'permutation_states':0 if args.maximum_only else 260,'permutation_outputs_per_implementation':p_count,
             'ad_and_message_boundary_lengths':LENGTHS,'aead_three_way_cases':case_count,
             'cross_implementation_decryptions':cross,'origin_destination_pairs':9,
             'modified_tag_rejections':negative,'excessive_length_cases_per_implementation':2,
             'malformed_adapter_cases_per_binary':5,'maximum_cases':maximum,
-            'maximum_python_requested':args.maximum_python,'output_digest_sha256':digest.hexdigest(),
+            'maximum_python_requested':args.maximum_python,'maximum_only':args.maximum_only,'output_digest_sha256':digest.hexdigest(),
             'seconds':round(time.monotonic()-start,3),'Python_optimization':'immutable rc memoization only',
             'scope':'functional equality and rejection; no security-strength or leakage inference'}
     if args.output: args.output.write_text(json.dumps(result,indent=2)+'\n')

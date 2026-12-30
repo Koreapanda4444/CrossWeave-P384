@@ -1,0 +1,118 @@
+name: CrossWeave assurance
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: crossweave-assurance-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  native:
+    name: ${{ matrix.os }} / ${{ matrix.cc || 'MSVC' }} / public API
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, cc: gcc, maximum: true}
+          - {os: ubuntu-24.04, cc: clang, maximum: false}
+          - {os: ubuntu-24.04-arm, cc: gcc, maximum: false}
+          - {os: macos-15, cc: clang, maximum: false}
+          - {os: windows-2025, cc: '', maximum: false}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    env:
+      CC: ${{ matrix.cc }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Linux dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libssl-dev
+      - name: macOS OpenSSL location
+        if: runner.os == 'macOS'
+        run: echo "OPENSSL_ROOT_DIR=$(brew --prefix openssl@3)" >> "$GITHUB_ENV"
+      - name: Windows OpenSSL location
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          "OPENSSL_ROOT_DIR=$env:ProgramFiles\OpenSSL" | Out-File -FilePath $env:GITHUB_ENV -Append
+          "$env:ProgramFiles\OpenSSL\bin" | Out-File -FilePath $env:GITHUB_PATH -Append
+      - name: Pinned Rust toolchain
+        run: rustup toolchain install 1.85.1 --profile minimal
+      - name: Select pinned Rust default
+        run: rustup default 1.85.1
+      - name: Debug, Release, installed consumers, Rust KATs and three-language interoperability
+        run: python tests/formal/ci_native.py
+      - name: Actual maximum C and Rust inputs
+        if: matrix.maximum
+        run: python tests/formal/check_interoperability.py --c-runner build-native/Release/interop_runner --rust-runner reference/rust/target/release/crossweave-reference --maximum-only --output build-native/maximum.json
+      - name: Selected optimized cleanup and dataflow contracts
+        if: matrix.maximum
+        run: |
+          python tests/formal/check_cleanup.py --build build-native/Release --output build-native/cleanup.json
+          python tests/formal/check_flow.py --build build-native/Release --output build-native/flow.json
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: assurance-${{ matrix.os }}-${{ matrix.cc || 'MSVC' }}
+          path: build-native/**/*.json
+          retention-days: 14
+  sanitizers:
+    name: ASan UBSan and leak detection
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y libssl-dev
+      - name: Release, ASan, UBSan, actual maximum, leak backend and leak negative control
+        run: python tests/formal/check_memory.py --build-root build-memory-ci --output memory-ci.json
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: memory-assurance
+          path: memory-ci.json
+          retention-days: 14
+  formal:
+    name: Lean4.19.0 clean proofs and axiom audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned Lean distribution with recorded checksum
+        shell: bash
+        run: |
+          sudo apt-get update && sudo apt-get install -y zstd
+          curl --fail --location --retry 3 -o lean.tar.zst https://releases.lean-lang.org/lean4/v4.19.0/lean-4.19.0-linux.tar.zst
+          echo '6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst' | sha256sum --check
+          mkdir "$RUNNER_TEMP/crossweave-lean"
+          tar --zstd -xf lean.tar.zst -C "$RUNNER_TEMP/crossweave-lean" --strip-components=1
+          echo "$RUNNER_TEMP/crossweave-lean/bin" >> "$GITHUB_PATH"
+          rm lean.tar.zst
+      - name: Source bridge, clean proofs, theorem inventory, axioms and executable KATs
+        run: |
+          python tests/formal/check_refinement.py
+          python tests/formal/check_proofs.py --output formal-ci.json
+          python -m research verify
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: formal-assurance
+          path: formal-ci.json
+          retention-days: 14
