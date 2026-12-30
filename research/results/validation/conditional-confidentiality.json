@@ -1,0 +1,84 @@
+{
+  "status": "complete",
+  "classification": "CONDITIONAL",
+  "theorem_id": "C-PRIV-CPA",
+  "model": "I-Q; I-PQ by conditioning on independentQ",
+  "statement": "AdvIND$CPA<=min(1,beta_priv+Q*(Q-1)/(2*2^384)); LR<=min(1,beta0+beta1+Q*(Q-1)/2^384)",
+  "beta_priv": "actual ideal-permutation probability of unexpected reuse/exposure of any private encryptionP table edge, canonicalized through fixedQ",
+  "beta_value": null,
+  "proof_method": "explicit one-step retry coupling and transcript induction until first named bad event; no conditioning on future good transcripts",
+  "machine_checked": {
+    "theorems": {
+      "SecurityCounting": 22,
+      "ParametricAEAD": 11
+    },
+    "sources": {
+      "proofs/CrossWeave/SecurityCounting.lean": "d3ce2d91812b6bad234ce64b899d4fedf20d63bca1d9392d1808ac3a0cfe51df",
+      "proofs/CrossWeave/ParametricAEAD.lean": "b3607cab2163bbe5c55b13c17875e07f55ffe81316e9121ce5857d5736b583c0"
+    },
+    "assumption_audit": {
+      "SecurityCounting": [
+        "'CrossWeave.Security.mass_nil' does not depend on any axioms",
+        "'CrossWeave.Security.mass_cons' does not depend on any axioms",
+        "'CrossWeave.Security.weight_nil' does not depend on any axioms",
+        "'CrossWeave.Security.weight_cons' does not depend on any axioms",
+        "'CrossWeave.Security.mass_le_total' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.mass_complement' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.mass_or_bound' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.coupled_mass_bounds' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.difference_lemma' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.distance_triangle' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.conditional_distance' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.distance_le_total' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.twice_triangular' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.budgeted_coupling' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.lr_triangle_bound' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.state_space_positive' does not depend on any axioms",
+        "'CrossWeave.Security.retry_total_weight' depends on axioms: [propext]",
+        "'CrossWeave.Security.retry_output_weight' depends on axioms: [propext]",
+        "'CrossWeave.Security.retry_bad_fraction' depends on axioms: [propext]",
+        "'CrossWeave.Security.retry_total_positive' depends on axioms: [propext, Quot.sound]",
+        "'CrossWeave.Security.state_rate_capacity' depends on axioms: [propext]",
+        "'CrossWeave.Security.xorVector_involutive' depends on axioms: [propext, Quot.sound]"
+      ],
+      "ParametricAEAD": [
+        "'CrossWeave.Security.AEAD.real_p16_function' depends on axioms: [propext,",
+        " Classical.choice,",
+        " Lean.ofReduceBool,",
+        " Quot.sound]",
+        "'CrossWeave.Security.AEAD.init_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.advance_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.adStep_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.encStep_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.decStep_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.finish_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.absorb_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.tag_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.encrypt_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'CrossWeave.Security.AEAD.decrypt_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+      ]
+    }
+  },
+  "hand_proved": [
+    "retry kernel marginal correctness",
+    "uniform response projection/XOR and complete CPA observation law",
+    "adaptive common-table coupling with canonical forward/inverse public calls",
+    "union bound of at mostQ full-space draw failures and fundamental difference lemma"
+  ],
+  "not_machine_checked": [
+    "entire adaptive probability game and ghost extraction correspondence"
+  ],
+  "proved_implementation_connection": "parametric encryption/decryption under real primitives equal normative functional core, all inputs",
+  "verification_enabled_privacy": "requires authenticity/reject-game hop; deferred to114, not claimed here",
+  "unresolved_obligations": [
+    "quantitative beta_priv bound for actual reachable histories",
+    "transfer from ideal-permutation model to original fixedR",
+    "external independent proof review"
+  ],
+  "full_round_security_bits": null,
+  "practical_key_lifetime": null,
+  "new_cryptanalytic_experiments": 0,
+  "reproduction": [
+    "cd proofs && lake build CrossWeave"
+  ]
+}

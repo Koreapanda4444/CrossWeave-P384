@@ -6,3 +6,5 @@ import CrossWeave.Transitions
 import CrossWeave.RoundTrip
 import CrossWeave.Contracts
 import CrossWeave.SecurityModel
+import CrossWeave.SecurityCounting
+import CrossWeave.ParametricAEAD

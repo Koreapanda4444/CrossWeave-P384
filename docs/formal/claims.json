@@ -244,18 +244,33 @@
       "claim": "conditional confidentiality with explicit model assumptions and unresolved obligations",
       "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
       "target_step": 113,
-      "scope": "single-user nonce-respecting game; original fixed algorithm distinguished",
+      "scope": "nonce-respecting IND$-CPA in I-Q / independentI-PQ with explicit unbounded separation parameter; LR corollary",
       "dependencies": [
-        "PER-01"
+        "PER-01",
+        "AEAD-01"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "CONDITIONAL",
       "target_classification": "CONDITIONAL",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "uniform idealP independent of fixed/independentQ",
+        "well-formed nonce-respecting calls and bounded transcript",
+        "Pr[Bad_priv]<=beta_priv (not yet quantitatively established)",
+        "specified public observations; no external side channels"
+      ],
+      "method": "handwritten adaptive common-table coupling backed by checked finite weighted counting and parametric-model refinement",
+      "evidence": [
+        "proofs/CrossWeave/SecurityCounting.lean",
+        "proofs/CrossWeave/ParametricAEAD.lean",
+        "docs/formal/confidentiality_ko.md",
+        "research/results/validation/conditional-confidentiality.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "quantitative beta_priv bound for actual reachable histories",
+        "transfer from ideal-permutation model to original fixedR",
+        "external independent proof review",
+        "entire adaptive probability game and ghost extraction correspondence",
+        "not an unconditional security theorem forR"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

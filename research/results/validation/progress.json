@@ -92,9 +92,16 @@
   },
   {
     "step": 112,
-    "sha": null,
+    "sha": "fc4764b9db210fb01508a7d7dfd422469b866b74",
     "message": "docs: review applicable security theorems and prerequisites",
     "validation": "Reviewed5 primary sources with exact theorem/section prerequisites; generic difference lemma separated from inapplicable construction bounds and historical sigma notation",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 113,
+    "sha": null,
+    "message": "docs: establish conditional confidentiality guarantees",
+    "validation": "Conditional I-Q IND$-CPA bound with explicit unbounded beta;22 counting and11 model-refinement theorems checked;original R security remains unproved",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
