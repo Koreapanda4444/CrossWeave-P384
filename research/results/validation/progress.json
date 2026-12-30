@@ -155,9 +155,16 @@
   },
   {
     "step": 121,
-    "sha": null,
+    "sha": "e2c445c95cea6f91d7dcb199f5a3280141a7908a",
     "message": "test: document and verify constant-time implementation contracts",
     "validation": "Reviewed seven source/header dataflow fingerprints, public control inventory, three rejected negative controls, full16-byte CRYPTO_memcmp and selected GCC-O3 x86-64 instructions; physical leakage unverified",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 122,
+    "sha": null,
+    "message": "test: validate portability and installed consumer compatibility",
+    "validation": "GCC14.2 and bundled Clang18.1.6 Debug/Release:30/30 each; standalone C11 headers and relocated installs; Python/Cargo/Rust/Lean denied in library-only consumers; nonlocal CI pending",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

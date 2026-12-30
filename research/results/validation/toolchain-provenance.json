@@ -28,5 +28,18 @@
         "verification": "official pinned Rust distribution manifest SHA256"
       }
     ]
+  },
+  "local_clang": {
+    "distribution": "ziglang0.13.0 PyPI wheel",
+    "version": "Clang18.1.6",
+    "target": "x86_64-linux-gnu",
+    "source_url": "https://pypi.org/project/ziglang/0.13.0/",
+    "zig_binary_sha256": "7f9e3a661e909d5188d1b8b14f082b98a19c323a30d43bfdd1b2893ed37273e0",
+    "wheel_RECORD_hash_matched": true,
+    "driver_adapter": [
+      "add GNU target and system multiarch OpenSSL include path",
+      "omit unsupported linker diagnostic -Wl,-v for CMake ABI probe"
+    ],
+    "production_sources_modified": false
   }
 }

@@ -454,14 +454,22 @@
       "target_step": 122,
       "scope": "actual local/CI targets only",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "TESTED",
       "target_classification": "TESTED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "documented C11/OpenSSL and live-object contracts"
+      ],
+      "method": "four actual GCC/Clang Debug/Release suites; standalone header; relocated install and denied optional tools",
+      "evidence": [
+        "tests/check_install.py",
+        "tests/formal/check_portability.py",
+        "research/results/validation/platform-consumer-validation.json",
+        "docs/formal/portability_ko.md"
+      ],
+      "reproduction": "python tests/formal/check_portability.py --compiler GCC=/path/to/gcc --compiler Clang=/path/to/clang --build-root build-portability",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "Windows/macOS/ARM64 actual CI validation pending at this commit",
+        "Clang locally is Zig0.13 bundled18.1.6; platform scope explicit"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
