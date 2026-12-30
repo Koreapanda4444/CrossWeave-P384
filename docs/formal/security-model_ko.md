@@ -18,7 +18,7 @@ R은 기존 고정 P12/P16이다. Q는 실제12..15라운드의 합성이다. P1
 
 ## 예산·관측·내부 사건
 
-qE/qV는 암호화/검증 호출, qP는 P12 및 파생P16의 공개 정·역 호출이 사용한 기본 P 질의, sigma는 모든 AEAD AD/message의 tail 포함 P12 호출 수다. 기본 P 총 호출 상한은 Q=qP+2(qE+qV)+sigma다. I-PQ의 공개 Q 질의 qQ는 별도로 기록하며 두 개의 독립 P12/P16 table로 바꾸지 않는다. 사용자는1명으로 고정한다.
+qE/qV는 암호화/검증 호출, qP는 P12 및 파생P16의 공개 정·역 호출이 사용한 기본 P 질의, 이번 장의 sigma_data는 모든 AEAD AD/message의 tail 포함 P12 호출 수다. 기본 P 총 호출 상한은 Q=qP+2(qE+qV)+sigma_data다. 기존 연구의 sigma_all은 초기화/최종화를 포함하여 sigma_all=sigma_data+2(qE+qV)다. 역사적 문서와 원본 수치는 바꾸지 않았다. I-PQ의 공개 Q 질의 qQ는 별도로 기록하며 두 개의 독립 P12/P16 table로 바꾸지 않는다. 사용자는1명으로 고정한다.
 
 증명용 PrimitiveEntry history는 private 단계·owner·offset·critical 여부와 P의 실제 input/output edge를 갖는다. 이 ghost 정보는 공개 transcript가 아니다. fullCriticalSeparation은 의미가 다른 critical edge의 재사용/노출을 제외하는 내부 조건이다. owner/offset은 임의 label이 아니라 실제 semantic prefix/target과 대응해야 한다. privacy와authenticity는 critical call의 선택과 허용되는 재생이 달라 동일한 Bad 사건으로 자동 취급하지 않는다. 관련 확률 상계와 실제 AEAD simulation 연결은 아직 증명 의무다. 이를0으로 놓거나 '안전하다'를 가정하는 방식은 사용하지 않는다.
 

@@ -85,9 +85,16 @@
   },
   {
     "step": 111,
-    "sha": null,
+    "sha": "0c403bfe5063455c3e068ac536caf846b7776eec",
     "message": "docs: formalize security definitions and assumptions",
     "validation": "Defined single-user privacy/authenticity games, replay/nonce/budget assumptions;6 Lean identities preserve P16=Q(P12) and inverse ordering",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 112,
+    "sha": null,
+    "message": "docs: review applicable security theorems and prerequisites",
+    "validation": "Reviewed5 primary sources with exact theorem/section prerequisites; generic difference lemma separated from inapplicable construction bounds and historical sigma notation",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

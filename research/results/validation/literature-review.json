@@ -1,0 +1,88 @@
+{
+  "status": "complete",
+  "classification": "REVIEWED",
+  "references": [
+    {
+      "id": "SHOUP06",
+      "title": "Sequences of Games: A Tool for Taming Complexity in Security Proofs",
+      "authors": [
+        "Victor Shoup"
+      ],
+      "year": 2006,
+      "url": "https://www.shoup.net/papers/games.pdf",
+      "checked": "section1.1 and Lemma1 (Difference Lemma),2006-01-18version",
+      "applicability": "general common-space bad-event probability lemma only; actual CrossWeave coupling still has to be constructed",
+      "retrieval": "primary PDF text read through web; direct local download returned406"
+    },
+    {
+      "id": "DUPLEX11",
+      "title": "Duplexing the Sponge: Single-Pass Authenticated Encryption and Other Applications",
+      "authors": [
+        "Guido Bertoni",
+        "Joan Daemen",
+        "Michaël Peeters",
+        "Gilles Van Assche"
+      ],
+      "year": 2011,
+      "proceedings_year": 2012,
+      "doi": "10.1007/978-3-642-28496-0_19",
+      "url": "https://keccak.team/files/SpongeDuplex.pdf",
+      "publisher_url": "https://link.springer.com/chapter/10.1007/978-3-642-28496-0_19",
+      "checked": "Algorithm3; Lemmas3,4,7; section5.2 Theorem1",
+      "applicability": "not directly applied: algorithm/frame equivalence and ideal-permutation requirements not established for this CrossWeave mode",
+      "retrieval": "primary authorPDF downloaded and relevant original sections read",
+      "pdf_sha256": "d1a008d48efb016c0c312e8a63aad41f1ddb02e17d2d6c792b4c834123928d7b",
+      "pdf_bytes": 364758
+    },
+    {
+      "id": "ROG02",
+      "title": "Authenticated-Encryption with Associated-Data",
+      "authors": [
+        "Phillip Rogaway"
+      ],
+      "year": 2002,
+      "url": "https://web.cs.ucdavis.edu/~rogaway/papers/ad.pdf",
+      "checked": "section3 definitions; section7 Theorem6 encrypt-then-MAC",
+      "applicability": "definitions inform IND$-CPA/fresh-tuple integrity; Theorem6 not applied because separate encryption/PRF MAC construction and hypotheses do not match",
+      "retrieval": "primary authorPDF downloaded and relevant original sections read",
+      "pdf_sha256": "64cf5cbd0afc851b9a8368072840cbcf3fe21698f9942ba9e4d7568aa3eee47d",
+      "pdf_bytes": 341047
+    },
+    {
+      "id": "RFC5116",
+      "title": "An Interface and Algorithms for Authenticated Encryption",
+      "authors": [
+        "David McGrew"
+      ],
+      "year": 2008,
+      "url": "https://www.rfc-editor.org/rfc/rfc5116.html",
+      "checked": "sections2.1,2.2,3.1",
+      "applicability": "interface, failure observation and nonce requirements; no CrossWeave security theorem"
+    },
+    {
+      "id": "RFC9771",
+      "title": "Properties of Authenticated Encryption with Associated Data (AEAD) Algorithms",
+      "authors": [
+        "Alexandra Bozhko (editor)"
+      ],
+      "year": 2025,
+      "url": "https://www.rfc-editor.org/rfc/rfc9771.html",
+      "checked": "section3 and conventional properties4.2",
+      "applicability": "terminology and distinctions; informational document, not certification or proof"
+    }
+  ],
+  "used_as_security_bound": [
+    "SHOUP06 only as a general lemma after its own hypotheses are met"
+  ],
+  "not_transferred": [
+    "DUPLEX11 Theorem1",
+    "ROG02 Theorem6"
+  ],
+  "remaining_obligations": [
+    "actual game-to-coupling correspondence",
+    "critical table-edge separation and probability",
+    "adaptive verification reuse accounting",
+    "ideal model does not transfer automatically toR"
+  ],
+  "new_cryptanalytic_experiments": 0
+}
