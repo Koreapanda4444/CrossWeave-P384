@@ -190,9 +190,16 @@
   },
   {
     "step": 126,
-    "sha": null,
+    "sha": "aa5978eca3e19f401730c45bf775e40053931c88",
     "message": "docs: publish the consolidated CrossWeave research report",
     "validation": "Standalone Korean and English17-section technical reports; numeric tokens and source/claim links checked; real CI evidence and historical performance separated; unresolved beta/fixedR/expert-review limits explicit",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 127,
+    "sha": null,
+    "message": "docs: finalize bilingual documentation and repository navigation",
+    "validation": "Bilingual README and current security/reproduction navigation finalized; all4 public API names and scope checked;80 assurance fingerprints and224 local Markdown links pass; no license invented",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

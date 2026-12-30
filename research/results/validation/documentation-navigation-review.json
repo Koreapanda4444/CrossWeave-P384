@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "bilingual_README": "reviewed",
+  "API_names": "all4 preserved",
+  "current_validation": "default30 tests; optional historical configurations separate",
+  "local_links": "checked by evidence audit",
+  "license": "no file; no new grant",
+  "internal_progress_or_AI_process_in_README": false,
+  "README_sha256": {
+    "README.md": "65ea999fa1970315c124a489219ee23215c1a44d328667de372217dab6a219b8",
+    "README.ko.md": "e185165a9f6b7ce2cf26651980ae5060fcda85efc50a98a927bf21c2eb71f6c8"
+  }
+}

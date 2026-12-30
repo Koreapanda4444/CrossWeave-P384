@@ -16,6 +16,8 @@ CLASSES={'PROVED','MACHINE_CHECKED','CONDITIONAL','TESTED','REVIEWED','OPEN','NO
 
 def current_files():
     fixed=['CMakeLists.txt','README.md','README.ko.md','tests/check_install.py',
+           'docs/security_ko.md','docs/validation_ko.md','docs/api_ko.md','docs/implementation_ko.md',
+           'docs/performance_ko.md','docs/spec_ko.md',
            'proofs/lean-toolchain','proofs/lakefile.toml','proofs/lake-manifest.json']
     patterns=['.github/workflows/*.yml','docs/formal/*.md','docs/formal/*.json',
               'docs/reports/*.md','proofs/**/*.lean','reference/rust/src/*.rs',

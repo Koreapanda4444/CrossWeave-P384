@@ -9,11 +9,11 @@
     "historical_hashes_replaced": false,
     "normative_sections_preserved": true
   },
-  "assurance_files": 74,
+  "assurance_files": 80,
   "claims": 20,
   "public_theorems": 229,
-  "local_markdown_links": 190,
-  "recorded_progress_entries": 27,
+  "local_markdown_links": 224,
+  "recorded_progress_entries": 28,
   "original_results_rewritten": false,
   "scope": "integrity and reference consistency; no new cryptanalytic conclusions"
 }

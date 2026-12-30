@@ -2,27 +2,34 @@
 
 [English](README.md)
 
-## 소개
+CrossWeave-P384는 고정 P12/P16 인터페이스와 one-shot AEAD 모드를 제공하는 연구용 384비트 순열이다. 규범 명세, C11 구현, Lean 증명, 독립 Python·Rust 참조 구현과 재현 가능한 검증 근거를 제공한다.
 
-CrossWeave-P384는 고정 P12/P16 인터페이스와 AEAD 모드를 제공하는384비트 순열다. 규범 정의·구현·독립 검증·분석 도구와 실험 증거를 함께 제공한다. 연구 프로젝트이며 전체 라운드 안전성과 상용 사용 적합성은 입증되지 않았다.
+## 주요 사양
 
-## 구현
+| 항목 | 값 |
+| --- | --- |
+| 상태·rate·capacity |48·16·32바이트 |
+| 키·nonce·인증 태그 |각 16바이트 |
+| 공개 순열 |고정 12·16라운드; 64비트 little-endian lane |
+| AD·메시지 상한 |각 16 MiB |
+| 암호문 길이 |평문과 동일; 태그는 별도 |
 
-C11·OpenSSL 3 라이브러리는 P12·P16 및 키·nonce·tag·rate가 각각16바이트인 AEAD를 제공한다. AD와 메시지 한도는 각각16MiB다. 채택된 고정 라운드 구현은 규범 순열과 공개 계약을 보존한다. 공개 헤더는 `include/crossweave.h`다.
+같은 키의 암호화 nonce는 고유해야 한다. Nonce·키 수명과 replay 방지는 호출자 책임이다. API는 정확한 in-place 데이터를 지원하며 길이·capacity·겹침을 검사하고 실패 시 호출자 출력을 보존한다. 복호화는 전체 태그 인증 뒤에만 평문을 공개한다. [공개 헤더](include/crossweave.h), [API 계약](docs/api_ko.md), [실제 검증한 소비자](examples/consumer/main.c)에 사용 예시가 있다.
 
-C11·CMake3.20 이상·OpenSSL3을 사용한다. 테스트·연구에는 Python3.11 이상이 필요하며 저장 연구의 기준은 Python3.12다. 라이브러리 전용 빌드에는 Python·solver가 필요하지 않다. 연구 인터페이스와 비교 후보는 설치 공개 라이브러리에 포함하지 않는다.
+## 연구 결과와 한계
 
-## 연구 결과
+- Lean 4.19.0으로 공개 정리 229개와 비공개 helper 8개를 검증했다. 직렬화, 순열 역관계, 고정 라운드 산술 96개, 정상 AEAD round-trip 등이 포함된다. 실제 C heap·컴파일러 전체의 형식 증명은 아니다.
+- 공유 이상 순열 모델의 조건부 기밀성·인증 정리를 작성했다. 작은 정량 분리 경계와 실제 고정 순열로의 환원은 미해결이며 실용 보안 비트·키 수명을 발행하지 않는다.
+- 독립 C·Python·Rust는 AEAD 484사례와 교차 복호화 4,356건에서 일치했다. C·Rust는 실제 16 MiB 경계를 처리했으며 Python 최대 전체 검사는 완료하지 못했다.
+- 원격 CI는 Linux x86-64/ARM64, macOS ARM64, Windows x64의 Debug·Release 각각 30개 검사, Rust KAT·상호운용성, 새 캐시의 Lean 증명, ASan·UBSan과 실제 원격 누수 검사를 확인했다.
 
-- 균등 전체 상태의 P2 투영 사건 E383→bit1 확률은 정확히 `279168614401/562949953421312`다.
-- P3 좌표 축약은 공유 의존성을 유지한다. 독립 주변·공동 표본에서 편향과 의존성을 확인했으며 유용한 정확 P3 확률은 확보하지 못했다.
-- 정확 Boolean/CNF 모델·제한 solver 비교·4096상태 부분공간 전수 계산은 명시한 범위의 사실이다. 전체 P12/P16 안전성 경계가 아니며 미해결·미실행 상태를 보존한다.
-- AEAD 프레이밍과 상관 순열 게임의 조건부 보조정리를 얻었다. 전체 LR/INT 경계와 운용 키 수명은 확보하지 못했다.
-- 채택한 호환 구현은 기록된 확인환경에서 전체API 기하평균1.712114배,99% paired-bootstrap구간[1.677227,1.751439]의 속도 개선을 보였다.
+[한국어 보고서](docs/reports/CrossWeave-P384_Research_Report.ko.md) · [English report](docs/reports/CrossWeave-P384_Research_Report.en.md) · [보장과 가정](docs/formal/guarantees_ko.md) · [실제 CI 근거](research/results/validation/assurance-ci-run.json)
 
-[통합 암호분석](docs/cryptanalysis_ko.md)은 각 주장에 가정·증명·원시 counts·미해결 결과를 연결한다. 상세 연구 문서는 한국어로 제공한다.
+연구용 구성으로 전체 라운드의 암호 안전성·물리적 부채널 저항성·상용 사용 적합성은 입증하지 않았다. 외부 전문가 검토와 학술적 신규성도 확보하지 않았다. 보존된 [과거 성능 결과](docs/performance_ko.md)는 호환 구현의 속도 개선이며 보안 강도와 관계없다.
 
-## 빌드 및 사용
+## 빌드
+
+공개 라이브러리에는 C11 compiler·CMake 3.20 이상·OpenSSL 3 Crypto가 필요하다. 테스트에는 Python 3.11 이상을 사용하며 기록된 검증은 Python 3.12를 기준으로 한다. Rust와 Lean은 선택적인 검증 도구다.
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
@@ -30,25 +37,46 @@ cmake --build build --config Release --parallel 2
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-라이브러리 전용은 `-DBUILD_TESTING=OFF`를 사용한다. `cmake --install build --config Release --prefix /your/prefix`로 공개 라이브러리와CMake package를 설치한다. 외부 소비자는 `find_package(CrossWeaveP384 CONFIG REQUIRED)`와 `CrossWeaveP384::crossweave`를 사용한다. 소유권·버퍼·오류·예제는 [API](docs/api_ko.md)에 있다.
+라이브러리 전용은 `-DBUILD_TESTING=OFF`를 사용한다. 연구 옵션은 기본 OFF다. Python·Rust·Lean·solver·참조 구현·관측 hook은 설치 라이브러리의 의존성이 아니다.
 
-## 검증 및 재현
+## 설치와 공개 API 사용
 
 ```sh
-python -m pip install -r research/requirements.txt
-cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_BUILD_EXACT_RESEARCH=ON -DCRYPTO_BUILD_STRUCTURAL_RESEARCH=ON
-cmake --build build-research --config Release --parallel 2
-ctest --test-dir build-research -C Release --output-on-failure
-python -m research list
-python -m research verify
+cmake --install build --config Release --prefix /your/prefix
+cmake -S examples/consumer -B build-consumer -DCMAKE_PREFIX_PATH=/your/prefix
+cmake --build build-consumer --config Release
+ctest --test-dir build-consumer -C Release --output-on-failure
 ```
 
-연구 옵션의 기본값은OFF다. `python -m research run EXPERIMENT --help`로 기존 실행기를 선택하며 등록 입력·예산을 바꾸지 않는다. smoke와 저장 증거 재생은 장시간 full캠페인을 반복하지 않는다.
+`<crossweave.h>`를 포함하고 `find_package(CrossWeaveP384 CONFIG REQUIRED)`와 `CrossWeaveP384::crossweave`를 사용한다. 공개 함수는 `crossweave_p384_12`, `crossweave_p384_16`, `crossweave_encrypt`, `crossweave_decrypt`다. 반환 status를 확인하고 실제 capacity와 허용된 alias 계약에 맞는 살아 있는 객체를 제공해야 한다. [소비자 프로젝트](examples/consumer/CMakeLists.txt)가 package 사용을 보여 주며, 설치 검사는 prefix를 이동한 뒤에도 사용 가능한지 확인한다.
 
-`research/`의 도구와 결과는 주제별로, 공유 실행·출처 코드는 `research/common`에 둔다. [증거 목록](research/evidence/catalog.json)은 원본 경로·크기·SHA-256·Git blob과 현재 위치를 연결한다. 불변 결과·등록·역사적ID의 바이트를 보존한다. source archive는 hash에 묶인 원래 소스와 방법론을 보존하며 현재 리팩토링 도구와 구별한다. checkpoint는 일치하는 identity에서만 재개할 수 있다.
+## 테스트와 형식 검증
 
-## 문서
+선택 검사에는 Rust 1.85.1을 선택하고 Lean 4.19.0의 lake/lean을 PATH에 둔다. [도구 출처](research/results/validation/toolchain-provenance.json)에 버전과 hash가 있다.
 
-- [규범 사양](docs/spec_ko.md) · [API](docs/api_ko.md) · [구현](docs/implementation_ko.md)
-- [암호분석](docs/cryptanalysis_ko.md) · [보안 평가](docs/security_ko.md)
-- [실험 방법론](docs/research-methodology_ko.md) · [빌드·검증](docs/validation_ko.md) · [성능](docs/performance_ko.md)
+```sh
+python tests/formal/check_rust.py
+python tests/formal/check_interoperability.py --c-runner build/interop_runner \
+  --rust-runner reference/rust/target/release/crossweave-reference --maximum
+python tests/formal/check_proofs.py
+python tests/formal/check_flow.py
+python tests/formal/check_memory.py --build-root build-memory
+```
+
+Windows 실행 경로에는 `.exe`와 build configuration 디렉터리를 지정한다. 메모리 harness는 기본적으로 동작하는 누수 검사를 요구한다. 로컬 ptrace의 구체적인 예외는 별도 문서에 기록하며 원격 CI에서는 허용하지 않는다. [재현 절차](docs/validation_ko.md), [증명의 신뢰 경계](docs/formal/assumptions_ko.md), [workflow](.github/workflows/assurance.yml)에서 실제 범위를 확인할 수 있다.
+
+## 근거 자료와 문서
+
+```sh
+python -m research verify
+python tests/formal/check_evidence.py
+python tests/formal/check_final_review.py
+```
+
+[원본 catalog](research/evidence/catalog.json)는 과거 source·evidence의 식별자와 이동 경로를 보존한다. [Assurance index](research/results/validation/assurance-evidence-index.json)는 현재 증명·참조·테스트·문서를 연결한다. 역사적 기록과 현재 검증을 구분하며 기존 수동 연구 캠페인을 새 검증 성과로 세지 않는다.
+
+[규범 명세](docs/spec_ko.md) · [구현](docs/implementation_ko.md) · [보안 범위](docs/security_ko.md) · [소거](docs/formal/cleanup_ko.md) · [정보 흐름 검토](docs/formal/constant-time_ko.md) · [이식성](docs/formal/portability_ko.md) · [근거 연결](docs/formal/evidence_ko.md)
+
+## 라이선스
+
+현재 LICENSE 파일이 없으며 사용허락이 명시되지 않았다. 이번 작업에서 새 라이선스를 부여하지 않았다.
