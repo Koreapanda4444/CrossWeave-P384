@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "classification": "TESTED",
+  "source_git_sha": "7b154ae10ae6f4dcd59a7461211aed3490f43909",
+  "source_archive_sha256": "6bce83d2b989dbc069d3c5fcbc944b4913108ca06d2aa52f5c915509dfa7e9ff",
+  "gitless_source": true,
+  "configurations": [
+    {
+      "configuration": "Release",
+      "tests": 28,
+      "failures": 0,
+      "elapsed_seconds": 59.83977025200147,
+      "commands": [
+        [
+          "cmake",
+          "-S",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-source",
+          "-B",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/release",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DBUILD_TESTING=ON",
+          "-DCRYPTO_BUILD_RESEARCH=OFF",
+          "-DCRYPTO_BUILD_BENCHMARKS=OFF",
+          "-DCRYPTO_BUILD_EXACT_RESEARCH=OFF",
+          "-DCRYPTO_BUILD_STRUCTURAL_RESEARCH=OFF"
+        ],
+        [
+          "cmake",
+          "--build",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/release",
+          "--parallel",
+          "2"
+        ],
+        [
+          "ctest",
+          "--test-dir",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/release",
+          "--output-on-failure",
+          "--output-junit",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/release/ctest.xml"
+        ]
+      ],
+      "log_sha256": "387142c92d386faf646f1e693b5e6e5fc0dd458c6e309a382637a75bf58c7242"
+    },
+    {
+      "configuration": "Debug",
+      "tests": 28,
+      "failures": 0,
+      "elapsed_seconds": 63.97857216400007,
+      "commands": [
+        [
+          "cmake",
+          "-S",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-source",
+          "-B",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/debug",
+          "-DCMAKE_BUILD_TYPE=Debug",
+          "-DBUILD_TESTING=ON",
+          "-DCRYPTO_BUILD_RESEARCH=OFF",
+          "-DCRYPTO_BUILD_BENCHMARKS=OFF",
+          "-DCRYPTO_BUILD_EXACT_RESEARCH=OFF",
+          "-DCRYPTO_BUILD_STRUCTURAL_RESEARCH=OFF"
+        ],
+        [
+          "cmake",
+          "--build",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/debug",
+          "--parallel",
+          "2"
+        ],
+        [
+          "ctest",
+          "--test-dir",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/debug",
+          "--output-on-failure",
+          "--output-junit",
+          "/workspace/scratch/adcc48dc4c60/p4-baseline-validation/debug/ctest.xml"
+        ]
+      ],
+      "log_sha256": "4d23fb581c1ae40ca9e82fdcb2862703aee638e8551d2265fab5c386fd160441"
+    }
+  ],
+  "python": "3.12.16",
+  "baseline_immutable_evidence": {
+    "status": "passed",
+    "source_commit": "717abbd51ea366f1ab729b5e1395286a8947699e",
+    "original_source_blobs": 201,
+    "immutable_evidence_files": 117,
+    "live_verified_files": 141,
+    "historical_hashes_replaced": false,
+    "normative_sections_preserved": true
+  },
+  "research_options": "OFF; no new research campaigns",
+  "coverage": [
+    "public permutation and AEAD KAT",
+    "independent Python oracle",
+    "argument/overlap/capacity and failure contracts",
+    "actual16MiB boundaries",
+    "installed and relocated consumer",
+    "Python-disabled library-only configuration"
+  ],
+  "limitations": [
+    "native GCC Linux only at this step; remote platform suite remains separate",
+    "no sanitizer or leak-check claim at step102"
+  ],
+  "comparison_with_historical_44": "28public tests;16 optional research/benchmark checks excluded by OFF flags, no deletion"
+}

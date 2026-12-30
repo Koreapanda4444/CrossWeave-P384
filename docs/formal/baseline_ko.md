@@ -17,3 +17,9 @@
 기존 CI 실행50245069559는 성공이다. 이는 시작 SHA의 원격 결과이며 이번 로컬 재검증은102번에서 별도 기록한다. 기존44/44 기록을 새 실행으로 표현하지 않는다. 도구 버전은 실행 환경에 기록하고 새 형식 증명·Rust는 기본 라이브러리 의존성으로 넣지 않는다.
 
 [전체 실행 지시](research-plan_ko.md)의101–128을 순서대로 검증·커밋·즉시푸시한다. 본 차수는 기능적 정의·형식 증명·명시적 가정의 보안 정리·독립 구현·방어적 구현 검증이다. 기존의 축소 라운드 분석과 원시 실험은 보존하며 새 기능 정확성 정리와 구분한다. 모든 주장을 PROVED/MACHINE_CHECKED/CONDITIONAL/TESTED/REVIEWED/OPEN/NOT_EVALUATED로 분류하고 근거·가정·의존성을 연결한다. 결과 분류는 실제 작업 후 결정한다.
+
+## 공개 구현 기준선 재현
+
+수정 커밋 `7b154ae10ae6f4dcd59a7461211aed3490f43909`의 새 Git 없는 source archive에서 GCC14.2·OpenSSL3.5.10·Python3.12.16으로 Release **28/28**, Debug **28/28**을 통과했다. 설치·이동한 외부 consumer와 Python 탐색을 차단한 library-only 구성을 포함한다. 공개 순열13,472대조, AEAD400사례, KAT·중간전이·오류/중첩/출력 원자성·실제16MiB 경계를 기존 검사로 재현했다. 이 단계는 sanitizer/누수 검사 결과가 아니다.
+
+기존 전체 옵션44개와의 차이16개는 이번 공개 기준선에서 연구·벤치마크 옵션을 OFF로 했기 때문이다. 기존 연구 검사를 삭제하지 않았다. [public-baseline-reproduction.json](../../research/results/validation/public-baseline-reproduction.json)에 정확한 명령·source archive hash·실행 시간·로그 hash가 있다. 초기27/28 실패와 원본 복원은 [정정 기록](../../research/results/validation/baseline-record-repair.json)에 남겼다.

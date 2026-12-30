@@ -8,9 +8,16 @@
   },
   {
     "step": 101,
-    "sha": null,
+    "sha": "7b154ae10ae6f4dcd59a7461211aed3490f43909",
     "message": "fix: preserve the historical baseline when recording new validation",
     "validation": "새기준선 파일명 충돌을 원본바이트 복원+고유명으로 수정; 초기Release/Debug27/28 실패 보존,117개 원본증거 재검증",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 102,
+    "sha": null,
+    "message": "test: reproduce the public implementation baseline",
+    "validation": "새Git없는소스 GCCRelease28/28·Debug28/28; KAT·독립13,472/400대조·최대입력·설치이동·Python없는library 통과",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
