@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "classification": "MACHINE_CHECKED transaction model; TESTED C contracts; REVIEWED source bridge",
+  "theorems": [
+    "length_error_precedes",
+    "capacity_error_precedes",
+    "pointer_error_precedes",
+    "null_output_requires_zero",
+    "range_overflow_check",
+    "overlap_symmetric",
+    "zero_range_no_overlap",
+    "written_prefix",
+    "preserved_suffix",
+    "preserved_capacity",
+    "decrypt_failure_atomic",
+    "encrypt_failure_atomic",
+    "decrypt_release_authorized",
+    "decrypt_preserves_tag",
+    "mismatched_tag_is_rejected"
+  ],
+  "assumption_audit": [
+    "'CrossWeave.length_error_precedes' depends on axioms: [propext]",
+    "'CrossWeave.capacity_error_precedes' depends on axioms: [propext]",
+    "'CrossWeave.pointer_error_precedes' depends on axioms: [propext]",
+    "'CrossWeave.null_output_requires_zero' does not depend on any axioms",
+    "'CrossWeave.range_overflow_check' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CrossWeave.overlap_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CrossWeave.zero_range_no_overlap' depends on axioms: [propext]",
+    "'CrossWeave.written_prefix' depends on axioms: [propext]",
+    "'CrossWeave.preserved_suffix' depends on axioms: [propext]",
+    "'CrossWeave.preserved_capacity' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.decrypt_failure_atomic' depends on axioms: [propext]",
+    "'CrossWeave.encrypt_failure_atomic' depends on axioms: [propext]",
+    "'CrossWeave.decrypt_release_authorized' depends on axioms: [propext]",
+    "'CrossWeave.decrypt_preserves_tag' depends on axioms: [propext]",
+    "'CrossWeave.mismatched_tag_is_rejected' depends on axioms: [propext, Quot.sound]"
+  ],
+  "source_sha256": "88db3bd6612afc8cfa9c0a4dad0893acb6b5083c7139a625ad79b6d8b40355af",
+  "model_scope": [
+    "ordered validation flags",
+    "address-range arithmetic and empty overlap",
+    "caller data/tag output transactions and spare suffix",
+    "all failure statuses preserve caller outputs",
+    "authentication match event precedes plaintext commit",
+    "full16byte tag mismatch rejected by normative checked decryption"
+  ],
+  "actual_C_tests": "6/6 argument_contracts/allocation_failures/decryption_api/encryption_api/tampering/boundaries",
+  "checks_to_C": "flags denote actual length/capacity/null/range/overlap predicates in crossweave_validate.c; equivalence reviewed, not wholeC proved",
+  "assumptions": [
+    "caller provides live objects with truthful capacity and permitted aliasing",
+    "modeled staging remains private",
+    "full tag decision corresponds to actual CRYPTO_memcmp result"
+  ],
+  "reproduction": [
+    "cd proofs && lake build CrossWeave"
+  ],
+  "limitations": [
+    "no complete C-pointer/heap/compiler verification",
+    "cleanup event abstraction is not physical erasure of registers/cache",
+    "API misuse such as dangling pointers is outside the documented contract"
+  ]
+}

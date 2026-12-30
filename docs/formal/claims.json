@@ -188,16 +188,25 @@
       "claim": "invalid input/allocation/authentication failures preserve caller outputs",
       "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
       "target_step": 110,
-      "scope": "modeled transaction and actual C contracts",
+      "scope": "normalized validation/output transaction model; actual C bridge reviewed and C contract tests passed",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "caller provides live objects with truthful capacity and permitted aliasing",
+        "modeled staging remains private",
+        "full tag decision corresponds to actual CRYPTO_memcmp result"
+      ],
+      "method": "exhaustive symbolic transaction cases, list prefix/suffix lemmas and normative tag-rejection proof",
+      "evidence": [
+        "proofs/CrossWeave/Contracts.lean",
+        "research/results/validation/output-contract-correctness.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "no complete C-pointer/heap/compiler verification",
+        "cleanup event abstraction is not physical erasure of registers/cache",
+        "API misuse such as dangling pointers is outside the documented contract"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
@@ -206,18 +215,27 @@
       "claim": "plaintext output commit is reachable only after full tag success",
       "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
       "target_step": 110,
-      "scope": "modeled transaction; actual C bridge separately tested",
+      "scope": "normalized validation/output transaction model; actual C bridge reviewed and C contract tests passed",
       "dependencies": [
         "API-01"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "caller provides live objects with truthful capacity and permitted aliasing",
+        "modeled staging remains private",
+        "full tag decision corresponds to actual CRYPTO_memcmp result"
+      ],
+      "method": "exhaustive symbolic transaction cases, list prefix/suffix lemmas and normative tag-rejection proof",
+      "evidence": [
+        "proofs/CrossWeave/Contracts.lean",
+        "research/results/validation/output-contract-correctness.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "no complete C-pointer/heap/compiler verification",
+        "cleanup event abstraction is not physical erasure of registers/cache",
+        "API misuse such as dangling pointers is outside the documented contract"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

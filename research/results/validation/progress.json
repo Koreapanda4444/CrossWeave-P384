@@ -71,9 +71,16 @@
   },
   {
     "step": 109,
-    "sha": null,
+    "sha": "8181cc816e977f35c2c326594549d44c13406fb2",
     "message": "test: prove authenticated encryption round-trip correctness",
-    "validation": "全有効長ではなく、すべての規範上有効な入力のAEAD round-tripをLeanで検証;9定理・同一ciphertext feedback・C割当条件を明示",
+    "validation": "Lean verified9 universal AEAD round-trip theorems, identical ciphertext feedback and explicit C allocation conditions",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 110,
+    "sha": null,
+    "message": "test: verify authenticated output and failure contracts",
+    "validation": "15 Lean transaction theorems: error priority, failure atomicity, authenticated release and preserved suffix;6/6 C contract tests passed",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
