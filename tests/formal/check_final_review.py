@@ -15,7 +15,9 @@ def main():
     assert formal['public_theorems']==229 and formal['private_helpers_transitively_checked']==8
     assert set(formal['allowed_trust_set'])=={'propext','Classical.choice','Quot.sound','Lean.ofReduceBool'}
     interp=read('three-language-interoperability.json')
-    assert interp['aead_three_way_cases']==484 and interp['cross_implementation_decryptions']==4356
+    assert interp['aead_three_way_cases']==484 and interp['total_origin_destination_decryptions']==4356
+    assert interp['distinct_implementation_decryptions']==2904 and interp['same_implementation_decryptions']==1452
+    assert interp['cross_implementation_decryptions']==4356 and interp['legacy_cross_count_includes_self']
     assert interp['modified_tag_rejections']==1452 and len(interp['maximum_cases'])==6
     assert interp['maximum_python_attempt']['status']=='NOT_COMPLETED'
     rust=read('independent-rust-reference.json');assert rust['fixed_aead_records']==146 and not rust['C_FFI']
@@ -37,6 +39,7 @@ def main():
             'review_categories':{'internal_manual':'performed','automated_cross_check':'passed',
                 'independent_language_implementations':'C/Python/Rust functional agreement; same authoring process',
                 'actual_external_expert':'not performed','peer_review_or_publication':'not established'},
+            'decryption_count_reconciliation':{'matrix_total':4356,'distinct_implementation':2904,'self':1452},
             'count_reconciliation':'baseline public28; new packed-layout and lifecycle tests give current30; optional historical research suites not counted',
             'unresolved':['small quantitative beta bounds','fixedR security transfer','entire adaptive-game mechanization',
                           'whole C/compiler verification','physical leakage','external expert review','complete maximum Python run'],

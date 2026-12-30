@@ -8,6 +8,11 @@
     "actual_external_expert": "not performed",
     "peer_review_or_publication": "not established"
   },
+  "decryption_count_reconciliation": {
+    "matrix_total": 4356,
+    "distinct_implementation": 2904,
+    "self": 1452
+  },
   "count_reconciliation": "baseline public28; new packed-layout and lifecycle tests give current30; optional historical research suites not counted",
   "unresolved": [
     "small quantitative beta bounds",

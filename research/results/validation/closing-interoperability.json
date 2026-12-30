@@ -39,5 +39,12 @@
   "output_digest_sha256": "d25f708610839b9dc13b11f43a0e90de17c124117433b6bace3effa110ab8dd2",
   "seconds": 54.634,
   "Python_optimization": "immutable rc memoization only",
-  "scope": "functional equality and rejection; no security-strength or leakage inference"
+  "scope": "functional equality and rejection; no security-strength or leakage inference",
+  "legacy_cross_count_includes_self": true,
+  "total_origin_destination_decryptions": 4356,
+  "distinct_implementation_decryptions": 2904,
+  "same_implementation_decryptions": 1452,
+  "distinct_implementation_pairs": 6,
+  "self_pairs": 3,
+  "count_definition_note": "Legacy cross_implementation_decryptions means all9 origin/destination pairs including3 self pairs. Numeric legacy value preserved; separate fields give strict between-implementation count."
 }

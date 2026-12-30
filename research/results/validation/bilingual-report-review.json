@@ -14,5 +14,10 @@
   "full_round_security_claimed": false,
   "academic_novelty_established": false,
   "peer_review": "not performed",
-  "PDF": "not generated; Markdown authoritative"
+  "PDF": "not generated; Markdown authoritative",
+  "normal_decryptions": {
+    "all9_pairs": 4356,
+    "distinct6_pairs": 2904,
+    "self3_pairs": 1452
+  }
 }

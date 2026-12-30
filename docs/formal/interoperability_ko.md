@@ -8,7 +8,9 @@
 | --- | --- | --- |
 | 순열 입력 | 고정4개 및 SHAKE 결정적256개; P12/P16 | 구현당520개 출력 |
 | AEAD 경계 | AD와 메시지 각22길이의 전체 교차; C/Python/Rust | 484사례 |
-| 정상 복호화 | origin3개 × destination3개 | 4,356건 |
+| 정상 복호화 전체 | origin3개 × destination3개 | 4,356건 |
+| 서로 다른 구현 간 복호화 | origin/destination이 다른6조합 | 2,904건 |
+| 자기 구현 복호화 | 같은 구현3조합 | 1,452건 |
 | 수정 tag 거부 | 각 사례에서 세 구현 | 1,452건 |
 | 입력 상한 초과 | AD/메시지 각각2^24+1; Python API 및 C/Rust adapter | 구현당2사례 |
 | binary adapter 형식 오류 | 잘린 입력·불필요한 꼬리 등 | C/Rust 각각5사례 |
@@ -31,3 +33,7 @@ python tests/formal/check_interoperability.py \
 ```
 
 Rust1.85.1을 PATH에 둔다. Windows runner는 `.exe` 파일을 지정한다. CI 기본 matrix는 짧은 경계 검증이고 Linux의 별도 상한 단계가 C/Rust 실제 MAX를 검사한다. [원시 집계](../../research/results/validation/three-language-interoperability.json)는 결정적 도메인, 출력 해시, 사례별 실제 실행 구현과 경과 시간을 기록한다. 고정 KAT 검사는 [별도 기록](../../research/results/validation/independent-rust-reference.json)에 있으며 새로 생성하거나 덮어쓰지 않는다.
+
+## 집계 용어 보정
+
+기존 `cross_implementation_decryptions=4356`은 9개 origin/destination 조합 전체를 뜻하는 legacy 필드다. 자기 구현 3조합도 포함했다. 값과 원래 로그는 보존하고 `legacy_cross_count_includes_self=true`, `total_origin_destination_decryptions=4356`, `distinct_implementation_decryptions=2904`, `same_implementation_decryptions=1452`로 구분한다. 서로 다른 구현 간 검증 수는 484×6=2904이며 총 484×9=4356과 구별한다. 새로운 검사 수를 추가한 결과가 아니라 기존 실제 실행의 용어·분류 보정이다.

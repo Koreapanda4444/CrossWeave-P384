@@ -26,7 +26,7 @@ python tests/formal/check_proofs.py --output /tmp/proofs.json
 
 모든 명령은 저장소 root에서 실행한다. Windows의 C adapter는 multi-config 경로 `build/Release/interop_runner.exe`, Rust는 `reference/rust/target/release/crossweave-reference.exe`를 지정한다.
 
-Rust는 고정 순열 8출력·AEAD 146사례를, 기본 3언어 matrix는 484사례·4,356교차 복호화를 대조한다. `--maximum`은 C/Rust 상한 6조합을 추가한다. Python 최대 전체 시도는 미완료이며 결과에 명시했다. Lean은 새 캐시에서 공개 정리 229개와 전이 공리, 모델 KAT를 검사한다. 전체 C/compiler나 적응적 보안 게임을 기계화했다는 의미는 아니다.
+Rust는 고정 순열 8출력·AEAD 146사례를, 기본 3언어 matrix는 484사례·전체4,356복호화(서로 다른 구현2,904·자기1,452)를 대조한다. `--maximum`은 C/Rust 상한 6조합을 추가한다. Python 최대 전체 시도는 미완료이며 결과에 명시했다. Lean은 새 캐시에서 공개 정리 229개와 전이 공리, 모델 KAT를 검사한다. 전체 C/compiler나 적응적 보안 게임을 기계화했다는 의미는 아니다.
 
 ## API·메모리·소거·정보 흐름
 

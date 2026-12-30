@@ -37,5 +37,6 @@
     "source_dataflow": "{\"status\": \"passed\", \"source_files\": 7, \"negative_controls\": 3, \"compiled\": false}\n",
     "Rust_KAT": "Rust normative constants: 272 bytes checked\n{\"status\": \"passed\", \"fixed_permutation_outputs\": 8, \"fixed_aead_records\": 146}\n   Compiling crossweave-reference v0.1.0 (/workspace/scratch/adcc48dc4c60/p4-final-clean/reference/rust)\n    Finished `release` profile [optimized] target(s) in 0.53s\n",
     "interoperability": "normal matrix: 484 cases, 4356 cross decryptions\n{\"status\": \"passed\", \"aead_three_way_cases\": 484, \"cross_implementation_decryptions\": 4356, \"seconds\": 54.634}\n"
-  }
+  },
+  "decryption_count_definition_note": "Interop stdout from the original source is preserved. Its legacy cross_implementation_decryptions includes self; corrected split is4356 total,2904 distinct-implementation,1452 self."
 }

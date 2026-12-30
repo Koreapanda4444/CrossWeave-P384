@@ -69,7 +69,8 @@ def main():
             except ValueError: pass
             else: raise AssertionError('Python released unauthenticated result')
             digest.update(pc+pt);negative+=3;case_count+=1
-    print(f'normal matrix: {case_count} cases, {cross} cross decryptions',flush=True)
+    assert cross == case_count * 9
+    print(f'normal matrix: {case_count} cases, {cross} total decryptions; {case_count*6} distinct-implementation, {case_count*3} self',flush=True)
     maximum=[]
     if args.maximum or args.maximum_python or args.maximum_only:
         pairs=[(MAXIMUM-1,0),(MAXIMUM,0),(0,MAXIMUM-1),(0,MAXIMUM),
@@ -105,14 +106,17 @@ def main():
     result={'status':'passed','fixture_domain':'CrossWeave/assurance/interop/v1/',
             'permutation_states':0 if args.maximum_only else 260,'permutation_outputs_per_implementation':p_count,
             'ad_and_message_boundary_lengths':LENGTHS,'aead_three_way_cases':case_count,
-            'cross_implementation_decryptions':cross,'origin_destination_pairs':9,
+            'cross_implementation_decryptions':cross, # legacy name includes self; preserved for record compatibility
+            'legacy_cross_count_includes_self':True,'total_origin_destination_decryptions':cross,
+            'distinct_implementation_decryptions':case_count*6,'same_implementation_decryptions':case_count*3,
+            'origin_destination_pairs':9,'distinct_implementation_pairs':6,'self_pairs':3,
             'modified_tag_rejections':negative,'excessive_length_cases_per_implementation':2,
             'malformed_adapter_cases_per_binary':5,'maximum_cases':maximum,
             'maximum_python_requested':args.maximum_python,'maximum_only':args.maximum_only,'output_digest_sha256':digest.hexdigest(),
             'seconds':round(time.monotonic()-start,3),'Python_optimization':'immutable rc memoization only',
             'scope':'functional equality and rejection; no security-strength or leakage inference'}
     if args.output: args.output.write_text(json.dumps(result,indent=2)+'\n')
-    print(json.dumps({k:result[k] for k in ('status','aead_three_way_cases','cross_implementation_decryptions','seconds')}))
+    print(json.dumps({k:result[k] for k in ('status','aead_three_way_cases','total_origin_destination_decryptions','distinct_implementation_decryptions','same_implementation_decryptions','seconds')}))
 
 
 if __name__=='__main__':main()

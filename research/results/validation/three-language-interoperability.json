@@ -100,5 +100,12 @@
     "measured_combined_32KiB_encrypt_seconds": 1.1315795279952,
     "linear_combined_maximum_encrypt_decrypt_estimate_seconds": 2317.4748733341694
   },
-  "excessive_length_scope": "Python API; C/Rust binary adapters; actual public C API separately exercised by boundaries/argument_contracts"
+  "excessive_length_scope": "Python API; C/Rust binary adapters; actual public C API separately exercised by boundaries/argument_contracts",
+  "legacy_cross_count_includes_self": true,
+  "total_origin_destination_decryptions": 4356,
+  "distinct_implementation_decryptions": 2904,
+  "same_implementation_decryptions": 1452,
+  "distinct_implementation_pairs": 6,
+  "self_pairs": 3,
+  "count_definition_note": "Legacy cross_implementation_decryptions means all9 origin/destination pairs including3 self pairs. Numeric legacy value preserved; separate fields give strict between-implementation count."
 }

@@ -8,8 +8,8 @@
 - 연구 시작/배치 기준: `fe56c880a16901ec0fed3b31a1cfe7fe0ffc0278`; 시작 실제 commit 수112개.
 - 원본 source catalog 기준: `717abbd51ea366f1ab729b5e1395286a8947699e`.
 - 새 checkout의 최종 검증 대상: `7a657efb6f81f6df266299d65e8fcd0c3a6ee521`.
-- 계획28단계·추가 수정2개·마감 commit 포함 실제 추가30개·전체142개. 마지막 수는 부모141개에 이 마감 commit1개를 더한 값이며 push 뒤 실제 Git으로 확인한다.
-- 이 문서의 자기 SHA는 넣지 않는다. `git log -1 --format=%H -- docs/formal/handoff_ko.md`와 최종 사용자 보고의 실제 SHA로 확인한다.
+- 계획28단계·추가 수정3개·최종 수정 포함 실제 추가31개·전체143개. 논리128번 commit까지142개이며 집계 용어 수정 commit1개를 더했다. 마지막 수는 push 뒤 실제 Git으로 확인한다.
+- 논리128번의 SHA는 `75c461ff48f7624214ea144bde1723b5f4de59b0`이다. 이 문서를 마지막 수정한 commit의 자기 SHA는 넣지 않는다. `git log -1 --format=%H -- docs/formal/handoff_ko.md`와 최종 사용자 보고의 실제 SHA로 확인한다.
 - 매 commit 직후 main을 한 번씩 갱신했다. history rewrite·force push·branch 삭제·archive·임의 release는 수행하지 않았다.
 
 ## 실제 최종 검증
@@ -17,7 +17,7 @@
 - 별도 깨끗한 detached checkout에서 GCC14.2·OpenSSL3.5.10·Python3.12.16·CMake4.5.1·Rust1.85.1·Lean4.19.0으로 실행했다.
 - C Release/Debug 각각30/30. 새 Release/Debug ASan·UBSan 각각30/30. 설치·재배치·독립 소비자·library-only의 추가 도구 거부 검사 포함.
 - Lean 새 캐시 전체 빌드, 공개229개·private8개, KAT8+2, 전이 공리 및 음성 대조3개 통과.
-- C/Python/Rust 경계484사례·교차 복호화4356건·수정 tag 거부1452건·구현당 순열520출력. Rust 고정 AEAD146개는 별도 KAT 근거다.
+- C/Python/Rust 경계484사례·전체 복호화4356건(서로 다른 구현2904·자기1452)·수정 tag 거부1452건·구현당 순열520출력. Rust 고정 AEAD146개는 별도 KAT 근거다.
 - C/Rust 실제 상한 및 MAX−1의 단독·결합6조합 암복호화 통과. Python 최대 전체 실행은 미완료이며 통과로 세지 않는다.
 - 실제 소거 wrapper132경로·선택된 최적화 cleanup/dataflow·원본 bytes·주장·문서·이력 정합성 통과.
 - 로컬 LSan은 ptrace 제약으로 미지원이다. 원격은 의도적 누수 대조군을 포함해 실제 누수 검사 활성화로30/30을 통과했다.
@@ -51,7 +51,7 @@
 |115|형식 감사|공개229·private8·허용 공리|새 캐시·KAT10·음성 대조3|`ad57f9d26a4d`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/ad57f9d26a4d61d01ca1f1fd9cdc20445023f757)|
 |116|보장 범위 확정|증명·조건·미완료 의무 구분|가정 의존·주장 대조|`d8a8953211a5`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/d8a8953211a51a87aaf05503108eb1a72cfc0daa)|
 |117|독립 Rust 참조|safe Rust·외부 crate/FFI 없음|Debug/Release·P8·AEAD146|`c3ab896fe783`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/c3ab896fe783fdb7ba8640a92aa53c88521ac395)|
-|118|3언어 상호운용|484사례·교차4356·거부1452|C/Rust 실제 상한6조합|`ca36ca170f17`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/ca36ca170f17161c94cf04716474045da7020fd9)|
+|118|3언어 상호운용|484사례·전체4356·타구현2904·자기1452·거부1452|C/Rust 실제 상한6조합|`ca36ca170f17`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/ca36ca170f17161c94cf04716474045da7020fd9)|
 |119|API·메모리|packed704사례·보존9024건|Release29/29·ASan/UBSan29/29|`2a7461b4fe22`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/2a7461b4fe2273bfdc943d72c1b80592d042afa7)|
 |120|비밀 생명주기|실제 wrapper·소거132경로|Release·sanitizer·object 확인|`244f81db8160`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/244f81db81608c5c388528b3ea0c614b3f3fa096)|
 |121|상수 시간 계약|source7개·공개 제어 검토|음성 대조3·선택 object 확인|`e2c445c95cea`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/e2c445c95cea6f91d7dcb199f5a3280141a7908a)|
@@ -61,7 +61,7 @@
 |125|최종 내부 검토|별도 process·수기 범위 재검토|외부 전문가 검토 없음 명시|`0a9e908f2d3e`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/0a9e908f2d3ed2997b8543f702b4cb37bcd34de8)|
 |126|양언어 보고서|각17절의 독립 기술 보고서|수치·링크·가정 대조|`aa5978eca3e1`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/aa5978eca3e19f401730c45bf775e40053931c88)|
 |127|README·탐색|한영 안내·현재 재현 절차|API·링크·license 사실 확인|`7a657efb6f81`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/7a657efb6f81f6df266299d65e8fcd0c3a6ee521)|
-|128|마감 검증|새 checkout 전체 검증 완료|push 뒤 실제 마감CI 확인이 인수 조건|본 문서 도입 commit|push 뒤 실제 SHA 확인|
+|128|마감 검증|새 checkout 전체 검증 완료|push 뒤 실제 마감CI 확인이 인수 조건|`75c461ff48f7`|[commit](https://github.com/Koreapanda4444/CrossWeave-P384/commit/75c461ff48f7624214ea144bde1723b5f4de59b0)|
 
 추가 수정은 별도 commit/push로 기록했다.
 - [`7b154ae10ae6f4dcd59a7461211aed3490f43909`](https://github.com/Koreapanda4444/CrossWeave-P384/commit/7b154ae10ae6f4dcd59a7461211aed3490f43909): fix: preserve the historical baseline when recording new validation
@@ -92,3 +92,7 @@ python tests/formal/check_final_review.py
 고정 Rust/Lean toolchain을 선택한다. Windows 경로와 로컬 ptrace 예외는 [재현 절차](../validation_ko.md)에 있다.
 
 [한국어 보고서](../reports/CrossWeave-P384_Research_Report.ko.md) · [영어 보고서](../reports/CrossWeave-P384_Research_Report.en.md) · [규범 명세](../spec_ko.md) · [형식 증명 원본](../../proofs/CrossWeave.lean) · [주장 목록](claims.json) · [신뢰 경계](assumptions_ko.md) · [근거 연결](evidence_ko.md) · [CI workflow](../../.github/workflows/assurance.yml)
+
+## 마지막 집계 용어 수정
+
+전체 4356건을 엄밀한 타 구현 간 검사와 자기 검사로 구분했다. 실제 호출은 그대로이며 서로 다른 구현2904건·자기1452건이다. 숫자를 바꾸어 raw 로그를 재작성하지 않고 legacy 필드의 의미와 새 분류 필드를 추가했다. 이 수정은 세 번째 별도 fix commit/push이며, 자신의 실제 CI를 마지막으로 확인한다. [집계 보정 근거](../../research/results/validation/decryption-count-correction.json)에 새로운 기본 matrix 실행을 기록한다.

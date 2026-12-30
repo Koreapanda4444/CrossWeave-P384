@@ -7,11 +7,9 @@
   "historical_catalog_source_sha": "717abbd51ea366f1ab729b5e1395286a8947699e",
   "original_commit_count": 112,
   "commits_before_closing": 141,
-  "commits_including_this_single_closing_commit": 142,
   "planned_steps": 28,
-  "additional_fix_commits": 2,
-  "new_commits_including_closing": 30,
-  "one_commit_one_push": "each of28 logical steps and2 fixes separately committed and pushed; no reset/rebase/squash/force push",
+  "additional_fix_commits": 3,
+  "one_commit_one_push": "each of28 logical steps and3 fixes separately committed and pushed; no reset/rebase/squash/force push",
   "native": {
     "status": "passed",
     "os": "Linux",
@@ -90,7 +88,11 @@
     "aead_three_way_cases": 484,
     "cross_implementation_decryptions": 4356,
     "modified_tag_rejections": 1452,
-    "permutation_outputs_per_implementation": 520
+    "permutation_outputs_per_implementation": 520,
+    "total_origin_destination_decryptions": 4356,
+    "distinct_implementation_decryptions": 2904,
+    "same_implementation_decryptions": 1452,
+    "legacy_cross_count_includes_self": true
   },
   "C_Rust_maximum_pairs": 6,
   "Python_full_maximum": "NOT_COMPLETED; resource limitation documented in original interoperability record",
@@ -227,7 +229,8 @@
     "closing-maximum-inputs.json",
     "closing-cleanup.json",
     "closing-dataflow.json",
-    "closing-source-evidence.json"
+    "closing-source-evidence.json",
+    "decryption-count-correction.json"
   ],
   "command_exit_codes": {
     "proofs": 0,
@@ -396,7 +399,7 @@
     {
       "step": 118,
       "task": "3언어 상호운용",
-      "result": "484사례·교차4356·거부1452",
+      "result": "484사례·전체4356·타구현2904·자기1452·거부1452",
       "validation": "C/Rust 실제 상한6조합",
       "sha": "ca36ca170f17161c94cf04716474045da7020fd9",
       "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/ca36ca170f17161c94cf04716474045da7020fd9",
@@ -488,9 +491,9 @@
       "task": "마감 검증",
       "result": "새 checkout 전체 검증 완료",
       "validation": "push 뒤 실제 마감CI 확인이 인수 조건",
-      "sha": null,
-      "url": null,
-      "self_reference": "commit introducing this file; resolve after push with git log"
+      "sha": "75c461ff48f7624214ea144bde1723b5f4de59b0",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/75c461ff48f7624214ea144bde1723b5f4de59b0",
+      "self_reference": null
     }
   ],
   "extra_fixes": [
@@ -507,7 +510,30 @@
       "message": "fix: record the actual refinement proof assumptions",
       "validation": "96개 수식의 실제 의존성을 표준 논리 공리로 정정; 보고서·주장 목록·7/7 결과 보완",
       "self_sha": "commit introducing this row; resolved in next commit or git log"
+    },
+    {
+      "step": 128,
+      "sha": null,
+      "message": "fix: distinguish cross-implementation and self decryption counts",
+      "self_reference": "commit adding this count-definition correction; final user report resolves SHA",
+      "validation": "same9-pair matrix, strict-cross6/self3 distinction; source algorithm unchanged"
     }
   ],
-  "self_SHA": "resolve introducing commit after push; no self-hash embedded"
+  "self_SHA": "final metadata correction commit; resolve after push with git log and final user report",
+  "commits_through_logical_128": 142,
+  "new_commits_through_logical_128": 30,
+  "additional_fix_commits_before_count_correction": 2,
+  "commits_before_final_correction": 142,
+  "expected_total_after_final_correction": 143,
+  "new_commits_including_final_correction": 31,
+  "logical_128_sha": "75c461ff48f7624214ea144bde1723b5f4de59b0",
+  "count_correction_evidence": "research/results/validation/decryption-count-correction.json",
+  "counting_note": "Legacy cross_implementation_decryptions=4356 includes3 self pairs. Total9-pair checks4356; strict6-pair checks2904; self3-pair checks1452. Raw logs/legacy values preserved.",
+  "count_correction_validation": {
+    "status": "passed",
+    "total": 4356,
+    "distinct": 2904,
+    "self": 1452,
+    "output_digest_matches_original": true
+  }
 }

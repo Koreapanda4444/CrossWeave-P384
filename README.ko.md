@@ -20,7 +20,7 @@ CrossWeave-P384는 고정 P12/P16 인터페이스와 one-shot AEAD 모드를 제
 
 - Lean 4.19.0으로 공개 정리 229개와 비공개 helper 8개를 검증했다. 직렬화, 순열 역관계, 고정 라운드 산술 96개, 정상 AEAD round-trip 등이 포함된다. 실제 C heap·컴파일러 전체의 형식 증명은 아니다.
 - 공유 이상 순열 모델의 조건부 기밀성·인증 정리를 작성했다. 작은 정량 분리 경계와 실제 고정 순열로의 환원은 미해결이며 실용 보안 비트·키 수명을 발행하지 않는다.
-- 독립 C·Python·Rust는 AEAD 484사례와 교차 복호화 4,356건에서 일치했다. C·Rust는 실제 16 MiB 경계를 처리했으며 Python 최대 전체 검사는 완료하지 못했다.
+- 독립 C·Python·Rust는 AEAD 484사례와 총 복호화 4,356건(서로 다른 구현 2,904건·자기 구현 1,452건)에서 일치했다. C·Rust는 실제 16 MiB 경계를 처리했으며 Python 최대 전체 검사는 완료하지 못했다.
 - 원격 CI는 Linux x86-64/ARM64, macOS ARM64, Windows x64의 Debug·Release 각각 30개 검사, Rust KAT·상호운용성, 새 캐시의 Lean 증명, ASan·UBSan과 실제 원격 누수 검사를 확인했다.
 
 [한국어 보고서](docs/reports/CrossWeave-P384_Research_Report.ko.md) · [English report](docs/reports/CrossWeave-P384_Research_Report.en.md) · [보장과 가정](docs/formal/guarantees_ko.md) · [실제 CI 근거](research/results/validation/assurance-ci-run.json)

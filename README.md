@@ -20,7 +20,7 @@ Encryption nonces must be unique per key. The caller manages nonce/key lifetime 
 
 - Lean 4.19.0 checks 229 public functional/auxiliary theorems and 8 private helpers, including serialization, permutation inverses, 96 fixed-round equations and AEAD round trips. Actual C heap/compiler correctness is outside the complete formal proof.
 - Conditional privacy/authenticity results use an explicit shared ideal-permutation model. Small quantitative separation bounds and transfer to the real fixed permutation remain unresolved. No practical security bits or key lifetime is established.
-- Independent C/Python/Rust implementations agree in 484 AEAD cases and 4,356 cross-decryption checks. C/Rust process actual 16 MiB boundaries; the complete maximum Python run was not completed.
+- Independent C/Python/Rust implementations agree in 484 AEAD cases and 4,356 total origin/destination checks (2,904 between distinct implementations and 1,452 self checks). C/Rust process actual 16 MiB boundaries; the complete maximum Python run was not completed.
 - Recorded CI covers Linux x86-64/ARM64, macOS ARM64 and Windows x64: Debug/Release 30 tests each, Rust KATs/interoperability, fresh Lean proofs, ASan/UBSan and actual remote leak detection.
 
 [English report](docs/reports/CrossWeave-P384_Research_Report.en.md) · [한국어 보고서](docs/reports/CrossWeave-P384_Research_Report.ko.md) · [Guarantees and assumptions](docs/formal/guarantees_ko.md) · [Actual CI evidence](research/results/validation/assurance-ci-run.json)

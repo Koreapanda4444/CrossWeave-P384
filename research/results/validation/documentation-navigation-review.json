@@ -7,7 +7,8 @@
   "license": "no file; no new grant",
   "internal_progress_or_AI_process_in_README": false,
   "README_sha256": {
-    "README.md": "65ea999fa1970315c124a489219ee23215c1a44d328667de372217dab6a219b8",
-    "README.ko.md": "e185165a9f6b7ce2cf26651980ae5060fcda85efc50a98a927bf21c2eb71f6c8"
-  }
+    "README.md": "89fd285bfd0a8fe6f3315023b435cbc5bbc678f630f68644fe2820649c2fae7e",
+    "README.ko.md": "bc584e6b07c2704b3b4288b0b811e5f141255e2a91b7cfe1ad91c7ba7ca6210d"
+  },
+  "count_definition_review": "4356 total=2904 strict cross+1452 self"
 }
