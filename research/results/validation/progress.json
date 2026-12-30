@@ -45,14 +45,21 @@
     "step": 106,
     "sha": "bf7c83aba047c0631472ef10ba845068136d286c",
     "message": "test: prove the functional invertibility of the permutation",
-    "validation": "Lean27개 전칭정리: 순차lane·round·prefix역함수와P12/P16의48byte양방향 항등성; 실제공리감사·기능정확성범위 기록",
+    "validation": "Lean26개 전칭정리: 순차lane·round·prefix역함수와P12/P16의48byte양방향 항등성; 실제공리감사·기능정확성범위 기록",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 107,
+    "sha": "644c8100c1e4cd0c9d6be69494b279d42d20f311",
+    "message": "test: verify fixed-round implementation equivalence",
+    "validation": "실제C16×6=96산술식을추출해표준논리공리만사용한Lean전칭동등성 확인;272B상수·순차pipeline·음성3검사 및동일생산소스 public7/7 재검증",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   },
   {
     "step": 107,
     "sha": null,
-    "message": "test: verify fixed-round implementation equivalence",
-    "validation": "실제C16×6=96산술식을추출해공리없는Lean전칭동등성 확인;272B상수·순차pipeline·음성3검사 및동일생산소스 public7/7 재검증",
+    "message": "fix: record the actual refinement proof assumptions",
+    "validation": "96式の実際の依存は標準論理propext/Quot.sound;誤ったゼロ公理要件を訂正しJSON・claim・Cbridge報告と7/7結果を保存",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

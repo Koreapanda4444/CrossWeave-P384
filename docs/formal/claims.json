@@ -111,18 +111,25 @@
       "claim": "adopted fixed-round arithmetic refines normative rounds",
       "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
       "target_step": 107,
-      "scope": "actual supported C arithmetic syntax and16 public round cases",
+      "scope": "96 all-word arithmetic equations; source shape/mapping separately reviewed, public API outputs tested",
       "dependencies": [
         "SER-02"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "reviewed restricted C-to-BitVec mapping; C11 unsigned64 semantics; defined normalized shifts",
+        "Lean standard logical propext and Quot.sound"
+      ],
+      "method": "strict C arithmetic extraction +96 Lean reflexivity proofs with standard logical axioms +constant/pipeline/source-binding checks",
+      "evidence": [
+        "proofs/CrossWeave/Refinement.lean",
+        "tests/formal/check_refinement.py",
+        "research/results/validation/fixed-round-equivalence.json"
+      ],
+      "reproduction": "python tests/formal/check_refinement.py; cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "not full actual C memory/control-flow or compiler proof"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
