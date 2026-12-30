@@ -140,14 +140,19 @@
       "target_step": 108,
       "scope": "all finite valid lengths;16byte framing",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "Lean kernel and Std; finite lists and typed valid positions"
+      ],
+      "method": "structural list recursion and general walk induction; exact frame-count and position invariants",
+      "evidence": [
+        "proofs/CrossWeave/Transitions.lean",
+        "research/results/validation/input-transition-correctness.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "normative pure transition model; actual C memory bridge remains separate"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

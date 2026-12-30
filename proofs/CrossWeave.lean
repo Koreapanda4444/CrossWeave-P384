@@ -2,3 +2,4 @@ import CrossWeave.Spec
 import CrossWeave.Words
 import CrossWeave.Permutation
 import CrossWeave.Refinement
+import CrossWeave.Transitions

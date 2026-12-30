@@ -1,0 +1,65 @@
+{
+  "status": "complete",
+  "classification": "MACHINE_CHECKED",
+  "scope": "all finite byte lists and valid Cursor positions; checked input limits remain2^24bytes",
+  "theorems": [
+    "walk_length",
+    "walk_append",
+    "ad_walk_identity",
+    "advance_position",
+    "enc_position",
+    "dec_position",
+    "ad_position",
+    "walk_position",
+    "message_tail_position",
+    "ad_tail_position",
+    "fullCount_eq",
+    "complete_blocks",
+    "padding_position_valid",
+    "makeTag_length",
+    "encrypt_length",
+    "encrypt_tag_length",
+    "maximum_full_blocks",
+    "maximum_data_permutation_calls",
+    "valid_ciphertext_lengths"
+  ],
+  "assumption_audit": [
+    "'CrossWeave.walk_length' depends on axioms: [propext]",
+    "'CrossWeave.walk_append' depends on axioms: [propext]",
+    "'CrossWeave.ad_walk_identity' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.advance_position' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.enc_position' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.dec_position' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.ad_position' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.walk_position' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.message_tail_position' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.ad_tail_position' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.fullCount_eq' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.complete_blocks' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.padding_position_valid' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.makeTag_length' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.encrypt_length' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.encrypt_tag_length' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.maximum_full_blocks' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.maximum_data_permutation_calls' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.valid_ciphertext_lengths' depends on axioms: [propext, Quot.sound]"
+  ],
+  "source_sha256": "355ec10a7e3c3e1cf7367ff8324b6e258cf368e9057eddf0d8d9c15fbe2d0aa9",
+  "results": {
+    "consumption": "one recursive list element per step; append composition and equal output length",
+    "ad_output": "walk identity on AD input",
+    "full_blocks": "floor((start_position+length)/16)",
+    "tail_position": "length mod16 from zero position; always0..15",
+    "final_tail": "unconditional call for empty/complete/partial inputs",
+    "tag_length": 16,
+    "max_full_blocks_per_input": 1048576,
+    "max_data_p12_calls_both_inputs": 2097154
+  },
+  "reproduction": [
+    "cd proofs && lake build CrossWeave"
+  ],
+  "limitations": [
+    "pure normative bytewise model; not full C loop/memory proof",
+    "the permutation-call upper bound is resource accounting, not a key-lifetime/security limit"
+  ]
+}

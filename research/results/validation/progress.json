@@ -57,9 +57,16 @@
   },
   {
     "step": 107,
-    "sha": null,
+    "sha": "61d0fa78eda2f16ca7d3a9c3112dacd054b6aa4e",
     "message": "fix: record the actual refinement proof assumptions",
-    "validation": "96式の実際の依存は標準論理propext/Quot.sound;誤ったゼロ公理要件を訂正しJSON・claim・Cbridge報告と7/7結果を保存",
+    "validation": "96개 수식의 실제 의존성을 표준 논리 공리로 정정; 보고서·주장 목록·7/7 결과 보완",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 108,
+    "sha": null,
+    "message": "test: formalize AEAD input and transition correctness",
+    "validation": "Lean전칭정리19개: 입력소비/append합성·AD항등·full블록수·tail위치·tag16B·자원상한; 실제공리와모델/C범위 구분",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
