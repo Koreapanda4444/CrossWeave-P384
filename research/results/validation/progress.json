@@ -99,9 +99,16 @@
   },
   {
     "step": 113,
-    "sha": null,
+    "sha": "c61f11081aea7a08dfae5121fc342ddf6997d703",
     "message": "docs: establish conditional confidentiality guarantees",
     "validation": "Conditional I-Q IND$-CPA bound with explicit unbounded beta;22 counting and11 model-refinement theorems checked;original R security remains unproved",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 114,
+    "sha": null,
+    "message": "docs: establish conditional authenticity guarantees",
+    "validation": "Lean: 14 tag-fiber/projection/verification-support lemmas; audited axioms; conditional authenticity and verification-enabled privacy with explicit unresolved beta",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

@@ -244,7 +244,7 @@
       "claim": "conditional confidentiality with explicit model assumptions and unresolved obligations",
       "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
       "target_step": 113,
-      "scope": "nonce-respecting IND$-CPA in I-Q / independentI-PQ with explicit unbounded separation parameter; LR corollary",
+      "scope": "nonce-respecting IND$-CPA in I-Q / independentI-PQ with explicit unbounded separation parameter; LR corollary; verification-enabled privacy via explicit authenticity/reject hop",
       "dependencies": [
         "PER-01",
         "AEAD-01"
@@ -262,7 +262,9 @@
         "proofs/CrossWeave/SecurityCounting.lean",
         "proofs/CrossWeave/ParametricAEAD.lean",
         "docs/formal/confidentiality_ko.md",
-        "research/results/validation/conditional-confidentiality.json"
+        "research/results/validation/conditional-confidentiality.json",
+        "docs/formal/authenticity_ko.md",
+        "research/results/validation/conditional-authenticity.json"
       ],
       "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
@@ -279,18 +281,29 @@
       "claim": "conditional authenticity with explicit adaptive verification history",
       "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
       "target_step": 114,
-      "scope": "single-user game; replay exclusion and full tags",
+      "scope": "single-user I-Q/I-PQ game with full tags, canonical-target memoization and replay exclusion",
       "dependencies": [
         "PER-01"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "CONDITIONAL",
       "target_classification": "CONDITIONAL",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "uniform idealP independent of fixed/independentQ",
+        "Pr[Bad_auth]<=beta_auth, no quantitative bound established",
+        "bounded calls including final verification; no external side channels"
+      ],
+      "method": "handwritten adaptive coupling and failed-tag history argument; machine-checked tag fiber, actual tag bridge and denominator lemmas",
+      "evidence": [
+        "proofs/CrossWeave/Authenticity.lean",
+        "docs/formal/authenticity_ko.md",
+        "research/results/validation/conditional-authenticity.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "quantitative beta_auth bound",
+        "actual fixedR transfer",
+        "full probability-game mechanization",
+        "external independent proof review"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

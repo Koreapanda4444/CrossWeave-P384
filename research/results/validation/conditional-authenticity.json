@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "classification": "CONDITIONAL",
+  "theorem_id": "C-AUTH",
+  "model": "I-Q; I-PQ by conditioning on independentQ",
+  "statement": "Pr[fresh accepted]<=min(1,beta_auth+q*(q-1)/(2*2^384)+g(V,2^128))",
+  "guessing_bound": "V=0:0; 1<=V<=T:min(1,V/(T-V+1)); V>T:1",
+  "beta_auth": "unexpected final-tag P-edge reuse or exposure across canonical (nonce,AD,ciphertext) targets; legitimate same-target memoization allowed",
+  "beta_value": null,
+  "verification_accounting": "V includes final submission; use qV+1 if final submission separate",
+  "machine_checked": {
+    "theorems": [
+      "rate_join",
+      "capacity_join",
+      "join_parts",
+      "encoded_tag_matches",
+      "fiber_capacity_roundtrip",
+      "fiber_state_roundtrip",
+      "fiber_injective",
+      "capacity_space",
+      "tag_space",
+      "byte_state_space",
+      "tag_space_positive",
+      "adaptive_verification_support",
+      "remaining_support_positive",
+      "tag_projection_matches"
+    ],
+    "count": 14,
+    "sha256": "272b76cfdffc6e1cd3abdfe2f9771ea4da8424a24b0b92e23a2276bb90c924fe",
+    "axiom_audit": [
+      "'CrossWeave.Security.rate_join' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.capacity_join' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.join_parts' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.encoded_tag_matches' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.fiber_capacity_roundtrip' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.fiber_state_roundtrip' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.fiber_injective' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.capacity_space' depends on axioms: [propext]",
+      "'CrossWeave.Security.tag_space' depends on axioms: [propext]",
+      "'CrossWeave.Security.byte_state_space' depends on axioms: [propext]",
+      "'CrossWeave.Security.tag_space_positive' does not depend on any axioms",
+      "'CrossWeave.Security.adaptive_verification_support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'CrossWeave.Security.remaining_support_positive' depends on axioms: [propext, Quot.sound]",
+      "'CrossWeave.Security.tag_projection_matches' depends on axioms: [propext, Quot.sound]"
+    ],
+    "actual_tag_bridge": "tag_projection_matches"
+  },
+  "hand_proved": [
+    "adaptive auxiliary/common-P table coupling with memoized final targets",
+    "conditional failed-tag support law and adaptive union bound",
+    "authenticity-to-reject-game privacy hop"
+  ],
+  "not_machine_checked": [
+    "entire adaptive probability game and ghost extraction correspondence"
+  ],
+  "verification_enabled_privacy": "AdvIND$CCA<=min(1,beta_priv_reject+B(q)+F_auth)",
+  "unresolved_obligations": [
+    "quantitative beta_auth bound",
+    "actual fixedR transfer",
+    "full probability-game mechanization",
+    "external independent proof review"
+  ],
+  "full_round_security_bits": null,
+  "practical_key_lifetime": null,
+  "new_cryptanalytic_experiments": 0
+}

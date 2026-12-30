@@ -8,3 +8,4 @@ import CrossWeave.Contracts
 import CrossWeave.SecurityModel
 import CrossWeave.SecurityCounting
 import CrossWeave.ParametricAEAD
+import CrossWeave.Authenticity
