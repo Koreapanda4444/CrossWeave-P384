@@ -170,3 +170,5 @@ Rust 1.85.1을 선택하고 Lean 4.19.0의 lake/lean을 PATH에 둔다. Windows 
 [주장 레지스트리](../formal/claims.json) · [가정 감사](../formal/assumptions_ko.md) · [보장 목록](../formal/guarantees_ko.md) · [Lean 원본](../../proofs/CrossWeave.lean) · [Rust 원본](../../reference/rust/src/lib.rs) · [메모리 계약](../formal/memory_ko.md) · [소거](../formal/cleanup_ko.md) · [정보 흐름](../formal/constant-time_ko.md) · [이식성](../formal/portability_ko.md) · [내부 검토](../formal/review_ko.md) · [기존·신규 근거 연결](../formal/evidence_ko.md).
 
 MACHINE_CHECKED는 해당 모델의 정리, CONDITIONAL은 이상 모델의 조건부 보안, TESTED는 실제 유한 실행, REVIEWED는 명시한 source/object/문서 검토다. OPEN/NOT_EVALUATED 의무를 남기며 이 분류 자체를 외부 인증으로 표현하지 않는다. Markdown이 보고서 원본이며 읽기용 PDF를 생성했다고 주장하지 않는다.
+
+[최종 검증·연구 인계](../formal/handoff_ko.md).

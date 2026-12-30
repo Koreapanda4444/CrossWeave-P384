@@ -1,0 +1,1231 @@
+{
+  "status": "passed",
+  "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "clean_cache": true,
+  "public_theorems": 229,
+  "private_helpers_transitively_checked": 8,
+  "inventory": {
+    "proofs/CrossWeave/Authenticity.lean": [
+      "CrossWeave.Security.rate_join",
+      "CrossWeave.Security.capacity_join",
+      "CrossWeave.Security.join_parts",
+      "CrossWeave.Security.encoded_tag_matches",
+      "CrossWeave.Security.fiber_capacity_roundtrip",
+      "CrossWeave.Security.fiber_state_roundtrip",
+      "CrossWeave.Security.fiber_injective",
+      "CrossWeave.Security.capacity_space",
+      "CrossWeave.Security.tag_space",
+      "CrossWeave.Security.byte_state_space",
+      "CrossWeave.Security.tag_space_positive",
+      "CrossWeave.Security.adaptive_verification_support",
+      "CrossWeave.Security.remaining_support_positive",
+      "CrossWeave.Security.tag_projection_matches"
+    ],
+    "proofs/CrossWeave/Contracts.lean": [
+      "CrossWeave.length_error_precedes",
+      "CrossWeave.capacity_error_precedes",
+      "CrossWeave.pointer_error_precedes",
+      "CrossWeave.null_output_requires_zero",
+      "CrossWeave.range_overflow_check",
+      "CrossWeave.overlap_symmetric",
+      "CrossWeave.zero_range_no_overlap",
+      "CrossWeave.written_prefix",
+      "CrossWeave.preserved_suffix",
+      "CrossWeave.preserved_capacity",
+      "CrossWeave.decrypt_failure_atomic",
+      "CrossWeave.encrypt_failure_atomic",
+      "CrossWeave.decrypt_release_authorized",
+      "CrossWeave.decrypt_preserves_tag",
+      "CrossWeave.mismatched_tag_is_rejected"
+    ],
+    "proofs/CrossWeave/ParametricAEAD.lean": [
+      "CrossWeave.Security.AEAD.real_p16_function",
+      "CrossWeave.Security.AEAD.init_real",
+      "CrossWeave.Security.AEAD.advance_real",
+      "CrossWeave.Security.AEAD.adStep_real",
+      "CrossWeave.Security.AEAD.encStep_real",
+      "CrossWeave.Security.AEAD.decStep_real",
+      "CrossWeave.Security.AEAD.finish_real",
+      "CrossWeave.Security.AEAD.absorb_real",
+      "CrossWeave.Security.AEAD.tag_real",
+      "CrossWeave.Security.AEAD.encrypt_real",
+      "CrossWeave.Security.AEAD.decrypt_real"
+    ],
+    "proofs/CrossWeave/Permutation.lean": [
+      "CrossWeave.lanes_ext",
+      "CrossWeave.get_setLane",
+      "CrossWeave.neighbour_one_ne",
+      "CrossWeave.neighbour_three_ne",
+      "CrossWeave.laneStep_involutive",
+      "CrossWeave.reverse_lane_fold",
+      "CrossWeave.inverseUpdates_updates",
+      "CrossWeave.updates_inverseUpdates",
+      "CrossWeave.addConstants_involutive",
+      "CrossWeave.perm_inverse_index",
+      "CrossWeave.inverse_perm_index",
+      "CrossWeave.unshuffle_shuffle",
+      "CrossWeave.shuffle_unshuffle",
+      "CrossWeave.round_eq_shuffle",
+      "CrossWeave.inverse_round_round",
+      "CrossWeave.round_inverse_round",
+      "CrossWeave.reverse_round_fold",
+      "CrossWeave.round_reverse_fold",
+      "CrossWeave.inverse_permute_permute",
+      "CrossWeave.permute_inverse_permute",
+      "CrossWeave.inverse_bytes_permute",
+      "CrossWeave.permute_bytes_inverse",
+      "CrossWeave.p12_left_inverse",
+      "CrossWeave.p12_right_inverse",
+      "CrossWeave.p16_left_inverse",
+      "CrossWeave.p16_right_inverse"
+    ],
+    "proofs/CrossWeave/Refinement.lean": [
+      "CrossWeave.Refinement.fixed_0_0",
+      "CrossWeave.Refinement.fixed_0_2",
+      "CrossWeave.Refinement.fixed_0_4",
+      "CrossWeave.Refinement.fixed_0_1",
+      "CrossWeave.Refinement.fixed_0_3",
+      "CrossWeave.Refinement.fixed_0_5",
+      "CrossWeave.Refinement.fixed_1_0",
+      "CrossWeave.Refinement.fixed_1_2",
+      "CrossWeave.Refinement.fixed_1_4",
+      "CrossWeave.Refinement.fixed_1_1",
+      "CrossWeave.Refinement.fixed_1_3",
+      "CrossWeave.Refinement.fixed_1_5",
+      "CrossWeave.Refinement.fixed_2_0",
+      "CrossWeave.Refinement.fixed_2_2",
+      "CrossWeave.Refinement.fixed_2_4",
+      "CrossWeave.Refinement.fixed_2_1",
+      "CrossWeave.Refinement.fixed_2_3",
+      "CrossWeave.Refinement.fixed_2_5",
+      "CrossWeave.Refinement.fixed_3_0",
+      "CrossWeave.Refinement.fixed_3_2",
+      "CrossWeave.Refinement.fixed_3_4",
+      "CrossWeave.Refinement.fixed_3_1",
+      "CrossWeave.Refinement.fixed_3_3",
+      "CrossWeave.Refinement.fixed_3_5",
+      "CrossWeave.Refinement.fixed_4_0",
+      "CrossWeave.Refinement.fixed_4_2",
+      "CrossWeave.Refinement.fixed_4_4",
+      "CrossWeave.Refinement.fixed_4_1",
+      "CrossWeave.Refinement.fixed_4_3",
+      "CrossWeave.Refinement.fixed_4_5",
+      "CrossWeave.Refinement.fixed_5_0",
+      "CrossWeave.Refinement.fixed_5_2",
+      "CrossWeave.Refinement.fixed_5_4",
+      "CrossWeave.Refinement.fixed_5_1",
+      "CrossWeave.Refinement.fixed_5_3",
+      "CrossWeave.Refinement.fixed_5_5",
+      "CrossWeave.Refinement.fixed_6_0",
+      "CrossWeave.Refinement.fixed_6_2",
+      "CrossWeave.Refinement.fixed_6_4",
+      "CrossWeave.Refinement.fixed_6_1",
+      "CrossWeave.Refinement.fixed_6_3",
+      "CrossWeave.Refinement.fixed_6_5",
+      "CrossWeave.Refinement.fixed_7_0",
+      "CrossWeave.Refinement.fixed_7_2",
+      "CrossWeave.Refinement.fixed_7_4",
+      "CrossWeave.Refinement.fixed_7_1",
+      "CrossWeave.Refinement.fixed_7_3",
+      "CrossWeave.Refinement.fixed_7_5",
+      "CrossWeave.Refinement.fixed_8_0",
+      "CrossWeave.Refinement.fixed_8_2",
+      "CrossWeave.Refinement.fixed_8_4",
+      "CrossWeave.Refinement.fixed_8_1",
+      "CrossWeave.Refinement.fixed_8_3",
+      "CrossWeave.Refinement.fixed_8_5",
+      "CrossWeave.Refinement.fixed_9_0",
+      "CrossWeave.Refinement.fixed_9_2",
+      "CrossWeave.Refinement.fixed_9_4",
+      "CrossWeave.Refinement.fixed_9_1",
+      "CrossWeave.Refinement.fixed_9_3",
+      "CrossWeave.Refinement.fixed_9_5",
+      "CrossWeave.Refinement.fixed_10_0",
+      "CrossWeave.Refinement.fixed_10_2",
+      "CrossWeave.Refinement.fixed_10_4",
+      "CrossWeave.Refinement.fixed_10_1",
+      "CrossWeave.Refinement.fixed_10_3",
+      "CrossWeave.Refinement.fixed_10_5",
+      "CrossWeave.Refinement.fixed_11_0",
+      "CrossWeave.Refinement.fixed_11_2",
+      "CrossWeave.Refinement.fixed_11_4",
+      "CrossWeave.Refinement.fixed_11_1",
+      "CrossWeave.Refinement.fixed_11_3",
+      "CrossWeave.Refinement.fixed_11_5",
+      "CrossWeave.Refinement.fixed_12_0",
+      "CrossWeave.Refinement.fixed_12_2",
+      "CrossWeave.Refinement.fixed_12_4",
+      "CrossWeave.Refinement.fixed_12_1",
+      "CrossWeave.Refinement.fixed_12_3",
+      "CrossWeave.Refinement.fixed_12_5",
+      "CrossWeave.Refinement.fixed_13_0",
+      "CrossWeave.Refinement.fixed_13_2",
+      "CrossWeave.Refinement.fixed_13_4",
+      "CrossWeave.Refinement.fixed_13_1",
+      "CrossWeave.Refinement.fixed_13_3",
+      "CrossWeave.Refinement.fixed_13_5",
+      "CrossWeave.Refinement.fixed_14_0",
+      "CrossWeave.Refinement.fixed_14_2",
+      "CrossWeave.Refinement.fixed_14_4",
+      "CrossWeave.Refinement.fixed_14_1",
+      "CrossWeave.Refinement.fixed_14_3",
+      "CrossWeave.Refinement.fixed_14_5",
+      "CrossWeave.Refinement.fixed_15_0",
+      "CrossWeave.Refinement.fixed_15_2",
+      "CrossWeave.Refinement.fixed_15_4",
+      "CrossWeave.Refinement.fixed_15_1",
+      "CrossWeave.Refinement.fixed_15_3",
+      "CrossWeave.Refinement.fixed_15_5"
+    ],
+    "proofs/CrossWeave/RoundTrip.lean": [
+      "CrossWeave.byte_xor_twice",
+      "CrossWeave.dec_enc_step",
+      "CrossWeave.enc_dec_step",
+      "CrossWeave.dec_enc_walk",
+      "CrossWeave.enc_dec_walk",
+      "CrossWeave.decrypt_encrypt_core",
+      "CrossWeave.encrypt_checked_success",
+      "CrossWeave.decrypt_encrypt_checked",
+      "CrossWeave.authenticated_roundtrip"
+    ],
+    "proofs/CrossWeave/SecurityCounting.lean": [
+      "CrossWeave.Security.mass_nil",
+      "CrossWeave.Security.mass_cons",
+      "CrossWeave.Security.weight_nil",
+      "CrossWeave.Security.weight_cons",
+      "CrossWeave.Security.mass_le_total",
+      "CrossWeave.Security.mass_complement",
+      "CrossWeave.Security.mass_or_bound",
+      "CrossWeave.Security.coupled_mass_bounds",
+      "CrossWeave.Security.difference_lemma",
+      "CrossWeave.Security.distance_triangle",
+      "CrossWeave.Security.conditional_distance",
+      "CrossWeave.Security.distance_le_total",
+      "CrossWeave.Security.twice_triangular",
+      "CrossWeave.Security.budgeted_coupling",
+      "CrossWeave.Security.lr_triangle_bound",
+      "CrossWeave.Security.state_space_positive",
+      "CrossWeave.Security.retry_total_weight",
+      "CrossWeave.Security.retry_output_weight",
+      "CrossWeave.Security.retry_bad_fraction",
+      "CrossWeave.Security.retry_total_positive",
+      "CrossWeave.Security.state_rate_capacity",
+      "CrossWeave.Security.xorVector_involutive"
+    ],
+    "proofs/CrossWeave/SecurityModel.lean": [
+      "CrossWeave.Security.prefix_suffix_lanes",
+      "CrossWeave.Security.actual_shared_permutation",
+      "CrossWeave.Security.inverse_suffix_forward",
+      "CrossWeave.Security.suffix_inverse_forward",
+      "CrossWeave.Security.coupled_inverse_order",
+      "CrossWeave.Security.real_p16_matches"
+    ],
+    "proofs/CrossWeave/Spec.lean": [],
+    "proofs/CrossWeave/Transitions.lean": [
+      "CrossWeave.walk_length",
+      "CrossWeave.walk_append",
+      "CrossWeave.ad_walk_identity",
+      "CrossWeave.advance_position",
+      "CrossWeave.enc_position",
+      "CrossWeave.dec_position",
+      "CrossWeave.ad_position",
+      "CrossWeave.walk_position",
+      "CrossWeave.message_tail_position",
+      "CrossWeave.ad_tail_position",
+      "CrossWeave.fullCount_eq",
+      "CrossWeave.complete_blocks",
+      "CrossWeave.padding_position_valid",
+      "CrossWeave.makeTag_length",
+      "CrossWeave.encrypt_length",
+      "CrossWeave.encrypt_tag_length",
+      "CrossWeave.maximum_full_blocks",
+      "CrossWeave.maximum_data_permutation_calls",
+      "CrossWeave.valid_ciphertext_lengths"
+    ],
+    "proofs/CrossWeave/Words.lean": [
+      "CrossWeave.vector_get_ofFn",
+      "CrossWeave.load_store",
+      "CrossWeave.store_load",
+      "CrossWeave.rotate_right_left",
+      "CrossWeave.rotate_left_right",
+      "CrossWeave.mask63_mod64",
+      "CrossWeave.addition_mod64",
+      "CrossWeave.c_rotate_left",
+      "CrossWeave.c_rotate_right",
+      "CrossWeave.decode_encode",
+      "CrossWeave.encode_decode"
+    ],
+    "proofs/CrossWeave.lean": [],
+    "proofs/SpecCheck.lean": []
+  },
+  "source_sha256": {
+    "proofs/CrossWeave/Authenticity.lean": "272b76cfdffc6e1cd3abdfe2f9771ea4da8424a24b0b92e23a2276bb90c924fe",
+    "proofs/CrossWeave/Contracts.lean": "88db3bd6612afc8cfa9c0a4dad0893acb6b5083c7139a625ad79b6d8b40355af",
+    "proofs/CrossWeave/ParametricAEAD.lean": "b3607cab2163bbe5c55b13c17875e07f55ffe81316e9121ce5857d5736b583c0",
+    "proofs/CrossWeave/Permutation.lean": "0be7e82f587e5910e3a6180ebcd3a7f1fcee32458c48638daf818b90754f040c",
+    "proofs/CrossWeave/Refinement.lean": "1747fe6f4c4050cbfa00b89ab3156074b204f26ff38249f63bc295a560381f95",
+    "proofs/CrossWeave/RoundTrip.lean": "850b07fce881af9f561e8301a82f0712683dcc7bf90a43d6a83f87c977ad2d1a",
+    "proofs/CrossWeave/SecurityCounting.lean": "d3ce2d91812b6bad234ce64b899d4fedf20d63bca1d9392d1808ac3a0cfe51df",
+    "proofs/CrossWeave/SecurityModel.lean": "43b40c03e2a9c39ae8d860254e0b1273a5f4ad435fcdad643ae5bb186dfe7da5",
+    "proofs/CrossWeave/Spec.lean": "18aa85ceb3dd5181bf6fb5d0e90e1c2afb9ba6b2ee157a91b03ba93417e14470",
+    "proofs/CrossWeave/Transitions.lean": "355ec10a7e3c3e1cf7367ff8324b6e258cf368e9057eddf0d8d9c15fbe2d0aa9",
+    "proofs/CrossWeave/Words.lean": "dc05bc965842a2d5fc02c05a88d8203231e4e41d69d8ec4dec4963407e35fc79",
+    "proofs/CrossWeave.lean": "6d22ad518ba44b732616f9c409e96817b6f6bd06dab681d1e4db8dd4a80026c4",
+    "proofs/SpecCheck.lean": "b31829c9ee8eaf43e3954fd071d9d666bd8b3e71e0e8c0718fcfe03a1d392005"
+  },
+  "transitive_axioms": {
+    "CrossWeave.Security.rate_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.capacity_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.join_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.encoded_tag_matches": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.fiber_capacity_roundtrip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.fiber_state_roundtrip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.fiber_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.capacity_space": [
+      "propext"
+    ],
+    "CrossWeave.Security.tag_space": [
+      "propext"
+    ],
+    "CrossWeave.Security.byte_state_space": [
+      "propext"
+    ],
+    "CrossWeave.Security.tag_space_positive": [],
+    "CrossWeave.Security.adaptive_verification_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.remaining_support_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.tag_projection_matches": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.length_error_precedes": [
+      "propext"
+    ],
+    "CrossWeave.capacity_error_precedes": [
+      "propext"
+    ],
+    "CrossWeave.pointer_error_precedes": [
+      "propext"
+    ],
+    "CrossWeave.null_output_requires_zero": [],
+    "CrossWeave.range_overflow_check": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CrossWeave.overlap_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CrossWeave.zero_range_no_overlap": [
+      "propext"
+    ],
+    "CrossWeave.written_prefix": [
+      "propext"
+    ],
+    "CrossWeave.preserved_suffix": [
+      "propext"
+    ],
+    "CrossWeave.preserved_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.decrypt_failure_atomic": [
+      "propext"
+    ],
+    "CrossWeave.encrypt_failure_atomic": [
+      "propext"
+    ],
+    "CrossWeave.decrypt_release_authorized": [
+      "propext"
+    ],
+    "CrossWeave.decrypt_preserves_tag": [
+      "propext"
+    ],
+    "CrossWeave.mismatched_tag_is_rejected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.real_p16_function": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.init_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.advance_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.adStep_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.encStep_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.decStep_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.finish_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.absorb_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.tag_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.encrypt_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.AEAD.decrypt_real": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.lanes_ext": [
+      "propext"
+    ],
+    "CrossWeave.get_setLane": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.neighbour_one_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.neighbour_three_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.laneStep_involutive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.reverse_lane_fold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.inverseUpdates_updates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.updates_inverseUpdates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.addConstants_involutive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.perm_inverse_index": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.inverse_perm_index": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.unshuffle_shuffle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.shuffle_unshuffle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.round_eq_shuffle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.inverse_round_round": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.round_inverse_round": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.reverse_round_fold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.round_reverse_fold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.inverse_permute_permute": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.permute_inverse_permute": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.inverse_bytes_permute": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.permute_bytes_inverse": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.p12_left_inverse": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.p12_right_inverse": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.p16_left_inverse": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.p16_right_inverse": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_0_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_0_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_0_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_0_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_0_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_0_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_1_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_1_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_1_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_1_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_2_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_2_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_2_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_2_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_2_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_2_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_3_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_3_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_3_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_3_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_3_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_3_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_4_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_4_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_4_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_4_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_4_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_4_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_5_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_5_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_5_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_5_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_5_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_5_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_6_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_6_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_6_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_6_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_6_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_6_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_7_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_7_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_7_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_7_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_7_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_7_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_8_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_8_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_8_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_8_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_8_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_8_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_9_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_9_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_9_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_9_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_9_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_9_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_10_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_10_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_10_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_10_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_10_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_10_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_11_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_11_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_11_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_11_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_11_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_11_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_12_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_12_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_12_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_12_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_12_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_12_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_13_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_13_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_13_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_13_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_13_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_13_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_14_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_14_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_14_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_14_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_14_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_14_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_15_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_15_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_15_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_15_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_15_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Refinement.fixed_15_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.byte_xor_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.dec_enc_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.enc_dec_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.dec_enc_walk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.enc_dec_walk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.decrypt_encrypt_core": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.encrypt_checked_success": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.decrypt_encrypt_checked": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.authenticated_roundtrip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.mass_nil": [],
+    "CrossWeave.Security.mass_cons": [],
+    "CrossWeave.Security.weight_nil": [],
+    "CrossWeave.Security.weight_cons": [],
+    "CrossWeave.Security.mass_le_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.mass_complement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.mass_or_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.coupled_mass_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.difference_lemma": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.distance_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.conditional_distance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.distance_le_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.twice_triangular": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.budgeted_coupling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.lr_triangle_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.state_space_positive": [],
+    "CrossWeave.Security.retry_total_weight": [
+      "propext"
+    ],
+    "CrossWeave.Security.retry_output_weight": [
+      "propext"
+    ],
+    "CrossWeave.Security.retry_bad_fraction": [
+      "propext"
+    ],
+    "CrossWeave.Security.retry_total_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.state_rate_capacity": [
+      "propext"
+    ],
+    "CrossWeave.Security.xorVector_involutive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.prefix_suffix_lanes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.actual_shared_permutation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.inverse_suffix_forward": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.suffix_inverse_forward": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.Security.coupled_inverse_order": [
+      "propext"
+    ],
+    "CrossWeave.Security.real_p16_matches": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.walk_length": [
+      "propext"
+    ],
+    "CrossWeave.walk_append": [
+      "propext"
+    ],
+    "CrossWeave.ad_walk_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.advance_position": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.enc_position": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.dec_position": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.ad_position": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.walk_position": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.message_tail_position": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.ad_tail_position": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.fullCount_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.complete_blocks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.padding_position_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.makeTag_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.encrypt_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.encrypt_tag_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.maximum_full_blocks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.maximum_data_permutation_calls": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.valid_ciphertext_lengths": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.vector_get_ofFn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.load_store": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.store_load": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "CrossWeave.rotate_right_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.rotate_left_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.mask63_mod64": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CrossWeave.addition_mod64": [
+      "propext"
+    ],
+    "CrossWeave.c_rotate_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.c_rotate_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.decode_encode": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CrossWeave.encode_decode": [
+      "propext",
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ]
+  },
+  "allowed_trust_set": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+  ],
+  "negative_controls": [
+    "rejected",
+    "rejected",
+    "rejected"
+  ],
+  "model_KAT": {
+    "permutation": 8,
+    "aead": 2
+  },
+  "logs": {
+    "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)\n",
+    "clean_build": "\u2714 [2/18] Built CrossWeave.Spec\n\u2714 [3/18] Built SpecCheck\n\u2714 [4/18] Built CrossWeave.Spec:c.o\n\u2714 [5/18] Built CrossWeave.Words\n\u2714 [6/18] Built SpecCheck:c.o\n\u2714 [7/18] Built CrossWeave.Permutation\n\u2714 [8/18] Built \u00abspec-check\u00bb\n\u2714 [9/18] Built CrossWeave.Refinement\n\u2714 [10/18] Built CrossWeave.Transitions\n\u2714 [11/18] Built CrossWeave.RoundTrip\n\u2714 [12/18] Built CrossWeave.Contracts\n\u2714 [13/18] Built CrossWeave.SecurityModel\n\u2714 [14/18] Built CrossWeave.ParametricAEAD\n\u2714 [15/18] Built CrossWeave.SecurityCounting\n\u2714 [16/18] Built CrossWeave.Authenticity\n\u2714 [17/18] Built CrossWeave\nBuild completed successfully.\n",
+    "model_KAT": "Lean normative model:8 permutation KATs and2 AEAD KATs passed\n",
+    "transitive_axioms": "'CrossWeave.Security.rate_join' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.capacity_join' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.join_parts' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.encoded_tag_matches' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.fiber_capacity_roundtrip' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.fiber_state_roundtrip' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.fiber_injective' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.capacity_space' depends on axioms: [propext]\n'CrossWeave.Security.tag_space' depends on axioms: [propext]\n'CrossWeave.Security.byte_state_space' depends on axioms: [propext]\n'CrossWeave.Security.tag_space_positive' does not depend on any axioms\n'CrossWeave.Security.adaptive_verification_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CrossWeave.Security.remaining_support_positive' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.tag_projection_matches' depends on axioms: [propext, Quot.sound]\n'CrossWeave.length_error_precedes' depends on axioms: [propext]\n'CrossWeave.capacity_error_precedes' depends on axioms: [propext]\n'CrossWeave.pointer_error_precedes' depends on axioms: [propext]\n'CrossWeave.null_output_requires_zero' does not depend on any axioms\n'CrossWeave.range_overflow_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CrossWeave.overlap_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CrossWeave.zero_range_no_overlap' depends on axioms: [propext]\n'CrossWeave.written_prefix' depends on axioms: [propext]\n'CrossWeave.preserved_suffix' depends on axioms: [propext]\n'CrossWeave.preserved_capacity' depends on axioms: [propext, Quot.sound]\n'CrossWeave.decrypt_failure_atomic' depends on axioms: [propext]\n'CrossWeave.encrypt_failure_atomic' depends on axioms: [propext]\n'CrossWeave.decrypt_release_authorized' depends on axioms: [propext]\n'CrossWeave.decrypt_preserves_tag' depends on axioms: [propext]\n'CrossWeave.mismatched_tag_is_rejected' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.AEAD.real_p16_function' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'CrossWeave.Security.AEAD.init_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.advance_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.adStep_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.encStep_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.decStep_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.finish_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.absorb_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.tag_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.encrypt_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Security.AEAD.decrypt_real' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.lanes_ext' depends on axioms: [propext]\n'CrossWeave.get_setLane' depends on axioms: [propext, Quot.sound]\n'CrossWeave.neighbour_one_ne' depends on axioms: [propext, Quot.sound]\n'CrossWeave.neighbour_three_ne' depends on axioms: [propext, Quot.sound]\n'CrossWeave.laneStep_involutive' depends on axioms: [propext, Quot.sound]\n'CrossWeave.reverse_lane_fold' depends on axioms: [propext, Quot.sound]\n'CrossWeave.inverseUpdates_updates' depends on axioms: [propext, Quot.sound]\n'CrossWeave.updates_inverseUpdates' depends on axioms: [propext, Quot.sound]\n'CrossWeave.addConstants_involutive' depends on axioms: [propext, Quot.sound]\n'CrossWeave.perm_inverse_index' depends on axioms: [propext, Quot.sound]\n'CrossWeave.inverse_perm_index' depends on axioms: [propext, Quot.sound]\n'CrossWeave.unshuffle_shuffle' depends on axioms: [propext, Quot.sound]\n'CrossWeave.shuffle_unshuffle' depends on axioms: [propext, Quot.sound]\n'CrossWeave.round_eq_shuffle' depends on axioms: [propext, Quot.sound]\n'CrossWeave.inverse_round_round' depends on axioms: [propext, Quot.sound]\n'CrossWeave.round_inverse_round' depends on axioms: [propext, Quot.sound]\n'CrossWeave.reverse_round_fold' depends on axioms: [propext, Quot.sound]\n'CrossWeave.round_reverse_fold' depends on axioms: [propext, Quot.sound]\n'CrossWeave.inverse_permute_permute' depends on axioms: [propext, Quot.sound]\n'CrossWeave.permute_inverse_permute' depends on axioms: [propext, Quot.sound]\n'CrossWeave.inverse_bytes_permute' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.permute_bytes_inverse' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.p12_left_inverse' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.p12_right_inverse' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.p16_left_inverse' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.p16_right_inverse' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.Refinement.fixed_0_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_0_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_0_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_0_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_0_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_0_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_1_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_1_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_1_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_1_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_1_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_1_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_2_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_2_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_2_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_2_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_2_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_2_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_3_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_3_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_3_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_3_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_3_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_3_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_4_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_4_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_4_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_4_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_4_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_4_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_5_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_5_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_5_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_5_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_5_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_5_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_6_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_6_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_6_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_6_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_6_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_6_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_7_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_7_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_7_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_7_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_7_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_7_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_8_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_8_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_8_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_8_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_8_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_8_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_9_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_9_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_9_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_9_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_9_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_9_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_10_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_10_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_10_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_10_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_10_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_10_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_11_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_11_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_11_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_11_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_11_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_11_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_12_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_12_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_12_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_12_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_12_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_12_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_13_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_13_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_13_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_13_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_13_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_13_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_14_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_14_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_14_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_14_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_14_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_14_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_15_0' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_15_2' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_15_4' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_15_1' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_15_3' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Refinement.fixed_15_5' depends on axioms: [propext, Quot.sound]\n'CrossWeave.byte_xor_twice' depends on axioms: [propext, Quot.sound]\n'CrossWeave.dec_enc_step' depends on axioms: [propext, Quot.sound]\n'CrossWeave.enc_dec_step' depends on axioms: [propext, Quot.sound]\n'CrossWeave.dec_enc_walk' depends on axioms: [propext, Quot.sound]\n'CrossWeave.enc_dec_walk' depends on axioms: [propext, Quot.sound]\n'CrossWeave.decrypt_encrypt_core' depends on axioms: [propext, Quot.sound]\n'CrossWeave.encrypt_checked_success' depends on axioms: [propext, Quot.sound]\n'CrossWeave.decrypt_encrypt_checked' depends on axioms: [propext, Quot.sound]\n'CrossWeave.authenticated_roundtrip' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.mass_nil' does not depend on any axioms\n'CrossWeave.Security.mass_cons' does not depend on any axioms\n'CrossWeave.Security.weight_nil' does not depend on any axioms\n'CrossWeave.Security.weight_cons' does not depend on any axioms\n'CrossWeave.Security.mass_le_total' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.mass_complement' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.mass_or_bound' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.coupled_mass_bounds' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.difference_lemma' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.distance_triangle' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.conditional_distance' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.distance_le_total' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.twice_triangular' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.budgeted_coupling' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.lr_triangle_bound' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.state_space_positive' does not depend on any axioms\n'CrossWeave.Security.retry_total_weight' depends on axioms: [propext]\n'CrossWeave.Security.retry_output_weight' depends on axioms: [propext]\n'CrossWeave.Security.retry_bad_fraction' depends on axioms: [propext]\n'CrossWeave.Security.retry_total_positive' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.state_rate_capacity' depends on axioms: [propext]\n'CrossWeave.Security.xorVector_involutive' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.prefix_suffix_lanes' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.actual_shared_permutation' depends on axioms: [propext, Quot.sound]\n'CrossWeave.Security.inverse_suffix_forward' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'CrossWeave.Security.suffix_inverse_forward' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'CrossWeave.Security.coupled_inverse_order' depends on axioms: [propext]\n'CrossWeave.Security.real_p16_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.walk_length' depends on axioms: [propext]\n'CrossWeave.walk_append' depends on axioms: [propext]\n'CrossWeave.ad_walk_identity' depends on axioms: [propext, Quot.sound]\n'CrossWeave.advance_position' depends on axioms: [propext, Quot.sound]\n'CrossWeave.enc_position' depends on axioms: [propext, Quot.sound]\n'CrossWeave.dec_position' depends on axioms: [propext, Quot.sound]\n'CrossWeave.ad_position' depends on axioms: [propext, Quot.sound]\n'CrossWeave.walk_position' depends on axioms: [propext, Quot.sound]\n'CrossWeave.message_tail_position' depends on axioms: [propext, Quot.sound]\n'CrossWeave.ad_tail_position' depends on axioms: [propext, Quot.sound]\n'CrossWeave.fullCount_eq' depends on axioms: [propext, Quot.sound]\n'CrossWeave.complete_blocks' depends on axioms: [propext, Quot.sound]\n'CrossWeave.padding_position_valid' depends on axioms: [propext, Quot.sound]\n'CrossWeave.makeTag_length' depends on axioms: [propext, Quot.sound]\n'CrossWeave.encrypt_length' depends on axioms: [propext, Quot.sound]\n'CrossWeave.encrypt_tag_length' depends on axioms: [propext, Quot.sound]\n'CrossWeave.maximum_full_blocks' depends on axioms: [propext, Quot.sound]\n'CrossWeave.maximum_data_permutation_calls' depends on axioms: [propext, Quot.sound]\n'CrossWeave.valid_ciphertext_lengths' depends on axioms: [propext, Quot.sound]\n'CrossWeave.vector_get_ofFn' depends on axioms: [propext, Quot.sound]\n'CrossWeave.load_store' depends on axioms: [propext, Quot.sound]\n'CrossWeave.store_load' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'CrossWeave.rotate_right_left' depends on axioms: [propext, Quot.sound]\n'CrossWeave.rotate_left_right' depends on axioms: [propext, Quot.sound]\n'CrossWeave.mask63_mod64' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CrossWeave.addition_mod64' depends on axioms: [propext]\n'CrossWeave.c_rotate_left' depends on axioms: [propext, Quot.sound]\n'CrossWeave.c_rotate_right' depends on axioms: [propext, Quot.sound]\n'CrossWeave.decode_encode' depends on axioms: [propext, Quot.sound]\n'CrossWeave.encode_decode' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+  },
+  "manual_not_machine_checked": [
+    "adaptive privacy/authenticity game coupling",
+    "full probability-game/ghost correspondence",
+    "restricted C source bridge"
+  ],
+  "not_proved": [
+    "small quantitative separation beta",
+    "security of fixedR",
+    "whole C memory/compiler correctness",
+    "physical side channels"
+  ]
+}

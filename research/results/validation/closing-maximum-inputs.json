@@ -1,0 +1,98 @@
+{
+  "status": "passed",
+  "fixture_domain": "CrossWeave/assurance/interop/v1/",
+  "permutation_states": 0,
+  "permutation_outputs_per_implementation": 0,
+  "ad_and_message_boundary_lengths": [
+    0,
+    1,
+    7,
+    8,
+    15,
+    16,
+    17,
+    31,
+    32,
+    33,
+    63,
+    64,
+    65,
+    127,
+    128,
+    129,
+    255,
+    256,
+    257,
+    1023,
+    1024,
+    1025
+  ],
+  "aead_three_way_cases": 0,
+  "cross_implementation_decryptions": 0,
+  "origin_destination_pairs": 9,
+  "modified_tag_rejections": 0,
+  "excessive_length_cases_per_implementation": 2,
+  "malformed_adapter_cases_per_binary": 5,
+  "maximum_cases": [
+    {
+      "ad_bytes": 16777215,
+      "message_bytes": 0,
+      "C": "encrypt/decrypt passed",
+      "Rust": "encrypt/decrypt passed",
+      "Python": "not run for this maximum pair",
+      "sha256": "cb85571cdfa8389d7519389596af76d16bbb5b772388f712010f97d491360e5e",
+      "seconds": 2.935
+    },
+    {
+      "ad_bytes": 16777216,
+      "message_bytes": 0,
+      "C": "encrypt/decrypt passed",
+      "Rust": "encrypt/decrypt passed",
+      "Python": "not run for this maximum pair",
+      "sha256": "d3bdffa5f3e8091c37d3092380abc0452199b53e0d67457b73c7dbf3839d17b2",
+      "seconds": 2.282
+    },
+    {
+      "ad_bytes": 0,
+      "message_bytes": 16777215,
+      "C": "encrypt/decrypt passed",
+      "Rust": "encrypt/decrypt passed",
+      "Python": "not run for this maximum pair",
+      "sha256": "f689b8f2aca75ee55ac500fb988f161d5ff7a7df23c4bf5271d20fe38d37c3da",
+      "seconds": 3.69
+    },
+    {
+      "ad_bytes": 0,
+      "message_bytes": 16777216,
+      "C": "encrypt/decrypt passed",
+      "Rust": "encrypt/decrypt passed",
+      "Python": "not run for this maximum pair",
+      "sha256": "17bbb552a87d6f6bd93341a5cc63a7e6a97cae6824589493cdfed2eaaae3554c",
+      "seconds": 2.934
+    },
+    {
+      "ad_bytes": 16777215,
+      "message_bytes": 16777215,
+      "C": "encrypt/decrypt passed",
+      "Rust": "encrypt/decrypt passed",
+      "Python": "not run for this maximum pair",
+      "sha256": "9c67bec33f4f9e44f41e0dcbd6416e6ba9aeae44c6daaca9dc41d5bf064b9d33",
+      "seconds": 5.929
+    },
+    {
+      "ad_bytes": 16777216,
+      "message_bytes": 16777216,
+      "C": "encrypt/decrypt passed",
+      "Rust": "encrypt/decrypt passed",
+      "Python": "not run for this maximum pair",
+      "sha256": "d518433c4adb6ec5a65888de0c6eec5572fabcf9ac5e18e1904eb88af66b1b88",
+      "seconds": 5.864
+    }
+  ],
+  "maximum_python_requested": false,
+  "maximum_only": true,
+  "output_digest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "seconds": 23.698,
+  "Python_optimization": "immutable rc memoization only",
+  "scope": "functional equality and rejection; no security-strength or leakage inference"
+}

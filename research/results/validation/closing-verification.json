@@ -1,0 +1,513 @@
+{
+  "clean_verification_status": "passed",
+  "research_conclusion": "COMPLETED_WITH_LIMITATIONS",
+  "closing_delivery_gate": "must verify all seven jobs for the actual closing commit after push; pending/skipped/cancelled do not pass",
+  "source_verified_sha": "7a657efb6f81f6df266299d65e8fcd0c3a6ee521",
+  "baseline_sha": "fe56c880a16901ec0fed3b31a1cfe7fe0ffc0278",
+  "historical_catalog_source_sha": "717abbd51ea366f1ab729b5e1395286a8947699e",
+  "original_commit_count": 112,
+  "commits_before_closing": 141,
+  "commits_including_this_single_closing_commit": 142,
+  "planned_steps": 28,
+  "additional_fix_commits": 2,
+  "new_commits_including_closing": 30,
+  "one_commit_one_push": "each of28 logical steps and2 fixes separately committed and pushed; no reset/rebase/squash/force push",
+  "native": {
+    "status": "passed",
+    "os": "Linux",
+    "architecture": "x86_64",
+    "CMake": "cmake version 4.5.1",
+    "Python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "C_profiles": {
+      "Release": {
+        "tests": 30,
+        "failures": 0,
+        "compiler": {
+          "CMAKE_C_COMPILER_ID": "GNU",
+          "CMAKE_C_COMPILER_VERSION": "14.2.0"
+        },
+        "linked_OpenSSL": "OpenSSL 3.5.10 1 Dec 2026"
+      },
+      "Debug": {
+        "tests": 30,
+        "failures": 0,
+        "compiler": {
+          "CMAKE_C_COMPILER_ID": "GNU",
+          "CMAKE_C_COMPILER_VERSION": "14.2.0"
+        },
+        "linked_OpenSSL": "OpenSSL 3.5.10 1 Dec 2026"
+      }
+    },
+    "Rust_KAT": "passed",
+    "three_language_interoperability": "passed"
+  },
+  "memory": {
+    "status": "passed",
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "leak_runtime": "UNAVAILABLE_PTRACE",
+    "suites": {
+      "release": {
+        "tests": 30,
+        "failures": 0,
+        "ASan_UBSan": false,
+        "leak_detection": false
+      },
+      "sanitize": {
+        "tests": 30,
+        "failures": 0,
+        "ASan_UBSan": true,
+        "leak_detection": false
+      }
+    },
+    "new_packed_layout_cases": 704,
+    "existing_contracts": [
+      "argument_contracts",
+      "allocation_failures",
+      "tampering",
+      "boundaries",
+      "permutation_api"
+    ],
+    "production_sources_changed": false,
+    "scope": "finite live-object tests and sanitizers; no proof of all C behavior"
+  },
+  "proofs": {
+    "public_theorems": 229,
+    "private_helpers_transitively_checked": 8,
+    "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+    "allowed_trust_set": [
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Quot.sound",
+      "propext"
+    ],
+    "negative_controls": [
+      "rejected",
+      "rejected",
+      "rejected"
+    ]
+  },
+  "interop": {
+    "aead_three_way_cases": 484,
+    "cross_implementation_decryptions": 4356,
+    "modified_tag_rejections": 1452,
+    "permutation_outputs_per_implementation": 520
+  },
+  "C_Rust_maximum_pairs": 6,
+  "Python_full_maximum": "NOT_COMPLETED; resource limitation documented in original interoperability record",
+  "ci_before_closing": {
+    "completed_reference_run": {
+      "id": 52667760572,
+      "sha": "0a9e908f2d3ed2997b8543f702b4cb37bcd34de8",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572",
+      "jobs": [
+        {
+          "id": 162991477413,
+          "name": "ubuntu-24.04 / clang / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572/job/162991477413"
+        },
+        {
+          "id": 162991477763,
+          "name": "ubuntu-24.04-arm / gcc / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572/job/162991477763"
+        },
+        {
+          "id": 162991477814,
+          "name": "ubuntu-24.04 / gcc / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572/job/162991477814"
+        },
+        {
+          "id": 162991477826,
+          "name": "Lean4.19.0 clean proofs and axiom audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572/job/162991477826"
+        },
+        {
+          "id": 162991477831,
+          "name": "ASan UBSan and leak detection",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572/job/162991477831"
+        },
+        {
+          "id": 162991477915,
+          "name": "macos-15 / clang / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572/job/162991477915"
+        },
+        {
+          "id": 162991477922,
+          "name": "windows-2025 / MSVC / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52667760572/job/162991477922"
+        }
+      ]
+    },
+    "verified_source_run": {
+      "id": 52669644357,
+      "sha": "7a657efb6f81f6df266299d65e8fcd0c3a6ee521",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357",
+      "jobs": [
+        {
+          "id": 162997521562,
+          "name": "windows-2025 / MSVC / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357/job/162997521562"
+        },
+        {
+          "id": 162997521823,
+          "name": "ubuntu-24.04 / clang / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357/job/162997521823"
+        },
+        {
+          "id": 162997521845,
+          "name": "ASan UBSan and leak detection",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357/job/162997521845"
+        },
+        {
+          "id": 162997521895,
+          "name": "Lean4.19.0 clean proofs and axiom audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357/job/162997521895"
+        },
+        {
+          "id": 162997521974,
+          "name": "macos-15 / clang / public API",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357/job/162997521974"
+        },
+        {
+          "id": 162997521982,
+          "name": "ubuntu-24.04 / gcc / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357/job/162997521982"
+        },
+        {
+          "id": 162997522038,
+          "name": "ubuntu-24.04-arm / gcc / public API",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/52669644357/job/162997522038"
+        }
+      ]
+    },
+    "closing_CI_gate": "must verify all seven jobs for the actual closing commit after push; pending/skipped/cancelled do not pass"
+  },
+  "external_expert_review": "not performed",
+  "unresolved": [
+    "small quantitative beta bounds",
+    "fixedR security transfer",
+    "entire adaptive-game mechanization",
+    "whole C/compiler proof",
+    "physical leakage",
+    "external expert review",
+    "complete maximum Python run"
+  ],
+  "evidence_files": [
+    "closing-native.json",
+    "closing-memory.json",
+    "closing-proofs.json",
+    "closing-interoperability.json",
+    "closing-maximum-inputs.json",
+    "closing-cleanup.json",
+    "closing-dataflow.json",
+    "closing-source-evidence.json"
+  ],
+  "command_exit_codes": {
+    "proofs": 0,
+    "memory": 0,
+    "native": 0,
+    "maximum": 0,
+    "cleanup": 0,
+    "dataflow": 0,
+    "evidence": 0,
+    "review": 0
+  },
+  "commit_map": [
+    {
+      "step": 101,
+      "task": "기준선 동결",
+      "result": "시작 SHA·이력·원본 연결 기록",
+      "validation": "source·기준선 대조",
+      "sha": "676a3d7f4bc875573971769cc00edcb1ab7a0b4f",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/676a3d7f4bc875573971769cc00edcb1ab7a0b4f",
+      "self_reference": null
+    },
+    {
+      "step": 102,
+      "task": "기존 검증 재현",
+      "result": "공개 Release/Debug 각각28/28",
+      "validation": "KAT·API·설치 재현",
+      "sha": "fae08c0022baf4a0ec2bc6f072a371cbfb1b46de",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/fae08c0022baf4a0ec2bc6f072a371cbfb1b46de",
+      "self_reference": null
+    },
+    {
+      "step": 103,
+      "task": "주장·증명 의무",
+      "result": "주장20개와 분류·의존성 등록",
+      "validation": "근거·분류 검사",
+      "sha": "a764d1f213c9c6bdb1a5d548e202b4f7e6c6a061",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/a764d1f213c9c6bdb1a5d548e202b4f7e6c6a061",
+      "self_reference": null
+    },
+    {
+      "step": 104,
+      "task": "규범 형식 모델",
+      "result": "typed Word/Vector·AEAD 모델",
+      "validation": "Lean 빌드·모델 KAT",
+      "sha": "5334992bea2ed74bf3bd931822c2300c909afe56",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/5334992bea2ed74bf3bd931822c2300c909afe56",
+      "self_reference": null
+    },
+    {
+      "step": 105,
+      "task": "직렬화·word 정확성",
+      "result": "공개11·private8 보조정리",
+      "validation": "모든 입력 Lean 검증",
+      "sha": "e2458cf523ba8c4ea42ee7fa334b80d6c6a9233a",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/e2458cf523ba8c4ea42ee7fa334b80d6c6a9233a",
+      "self_reference": null
+    },
+    {
+      "step": 106,
+      "task": "순열 역관계",
+      "result": "공개26개 양방향 정리",
+      "validation": "P12/P16 전단사 검증",
+      "sha": "bf7c83aba047c0631472ef10ba845068136d286c",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/bf7c83aba047c0631472ef10ba845068136d286c",
+      "self_reference": null
+    },
+    {
+      "step": 107,
+      "task": "고정 round 대응",
+      "result": "산술 등식96개·제한 C bridge",
+      "validation": "Lean·상수272byte·음성 대조",
+      "sha": "644c8100c1e4cd0c9d6be69494b279d42d20f311",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/644c8100c1e4cd0c9d6be69494b279d42d20f311",
+      "self_reference": null
+    },
+    {
+      "step": 108,
+      "task": "입력 전이",
+      "result": "길이·위치·tail 정리19개",
+      "validation": "유한 리스트 전체 검증",
+      "sha": "f0bb6c10f994bc7e15dee03ddd4249eb63785140",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/f0bb6c10f994bc7e15dee03ddd4249eb63785140",
+      "self_reference": null
+    },
+    {
+      "step": 109,
+      "task": "정상 암복호화",
+      "result": "feedback·round-trip 정리9개",
+      "validation": "정상 입력 Lean 검증",
+      "sha": "8181cc816e977f35c2c326594549d44c13406fb2",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/8181cc816e977f35c2c326594549d44c13406fb2",
+      "self_reference": null
+    },
+    {
+      "step": 110,
+      "task": "오류·출력 계약",
+      "result": "추상 계약 정리15개",
+      "validation": "실제 C 계약 별도 통과",
+      "sha": "12c0e7e655611cd822e72bce194ffdf18a888d03",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/12c0e7e655611cd822e72bce194ffdf18a888d03",
+      "self_reference": null
+    },
+    {
+      "step": 111,
+      "task": "보안 게임 모델",
+      "result": "공유 P16=Q∘P12·정리6개",
+      "validation": "모델·예산·replay 정의",
+      "sha": "0c403bfe5063455c3e068ac536caf846b7776eec",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/0c403bfe5063455c3e068ac536caf846b7776eec",
+      "self_reference": null
+    },
+    {
+      "step": 112,
+      "task": "문헌·가정 검토",
+      "result": "원문5종·적용 범위 구분",
+      "validation": "원문 해당 절 대조",
+      "sha": "fc4764b9db210fb01508a7d7dfd422469b866b74",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/fc4764b9db210fb01508a7d7dfd422469b866b74",
+      "self_reference": null
+    },
+    {
+      "step": 113,
+      "task": "조건부 기밀성",
+      "result": "수기 정리·counting/refinement",
+      "validation": "beta·실제R 연결 미해결",
+      "sha": "c61f11081aea7a08dfae5121fc342ddf6997d703",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/c61f11081aea7a08dfae5121fc342ddf6997d703",
+      "self_reference": null
+    },
+    {
+      "step": 114,
+      "task": "조건부 인증",
+      "result": "tag fiber 등14정리·수기 보안",
+      "validation": "반복 검증·CCA 연결 범위 명시",
+      "sha": "f28e6ee2cc364ca5a543a0a10713837401de47c1",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/f28e6ee2cc364ca5a543a0a10713837401de47c1",
+      "self_reference": null
+    },
+    {
+      "step": 115,
+      "task": "형식 감사",
+      "result": "공개229·private8·허용 공리",
+      "validation": "새 캐시·KAT10·음성 대조3",
+      "sha": "ad57f9d26a4d61d01ca1f1fd9cdc20445023f757",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/ad57f9d26a4d61d01ca1f1fd9cdc20445023f757",
+      "self_reference": null
+    },
+    {
+      "step": 116,
+      "task": "보장 범위 확정",
+      "result": "증명·조건·미완료 의무 구분",
+      "validation": "가정 의존·주장 대조",
+      "sha": "d8a8953211a51a87aaf05503108eb1a72cfc0daa",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/d8a8953211a51a87aaf05503108eb1a72cfc0daa",
+      "self_reference": null
+    },
+    {
+      "step": 117,
+      "task": "독립 Rust 참조",
+      "result": "safe Rust·외부 crate/FFI 없음",
+      "validation": "Debug/Release·P8·AEAD146",
+      "sha": "c3ab896fe783fdb7ba8640a92aa53c88521ac395",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/c3ab896fe783fdb7ba8640a92aa53c88521ac395",
+      "self_reference": null
+    },
+    {
+      "step": 118,
+      "task": "3언어 상호운용",
+      "result": "484사례·교차4356·거부1452",
+      "validation": "C/Rust 실제 상한6조합",
+      "sha": "ca36ca170f17161c94cf04716474045da7020fd9",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/ca36ca170f17161c94cf04716474045da7020fd9",
+      "self_reference": null
+    },
+    {
+      "step": 119,
+      "task": "API·메모리",
+      "result": "packed704사례·보존9024건",
+      "validation": "Release29/29·ASan/UBSan29/29",
+      "sha": "2a7461b4fe2273bfdc943d72c1b80592d042afa7",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/2a7461b4fe2273bfdc943d72c1b80592d042afa7",
+      "self_reference": null
+    },
+    {
+      "step": 120,
+      "task": "비밀 생명주기",
+      "result": "실제 wrapper·소거132경로",
+      "validation": "Release·sanitizer·object 확인",
+      "sha": "244f81db81608c5c388528b3ea0c614b3f3fa096",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/244f81db81608c5c388528b3ea0c614b3f3fa096",
+      "self_reference": null
+    },
+    {
+      "step": 121,
+      "task": "상수 시간 계약",
+      "result": "source7개·공개 제어 검토",
+      "validation": "음성 대조3·선택 object 확인",
+      "sha": "e2c445c95cea6f91d7dcb199f5a3280141a7908a",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/e2c445c95cea6f91d7dcb199f5a3280141a7908a",
+      "self_reference": null
+    },
+    {
+      "step": 122,
+      "task": "이식성·설치",
+      "result": "GCC/Clang Debug/Release",
+      "validation": "각30/30·재배치·도구 차단",
+      "sha": "8dddb77ad66d3ee68cbe1cdac4bef04feb4505ee",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/8dddb77ad66d3ee68cbe1cdac4bef04feb4505ee",
+      "self_reference": null
+    },
+    {
+      "step": 123,
+      "task": "CI 통합",
+      "result": "방어 검증7개 job 성공",
+      "validation": "Linux/ARM64/macOS/Windows",
+      "sha": "2cff003d0ed0edb898881e2bf80b5cc4f9b06972",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/2cff003d0ed0edb898881e2bf80b5cc4f9b06972",
+      "self_reference": null
+    },
+    {
+      "step": 124,
+      "task": "근거 정합성",
+      "result": "원본201·불변117·live141 보존",
+      "validation": "hash·주장·문서·이력 검사",
+      "sha": "d1d4367f92b6dcb5b1e86a90e3fcf1cee8e6460f",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/d1d4367f92b6dcb5b1e86a90e3fcf1cee8e6460f",
+      "self_reference": null
+    },
+    {
+      "step": 125,
+      "task": "최종 내부 검토",
+      "result": "별도 process·수기 범위 재검토",
+      "validation": "외부 전문가 검토 없음 명시",
+      "sha": "0a9e908f2d3ed2997b8543f702b4cb37bcd34de8",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/0a9e908f2d3ed2997b8543f702b4cb37bcd34de8",
+      "self_reference": null
+    },
+    {
+      "step": 126,
+      "task": "양언어 보고서",
+      "result": "각17절의 독립 기술 보고서",
+      "validation": "수치·링크·가정 대조",
+      "sha": "aa5978eca3e19f401730c45bf775e40053931c88",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/aa5978eca3e19f401730c45bf775e40053931c88",
+      "self_reference": null
+    },
+    {
+      "step": 127,
+      "task": "README·탐색",
+      "result": "한영 안내·현재 재현 절차",
+      "validation": "API·링크·license 사실 확인",
+      "sha": "7a657efb6f81f6df266299d65e8fcd0c3a6ee521",
+      "url": "https://github.com/Koreapanda4444/CrossWeave-P384/commit/7a657efb6f81f6df266299d65e8fcd0c3a6ee521",
+      "self_reference": null
+    },
+    {
+      "step": 128,
+      "task": "마감 검증",
+      "result": "새 checkout 전체 검증 완료",
+      "validation": "push 뒤 실제 마감CI 확인이 인수 조건",
+      "sha": null,
+      "url": null,
+      "self_reference": "commit introducing this file; resolve after push with git log"
+    }
+  ],
+  "extra_fixes": [
+    {
+      "step": 101,
+      "sha": "7b154ae10ae6f4dcd59a7461211aed3490f43909",
+      "message": "fix: preserve the historical baseline when recording new validation",
+      "validation": "새기준선 파일명 충돌을 원본바이트 복원+고유명으로 수정; 초기Release/Debug27/28 실패 보존,117개 원본증거 재검증",
+      "self_sha": "commit introducing this row; resolved in next commit or git log"
+    },
+    {
+      "step": 107,
+      "sha": "61d0fa78eda2f16ca7d3a9c3112dacd054b6aa4e",
+      "message": "fix: record the actual refinement proof assumptions",
+      "validation": "96개 수식의 실제 의존성을 표준 논리 공리로 정정; 보고서·주장 목록·7/7 결과 보완",
+      "self_sha": "commit introducing this row; resolved in next commit or git log"
+    }
+  ],
+  "self_SHA": "resolve introducing commit after push; no self-hash embedded"
+}

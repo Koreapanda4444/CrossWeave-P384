@@ -1,0 +1,235 @@
+{
+  "status": "passed",
+  "classification": "REVIEWED",
+  "source_sha256": {
+    "src/crossweave_aead.c": "9b5de6fdecd1a69c382091aa6c000f73f70490e4014adb18bbe95680ea603e0e",
+    "src/crossweave_constants.c": "8040daa8a67567dd9262c28fedb7cd27737451ef41f2ca485f79df026209fff6",
+    "src/crossweave_memory.c": "ea194728ab101f260a876f4405a28c0379a009b8e16770c717f2f5438b30be72",
+    "src/crossweave_p384.c": "f03d22e70d67acda106046485cdd0768ff91f6031daa799c06fdc195365feb8d",
+    "src/crossweave_util.c": "b834b9efd3a49edf109ebb2baefd7a02667fbfd589ba97471c5f8703dec7b399",
+    "src/crossweave_validate.c": "cdb98cec65648661f531ea6e3929a023a50a79e63152073b36b64cf2b43d12b7",
+    "src/crossweave_internal.h": "9c59a1f2e753a0d46424ade79703ad1fd4f11f63fe30fd4605172976da9a802e"
+  },
+  "control_inventory": {
+    "src/crossweave_aead.c": [
+      {
+        "control": "for",
+        "expression": "size_tj=0;j<16;++j"
+      },
+      {
+        "control": "for",
+        "expression": "size_tj=0;j<16;++j"
+      },
+      {
+        "control": "for",
+        "expression": "size_tj=0;j<n;++j"
+      },
+      {
+        "control": "while",
+        "expression": "n>=16u"
+      },
+      {
+        "control": "for",
+        "expression": "size_tj=0;j<n;++j"
+      },
+      {
+        "control": "if",
+        "expression": "!full"
+      },
+      {
+        "control": "while",
+        "expression": "n>=16u"
+      },
+      {
+        "control": "for",
+        "expression": "size_tj=0;j<16;++j"
+      },
+      {
+        "control": "for",
+        "expression": "size_tj=0;j<16;++j"
+      },
+      {
+        "control": "if",
+        "expression": "status!=CROSSWEAVE_OK"
+      },
+      {
+        "control": "if",
+        "expression": "plaintext_len!=0"
+      },
+      {
+        "control": "if",
+        "expression": "tmp==NULL"
+      },
+      {
+        "control": "if",
+        "expression": "plaintext_len!=0"
+      },
+      {
+        "control": "if",
+        "expression": "status!=CROSSWEAVE_OK"
+      },
+      {
+        "control": "if",
+        "expression": "ciphertext_len!=0"
+      },
+      {
+        "control": "if",
+        "expression": "tmp==NULL"
+      },
+      {
+        "control": "if",
+        "expression": "status==CROSSWEAVE_OK&&ciphertext_len!=0"
+      }
+    ],
+    "src/crossweave_constants.c": [],
+    "src/crossweave_memory.c": [],
+    "src/crossweave_p384.c": [
+      {
+        "control": "for",
+        "expression": "unsignedk=0;k<6;++k"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<6;++i"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<6;++i"
+      },
+      {
+        "control": "switch",
+        "expression": "r"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<6;++i"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedr=0;r<rounds;++r"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<6;++i"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<6;++i"
+      },
+      {
+        "control": "if",
+        "expression": "len!=48u"
+      },
+      {
+        "control": "if",
+        "expression": "cap<48u"
+      },
+      {
+        "control": "if",
+        "expression": "out==NULL||in==NULL"
+      },
+      {
+        "control": "if",
+        "expression": "!cw_make_range(out,48,&output)||!cw_make_range(in,48,&input)"
+      },
+      {
+        "control": "if",
+        "expression": "out!=in&&cw_overlap(output,input)"
+      },
+      {
+        "control": "for",
+        "expression": "size_ti=0;i<48;++i"
+      },
+      {
+        "control": "for",
+        "expression": "size_ti=0;i<48;++i"
+      }
+    ],
+    "src/crossweave_util.c": [
+      {
+        "control": "if",
+        "expression": "n!=0"
+      }
+    ],
+    "src/crossweave_validate.c": [
+      {
+        "control": "if",
+        "expression": "key_n!=16u||nonce_n!=16u||(decrypt&&tag_extent!=16u)||n>CROSSWEAVE_MAX_INPUT_BYTES||a>CROSSWEAVE_MAX_INPUT_BYTES"
+      },
+      {
+        "control": "if",
+        "expression": "cap<n||(!decrypt&&tag_extent<16u)"
+      },
+      {
+        "control": "if",
+        "expression": "key==NULL||nonce==NULL||tag==NULL||(ad==NULL&&a!=0)||(in==NULL&&n!=0)||(out==NULL&&(n!=0||cap!=0))"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<6;++i"
+      },
+      {
+        "control": "if",
+        "expression": "!cw_make_range(p[i],sizes[i],&ranges[i])"
+      },
+      {
+        "control": "if",
+        "expression": "out!=in&&cw_overlap(ranges[0],ranges[1])"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=2;i<6;++i"
+      },
+      {
+        "control": "if",
+        "expression": "cw_overlap(ranges[0],ranges[i])"
+      },
+      {
+        "control": "if",
+        "expression": "!decrypt"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=1;i<6;++i"
+      },
+      {
+        "control": "if",
+        "expression": "i!=2u&&cw_overlap(ranges[2],ranges[i])"
+      }
+    ],
+    "src/crossweave_internal.h": [
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<8;++i"
+      },
+      {
+        "control": "for",
+        "expression": "unsignedi=0;i<8;++i"
+      },
+      {
+        "control": "if",
+        "expression": "n>UINTPTR_MAX-a"
+      }
+    ]
+  },
+  "negative_controls": [
+    "rejected",
+    "rejected",
+    "rejected"
+  ],
+  "compiled": {
+    "flags": "# CMAKE generated file: DO NOT EDIT!\n# Generated by \"Unix Makefiles\" Generator, CMake Version 4.5\n\n# compile C with /usr/bin/cc\nC_DEFINES = \n\nC_INCLUDES = -I/workspace/scratch/adcc48dc4c60/p4-final-clean/include -I/workspace/scratch/adcc48dc4c60/p4-final-clean/src\n\nC_FLAGS = -O3 -DNDEBUG -std=c11 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -Werror\n\n",
+    "cw_local": "\n/workspace/scratch/adcc48dc4c60/p4-final-clean/build-final-native/Release/CMakeFiles/crossweave.dir/src/crossweave_p384.c.o:     file format elf64-x86-64\n\n\nDisassembly of section .text:\n\n0000000000001060 <cw_local>:\n    1060:\t49 89 f8             \tmov    %rdi,%r8\n    1063:\t89 cf                \tmov    %ecx,%edi\n    1065:\t8d 0c cd 00 00 00 00 \tlea    0x0(,%rcx,8),%ecx\n    106c:\t41 89 d1             \tmov    %edx,%r9d\n    106f:\t29 f9                \tsub    %edi,%ecx\n    1071:\t8d 04 52             \tlea    (%rdx,%rdx,2),%eax\n    1074:\t01 c8                \tadd    %ecx,%eax\n    1076:\t48 89 c1             \tmov    %rax,%rcx\n    1079:\t48 69 c0 05 41 10 04 \timul   $0x4104105,%rax,%rax\n    1080:\t89 ca                \tmov    %ecx,%edx\n    1082:\t48 c1 e8 20          \tshr    $0x20,%rax\n    1086:\t29 c2                \tsub    %eax,%edx\n    1088:\td1 ea                \tshr    $1,%edx\n    108a:\t01 c2                \tadd    %eax,%edx\n    108c:\tc1 ea 05             \tshr    $0x5,%edx\n    108f:\t89 d0                \tmov    %edx,%eax\n    1091:\tc1 e0 06             \tshl    $0x6,%eax\n    1094:\t29 d0                \tsub    %edx,%eax\n    1096:\t48 89 f2             \tmov    %rsi,%rdx\n    1099:\t48 c1 c2 0b          \trol    $0xb,%rdx\n    109d:\t29 c1                \tsub    %eax,%ecx\n    109f:\t4c 89 c0             \tmov    %r8,%rax\n    10a2:\t4c 21 c2             \tand    %r8,%rdx\n    10a5:\t49 01 f0             \tadd    %rsi,%r8\n    10a8:\t83 c1 01             \tadd    $0x1,%ecx\n    10ab:\t49 31 d0             \txor    %rdx,%r8\n    10ae:\t8d 14 7f             \tlea    (%rdi,%rdi,2),%edx\n    10b1:\t48 d3 c0             \trol    %cl,%rax\n    10b4:\t8d 0c 97             \tlea    (%rdi,%rdx,4),%ecx\n    10b7:\t43 8d 14 89          \tlea    (%r9,%r9,4),%edx\n    10bb:\t4c 31 c0             \txor    %r8,%rax\n    10be:\t8d 3c 11             \tlea    (%rcx,%rdx,1),%edi\n    10c1:\t48 89 f9             \tmov    %rdi,%rcx\n    10c4:\t48 69 ff 05 41 10 04 \timul   $0x4104105,%rdi,%rdi\n    10cb:\t89 ca                \tmov    %ecx,%edx\n    10cd:\t48 c1 ef 20          \tshr    $0x20,%rdi\n    10d1:\t29 fa                \tsub    %edi,%edx\n    10d3:\td1 ea                \tshr    $1,%edx\n    10d5:\t01 fa                \tadd    %edi,%edx\n    10d7:\tc1 ea 05             \tshr    $0x5,%edx\n    10da:\t89 d7                \tmov    %edx,%edi\n    10dc:\tc1 e7 06             \tshl    $0x6,%edi\n    10df:\t29 d7                \tsub    %edx,%edi\n    10e1:\t29 f9                \tsub    %edi,%ecx\n    10e3:\t83 c1 01             \tadd    $0x1,%ecx\n    10e6:\t48 d3 c6             \trol    %cl,%rsi\n    10e9:\t48 31 f0             \txor    %rsi,%rax\n    10ec:\tc3                   \tret\n",
+    "instruction_count": 48,
+    "cw_local_conditional_jumps": 0,
+    "aead_disassembly_sha256": "a5ba868310eb50a68cf09e9a10b230c49831b069f0afcfd46d663266b3ce0e0b",
+    "full_tag_compare_external_call": true,
+    "scope": "selected Linux x86-64 ELF functions; manual public-control review"
+  },
+  "not_proved": [
+    "whole-program noninterference",
+    "OpenSSL internal timing",
+    "all CPUs/compilers",
+    "cache/power/fault/speculative-execution resistance"
+  ]
+}

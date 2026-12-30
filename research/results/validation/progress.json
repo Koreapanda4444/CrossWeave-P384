@@ -197,9 +197,16 @@
   },
   {
     "step": 127,
-    "sha": null,
+    "sha": "7a657efb6f81f6df266299d65e8fcd0c3a6ee521",
     "message": "docs: finalize bilingual documentation and repository navigation",
     "validation": "Bilingual README and current security/reproduction navigation finalized; all4 public API names and scope checked;80 assurance fingerprints and224 local Markdown links pass; no license invented",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 128,
+    "sha": null,
+    "message": "docs: finalize reproducible CrossWeave-P384 research",
+    "validation": "Clean detached source7a657ef: Release/Debug30 each, Release+ASan/UBSan30 each,229 public proofs+8 helpers,146 KATs,484 interoperability cases/4356 decryptions,6 actual maximum pairs and evidence audit pass; closing CI gate pending after push",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

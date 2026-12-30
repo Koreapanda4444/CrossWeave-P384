@@ -170,3 +170,5 @@ The work supplies a reproducible functional proof base, an independent safe-Rust
 [Claim registry](../formal/claims.json) · [Assumption audit](../formal/assumptions_ko.md) · [Guarantee inventory](../formal/guarantees_ko.md) · [Lean sources](../../proofs/CrossWeave.lean) · [Rust sources](../../reference/rust/src/lib.rs) · [Memory contracts](../formal/memory_ko.md) · [Cleanup](../formal/cleanup_ko.md) · [Dataflow](../formal/constant-time_ko.md) · [Portability](../formal/portability_ko.md) · [Internal review](../formal/review_ko.md) · [Historical/current evidence mapping](../formal/evidence_ko.md).
 
 MACHINE_CHECKED applies to the specified model statements, CONDITIONAL to the ideal-model decompositions, TESTED to actual finite executions and REVIEWED to scoped source/object and document inspection. OPEN/NOT_EVALUATED obligations remain named. This vocabulary is not an external certification system. Markdown is the authoritative report source; no reading PDF is claimed.
+
+[Closing verification and research handoff](../formal/handoff_ko.md).
