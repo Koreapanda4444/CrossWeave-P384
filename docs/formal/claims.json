@@ -17,14 +17,19 @@
       "target_step": 105,
       "scope": "all words and all8-byte inputs",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "Lean kernel and Std; native checker evaluation via Lean.ofReduceBool for byte-extraction certificates"
+      ],
+      "method": "Lean4.19.0 universal functional theorems with explicit assumption audit",
+      "evidence": [
+        "proofs/CrossWeave/Words.lean",
+        "research/results/validation/word-correctness.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "normative functional representation, not a complete C memory or binary proof"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
@@ -35,14 +40,19 @@
       "target_step": 105,
       "scope": "all64-bit words; rotation reduced modulo64",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "Lean kernel and Std; native checker evaluation via Lean.ofReduceBool for byte-extraction certificates"
+      ],
+      "method": "Lean4.19.0 universal functional theorems with explicit assumption audit",
+      "evidence": [
+        "proofs/CrossWeave/Words.lean",
+        "research/results/validation/word-correctness.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "normative functional representation, not a complete C memory or binary proof"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
@@ -55,14 +65,19 @@
       "dependencies": [
         "SER-01"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "Lean kernel and Std; native checker evaluation via Lean.ofReduceBool for byte-extraction certificates"
+      ],
+      "method": "Lean4.19.0 universal functional theorems with explicit assumption audit",
+      "evidence": [
+        "proofs/CrossWeave/Words.lean",
+        "research/results/validation/word-correctness.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "normative functional representation, not a complete C memory or binary proof"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

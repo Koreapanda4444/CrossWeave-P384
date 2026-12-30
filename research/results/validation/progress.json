@@ -29,9 +29,16 @@
   },
   {
     "step": 104,
-    "sha": null,
+    "sha": "5334992bea2ed74bf3bd931822c2300c909afe56",
     "message": "feat: formalize the normative CrossWeave specification",
     "validation": "Lean4.19.0/Std의 실제64bit·384bit 순열/AEAD 함수명세 빌드; 기존순열KAT8·AEAD2 일치; 포인터/할당/소거의 모델외부경계 명시",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 105,
+    "sha": null,
+    "message": "test: verify serialization and word operation correctness",
+    "validation": "Lean전칭정리11+바이트보조8: LE64/48byte양방향·회전/역회전·mask/mod64·정규화Cshift 일치; 실제공리와native검사 신뢰범위 기록",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

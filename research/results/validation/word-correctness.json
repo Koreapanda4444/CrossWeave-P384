@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "classification": "MACHINE_CHECKED",
+  "toolchain": "Lean4.19.0",
+  "scope": "all64bit words,8byte strings,48byte states and natural rotation amounts; C-shaped shifts after normalization",
+  "public_theorems": [
+    "vector_get_ofFn",
+    "load_store",
+    "store_load",
+    "rotate_right_left",
+    "rotate_left_right",
+    "mask63_mod64",
+    "addition_mod64",
+    "c_rotate_left",
+    "c_rotate_right",
+    "decode_encode",
+    "encode_decode"
+  ],
+  "private_packed_byte_lemmas": 8,
+  "source_sha256": "dc05bc965842a2d5fc02c05a88d8203231e4e41d69d8ec4dec4963407e35fc79",
+  "assumption_audit": [
+    "'CrossWeave.vector_get_ofFn' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.load_store' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.store_load' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'CrossWeave.rotate_right_left' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.rotate_left_right' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.mask63_mod64' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CrossWeave.addition_mod64' depends on axioms: [propext]",
+    "'CrossWeave.c_rotate_left' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.c_rotate_right' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.decode_encode' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.encode_decode' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  ],
+  "trusted_computation": "eight explicit scalar-byte extraction lemmas use Std bv_decide LRAT reflection; Lean.ofReduceBool trusts compiled checker evaluation. Other word proofs use transparent kernel proofs. Full transitive audit follows at115.",
+  "actual_C_scope": "C11 unsigned64 semantics and normalized shift expression modeled; this is not whole C/binary verification",
+  "reproduction": [
+    "cd proofs && lake build CrossWeave"
+  ],
+  "algorithm_changed": false
+}
