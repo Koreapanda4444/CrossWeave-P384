@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "historical": {
+    "status": "passed",
+    "source_commit": "717abbd51ea366f1ab729b5e1395286a8947699e",
+    "original_source_blobs": 201,
+    "immutable_evidence_files": 117,
+    "live_verified_files": 141,
+    "historical_hashes_replaced": false,
+    "normative_sections_preserved": true
+  },
+  "assurance_files": 70,
+  "claims": 20,
+  "public_theorems": 229,
+  "local_markdown_links": 140,
+  "recorded_progress_entries": 25,
+  "original_results_rewritten": false,
+  "scope": "integrity and reference consistency; no new cryptanalytic conclusions"
+}

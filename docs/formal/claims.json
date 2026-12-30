@@ -379,11 +379,12 @@
         "tests/assurance/contracts.c",
         "tests/formal/check_memory.py",
         "research/results/validation/public-memory-assurance.json",
-        "docs/formal/memory_ko.md"
+        "docs/formal/memory_ko.md",
+        "research/results/validation/assurance-ci-run.json"
       ],
       "reproduction": "python tests/formal/check_memory.py --build-root build-memory",
       "limitations": [
-        "local LSan UNAVAILABLE_PTRACE, not counted as pass",
+        "local LSan unavailable underptrace; remote LSan actual backend/negative control and suite passed",
         "finite tests do not prove whole C memory/compiler correctness"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
@@ -452,7 +453,7 @@
       "claim": "public installation and package work across tested platforms",
       "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
       "target_step": 122,
-      "scope": "actual local/CI targets only",
+      "scope": "local GCC14.2/Clang18.1.6 and actual CI Linux x86_64/ARM64, macOS ARM64, Windows x64; Debug/Release",
       "dependencies": [],
       "classification": "TESTED",
       "target_classification": "TESTED",
@@ -464,12 +465,12 @@
         "tests/check_install.py",
         "tests/formal/check_portability.py",
         "research/results/validation/platform-consumer-validation.json",
-        "docs/formal/portability_ko.md"
+        "docs/formal/portability_ko.md",
+        "research/results/validation/assurance-ci-run.json"
       ],
       "reproduction": "python tests/formal/check_portability.py --compiler GCC=/path/to/gcc --compiler Clang=/path/to/clang --build-root build-portability",
       "limitations": [
-        "Windows/macOS/ARM64 actual CI validation pending at this commit",
-        "Clang locally is Zig0.13 bundled18.1.6; platform scope explicit"
+        "tested actual local/CI targets, not all platforms"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
@@ -483,14 +484,21 @@
         "FORM-01",
         "INT-01"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "TESTED",
       "target_classification": "TESTED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "recorded GitHub runner/toolchain environment"
+      ],
+      "method": "seven actual successful assurance jobs at2cff003; no skipped/cancelled job counted",
+      "evidence": [
+        ".github/workflows/assurance.yml",
+        "research/results/validation/assurance-ci-run.json",
+        "docs/formal/ci_ko.md"
+      ],
+      "reproduction": "python tests/formal/ci_native.py; python tests/formal/check_proofs.py",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "historical attack/research campaigns not re-executed; definitions manual only",
+        "CI success is not cryptographic-strength proof"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
@@ -501,14 +509,21 @@
       "target_step": 124,
       "scope": "catalog-bound records, live archives and normative sections",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "TESTED",
       "target_classification": "TESTED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "catalog-bound original source/evidence identities"
+      ],
+      "method": "historical hash/blob checks, current assurance file fingerprints, claim evidence, local links, theorem counts and recorded commit subjects",
+      "evidence": [
+        "tests/formal/check_evidence.py",
+        "research/results/validation/assurance-evidence-index.json",
+        "research/results/validation/assurance-evidence-audit.json",
+        "docs/formal/evidence_ko.md"
+      ],
+      "reproduction": "python tests/formal/check_evidence.py",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "integrity verifies preserved facts, not cryptographic soundness of historical analyses"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

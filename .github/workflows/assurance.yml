@@ -92,6 +92,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
@@ -110,6 +111,7 @@ jobs:
           python tests/formal/check_refinement.py
           python tests/formal/check_proofs.py --output formal-ci.json
           python -m research verify
+          python tests/formal/check_evidence.py
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:

@@ -169,9 +169,16 @@
   },
   {
     "step": 123,
-    "sha": null,
+    "sha": "2cff003d0ed0edb898881e2bf80b5cc4f9b06972",
     "message": "ci: integrate formal correctness and interoperability checks",
     "validation": "New assurance workflow statically validated; portable native harness Release30/30 plus Rust/interop and maximum-only6 cases passed locally; seven remote jobs pending after push; legacy definitions manual only",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 124,
+    "sha": null,
+    "message": "test: audit research evidence and reference consistency",
+    "validation": "Historical201 source blobs,117 immutable evidence and141 live files verified;70 assurance fingerprints,140 local links and20 claim references consistent; actual seven-job CI success recorded",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
