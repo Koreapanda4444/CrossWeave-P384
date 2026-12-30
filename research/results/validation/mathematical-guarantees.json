@@ -1,0 +1,20 @@
+{
+  "classification": "REVIEWED",
+  "machine_checked_public_theorems": 229,
+  "private_helpers": 8,
+  "all_mathematical_claims_classified": true,
+  "conditional_security": [
+    "C-PRIV-CPA",
+    "C-AUTH",
+    "verification-enabled reject-game corollary"
+  ],
+  "unresolved": [
+    "quantitative beta bounds",
+    "fixedR security transfer",
+    "full adaptive game mechanization",
+    "whole C/compiler proof",
+    "external expert review"
+  ],
+  "new_cryptanalytic_experiments": 0,
+  "evidence": "docs/formal/guarantees_ko.md"
+}

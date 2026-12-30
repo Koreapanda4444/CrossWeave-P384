@@ -69,7 +69,7 @@
     "entire adaptive probability game and ghost extraction correspondence"
   ],
   "proved_implementation_connection": "parametric encryption/decryption under real primitives equal normative functional core, all inputs",
-  "verification_enabled_privacy": "requires authenticity/reject-game hop; deferred to114, not claimed here",
+  "verification_enabled_privacy": "conditional reject-game hop established in conditional-authenticity.json; entire adaptive game remains handwritten",
   "unresolved_obligations": [
     "quantitative beta_priv bound for actual reachable histories",
     "transfer from ideal-permutation model to original fixedR",

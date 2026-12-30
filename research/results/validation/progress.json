@@ -113,9 +113,16 @@
   },
   {
     "step": 115,
-    "sha": null,
+    "sha": "ad57f9d26a4d61d01ca1f1fd9cdc20445023f757",
     "message": "test: validate proof dependencies and formal assumptions",
     "validation": "Fresh-cache Lean4.19.0 build; 229 public theorems and 8 transitive private helpers; axiom audit, 3 negative trust controls, 8 permutation + 2 AEAD model KATs",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 116,
+    "sha": null,
+    "message": "docs: consolidate proven and conditional security properties",
+    "validation": "Consolidated 229 public theorem inventory, assumption dependencies, explicit conditional bounds and five unresolved obligations; no fixedR security claim",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

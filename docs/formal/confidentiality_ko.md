@@ -29,7 +29,7 @@ $$
 
 private 호출은 Bad_priv가 발생하기 전에는 fresh이고 그 실제 응답과 phantom U가 일치한다. 초기화·AD와 message의 순서 및 빈 tail 처리는108번 불변식을 따른다. 따라서 첫 Bad 또는 draw 불일치 전까지 두 게임의 private 상태와 실제 관측은 귀납적으로 같다. 그 이후에는 각 게임의 본래 sampler로 계속 실행해 marginal 법칙을 유지한다. 첫 draw 불일치보다 먼저 발생한 separation 실패는 실제 I-Q 이력의 Bad_priv에도 포함되므로 그 확률은 β_priv 이하이다.
 
-이상 게임에서 각 full block의 pad는 fresh U의128bit rate이고, ciphertext=message XOR pad는 전단사 마스킹이다. 부분 블록은 같은 균등 rate의 prefix이므로 역시 균등하다. 임의 길이 byte vector의 XOR 전단사는 xorVector_involutive/xorPermutation으로 검증했다. 마지막 tag는 fresh U에 고정 전단사 Q를 적용한 rate XOR key다. Q(U)는 전체 균등 상태이며 각128bit rate의 완성은2^256개라 tag도 균등하다. 이 유한 fiber의 구체적 기계 검증은114번에서 연결한다. 각 응답의 새 U는 현재까지의 전체 이력과 독립이므로 선택된 plaintext/AD에 의존하지 않는 올바른 IND$ 비교 분포가 된다. key를 고정한 계산에서도 이 마스킹 성질은 성립한다.
+이상 게임에서 각 full block의 pad는 fresh U의128bit rate이고, ciphertext=message XOR pad는 전단사 마스킹이다. 부분 블록은 같은 균등 rate의 prefix이므로 역시 균등하다. 임의 길이 byte vector의 XOR 전단사는 xorVector_involutive/xorPermutation으로 검증했다. 마지막 tag는 fresh U에 고정 전단사 Q를 적용한 rate XOR key다. Q(U)는 전체 균등 상태이며 각128bit rate의 완성은2^256개라 tag도 균등하다. 이 유한 fiber와 실제 tag 함수의 대응은 [인증 보조정리](../../proofs/CrossWeave/Authenticity.lean)로 기계 검증했다. 각 응답의 새 U는 현재까지의 전체 이력과 독립이므로 선택된 plaintext/AD에 의존하지 않는 올바른 IND$ 비교 분포가 된다. key를 고정한 계산에서도 이 마스킹 성질은 성립한다.
 
 두 게임이 달라지는 확률은 β_priv+B(q) 이하이다. 공통 확률공간의 difference lemma를 적용하면 명시한 advantage 경계를 얻는다. 미래의 Good 전체로 현재 분포를 조건화하거나, 관측 뒤에도 key가 균등하다고 가정하지 않았다.
 
