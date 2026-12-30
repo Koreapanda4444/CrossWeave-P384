@@ -426,14 +426,24 @@
       "target_step": 121,
       "scope": "specified source and binaries; external OpenSSL trust boundary",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "REVIEWED",
       "target_classification": "REVIEWED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "public metadata and specified authentication declassification",
+        "OpenSSL comparison/cleanse and platform instruction behavior"
+      ],
+      "method": "source-bound control inventory, negative source controls and selected GCC14.2 x86-64 optimized ELF review",
+      "evidence": [
+        "docs/formal/dataflow.json",
+        "docs/formal/constant-time_ko.md",
+        "tests/formal/check_flow.py",
+        "research/results/validation/constant-time-contract.json"
+      ],
+      "reproduction": "python tests/formal/check_flow.py --build build",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "not whole-program noninterference",
+        "OpenSSL internals and physical side channels unverified",
+        "not all compilers or CPUs"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

@@ -148,9 +148,16 @@
   },
   {
     "step": 120,
-    "sha": null,
+    "sha": "244f81db81608c5c388528b3ea0c614b3f3fa096",
     "message": "test: verify secret data lifecycle and cleanup contracts",
     "validation": "132 lifecycle paths through production wrappers with actual OpenSSL cleanse, zero-before-free observations; Release and Debug ASan/UBSan passed; GCC-O3 cleanup calls retained",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 121,
+    "sha": null,
+    "message": "test: document and verify constant-time implementation contracts",
+    "validation": "Reviewed seven source/header dataflow fingerprints, public control inventory, three rejected negative controls, full16-byte CRYPTO_memcmp and selected GCC-O3 x86-64 instructions; physical leakage unverified",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
