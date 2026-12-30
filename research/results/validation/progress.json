@@ -1,0 +1,9 @@
+[
+  {
+    "step": 101,
+    "sha": null,
+    "message": "docs: establish the fourth-phase research baseline",
+    "validation": "최신원격fe56c88·실제112개 확인; 기준24파일 hash·201원본blob·117증거·141live·규범절 보존 검증",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  }
+]
