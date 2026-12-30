@@ -36,9 +36,16 @@
   },
   {
     "step": 105,
-    "sha": null,
+    "sha": "e2458cf523ba8c4ea42ee7fa334b80d6c6a9233a",
     "message": "test: verify serialization and word operation correctness",
     "validation": "Lean전칭정리11+바이트보조8: LE64/48byte양방향·회전/역회전·mask/mod64·정규화Cshift 일치; 실제공리와native검사 신뢰범위 기록",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 106,
+    "sha": null,
+    "message": "test: prove the functional invertibility of the permutation",
+    "validation": "Lean27개 전칭정리: 순차lane·round·prefix역함수와P12/P16의48byte양방향 항등성; 실제공리감사·기능정확성범위 기록",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

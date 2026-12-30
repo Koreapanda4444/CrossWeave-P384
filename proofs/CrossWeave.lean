@@ -1,2 +1,3 @@
 import CrossWeave.Spec
 import CrossWeave.Words
+import CrossWeave.Permutation

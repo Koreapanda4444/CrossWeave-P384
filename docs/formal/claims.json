@@ -90,14 +90,19 @@
       "dependencies": [
         "SER-02"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "Lean kernel/Std and documented serialization checker trust"
+      ],
+      "method": "constructive reverse-update and reverse-round folds plus word representation lemmas",
+      "evidence": [
+        "proofs/CrossWeave/Permutation.lean",
+        "research/results/validation/permutation-invertibility.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "functional invertibility is not cryptographic security or full actualC verification"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
