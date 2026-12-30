@@ -127,9 +127,16 @@
   },
   {
     "step": 117,
-    "sha": null,
+    "sha": "c3ab896fe783fdb7ba8640a92aa53c88521ac395",
     "message": "feat: add an independent Rust reference implementation",
     "validation": "Independent safe Rust1.85.1 equation implementation; Debug/Release 4 unit tests each, 8 permutation outputs and 146 immutable AEAD records including rejection; 272 constant bytes checked",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 118,
+    "sha": null,
+    "message": "test: verify interoperability across three implementations",
+    "validation": "Three-language matrix: 520 permutation outputs, 484 AEAD cases, 4356 cross decryptions, 1452 tag rejections; C/Rust six real maximum pairs; Python maximum noncompletion explicitly recorded",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

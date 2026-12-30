@@ -278,3 +278,12 @@ if(BUILD_TESTING)
     ${CMAKE_CURRENT_SOURCE_DIR}/tests/test_evidence_layout.py)
   set_tests_properties(evidence_relocation PROPERTIES TIMEOUT 60)
 endif()
+
+# Optional test adapters never become installed library dependencies.
+if(BUILD_TESTING)
+  add_executable(interop_runner tests/formal/interop_runner.c)
+  target_link_libraries(interop_runner PRIVATE crossweave cw_options)
+  if(MSVC)
+    target_compile_definitions(interop_runner PRIVATE _CRT_SECURE_NO_WARNINGS)
+  endif()
+endif()

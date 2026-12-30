@@ -340,14 +340,23 @@
       "target_step": 118,
       "scope": "recorded deterministic cases and boundary sizes",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "TESTED",
       "target_classification": "TESTED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "documented valid lengths and synthetic deterministic fixtures"
+      ],
+      "method": "independent outputs and all9 origin/destination decryption pairs; C/Rust actual maximum tests; malformed/rejection checks",
+      "evidence": [
+        "reference/rust/src/lib.rs",
+        "tests/formal/check_interoperability.py",
+        "docs/formal/interoperability_ko.md",
+        "research/results/validation/three-language-interoperability.json"
+      ],
+      "reproduction": "python tests/formal/check_interoperability.py --c-runner build/interop_runner --rust-runner reference/rust/target/release/crossweave-reference --maximum",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "finite deterministic corpus, not proof of all possible implementation inputs",
+        "Python completed boundary matrix through1025bytes; complete maximum Python run abandoned for recorded resource scope",
+        "no security-strength or side-channel conclusion"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
