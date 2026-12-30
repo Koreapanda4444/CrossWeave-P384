@@ -166,14 +166,20 @@
         "AEAD-01",
         "SER-03"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "MACHINE_CHECKED",
       "target_classification": "MACHINE_CHECKED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "Lean kernel/Std; valid normative lengths and modeled successful storage"
+      ],
+      "method": "bytewise encryption/decryption feedback invariant and list induction, lifted through checked length/tag wrappers",
+      "evidence": [
+        "proofs/CrossWeave/RoundTrip.lean",
+        "research/results/validation/aead-roundtrip-correctness.json"
+      ],
+      "reproduction": "cd proofs && lake build CrossWeave",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "normative functional theorem; actual C live-object/alias/allocation conditions remain separate",
+        "not an authentication/security theorem for modified ciphertexts"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

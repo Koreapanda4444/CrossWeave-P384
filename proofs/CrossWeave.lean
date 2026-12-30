@@ -3,3 +3,4 @@ import CrossWeave.Words
 import CrossWeave.Permutation
 import CrossWeave.Refinement
 import CrossWeave.Transitions
+import CrossWeave.RoundTrip

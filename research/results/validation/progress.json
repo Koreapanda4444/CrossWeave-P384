@@ -64,9 +64,16 @@
   },
   {
     "step": 108,
-    "sha": null,
+    "sha": "f0bb6c10f994bc7e15dee03ddd4249eb63785140",
     "message": "test: formalize AEAD input and transition correctness",
     "validation": "Lean전칭정리19개: 입력소비/append합성·AD항등·full블록수·tail위치·tag16B·자원상한; 실제공리와모델/C범위 구분",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 109,
+    "sha": null,
+    "message": "test: prove authenticated encryption round-trip correctness",
+    "validation": "全有効長ではなく、すべての規範上有効な入力のAEAD round-tripをLeanで検証;9定理・同一ciphertext feedback・C割当条件を明示",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

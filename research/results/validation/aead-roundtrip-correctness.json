@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "classification": "MACHINE_CHECKED",
+  "scope": "all finite byte lists; checked theorem requires key/nonce16bytes and AD/message<=2^24bytes",
+  "theorems": [
+    "byte_xor_twice",
+    "dec_enc_step",
+    "enc_dec_step",
+    "dec_enc_walk",
+    "enc_dec_walk",
+    "decrypt_encrypt_core",
+    "encrypt_checked_success",
+    "decrypt_encrypt_checked",
+    "authenticated_roundtrip"
+  ],
+  "assumption_audit": [
+    "'CrossWeave.byte_xor_twice' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.dec_enc_step' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.enc_dec_step' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.dec_enc_walk' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.enc_dec_walk' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.decrypt_encrypt_core' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.encrypt_checked_success' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.decrypt_encrypt_checked' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.authenticated_roundtrip' depends on axioms: [propext, Quot.sound]"
+  ],
+  "source_sha256": "850b07fce881af9f561e8301a82f0712683dcc7bf90a43d6a83f87c977ad2d1a",
+  "main_theorem": "authenticated_roundtrip",
+  "statement": "encryptChecked(K,N,A,M)=ok(C,T) and validLengths implies decryptChecked(K,N,A,C,T)=ok(M)",
+  "invariant": "each recovered byte is original and ciphertext feedback preserves identical Cursor state; induction across arbitrary list length",
+  "additional_security_assumptions": [],
+  "does_not_require": "permutation invertibility or nonce uniqueness across calls for functional roundtrip",
+  "reproduction": [
+    "cd proofs && lake build CrossWeave"
+  ],
+  "limitations": [
+    "pure normative algorithm, not automatic proof of all C executions",
+    "actual C success also needs valid live buffers, allowed aliasing and successful allocation",
+    "does not establish confidentiality or authenticity against modified inputs"
+  ]
+}
