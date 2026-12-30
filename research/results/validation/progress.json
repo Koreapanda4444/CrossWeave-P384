@@ -176,9 +176,16 @@
   },
   {
     "step": 124,
-    "sha": null,
+    "sha": "d1d4367f92b6dcb5b1e86a90e3fcf1cee8e6460f",
     "message": "test: audit research evidence and reference consistency",
     "validation": "Historical201 source blobs,117 immutable evidence and141 live files verified;70 assurance fingerprints,140 local links and20 claim references consistent; actual seven-job CI success recorded",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 125,
+    "sha": null,
+    "message": "docs: record final verification and unresolved limitations",
+    "validation": "Separate-process evidence review reconciled theorem/KAT/interop/test counts, preserved source fingerprints, seven actual CI successes and leak status; internal review distinguished from absent external expert review",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
