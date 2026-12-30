@@ -369,14 +369,22 @@
       "dependencies": [
         "API-01"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "TESTED",
       "target_classification": "TESTED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "live caller objects with accurate capacities and permitted aliases"
+      ],
+      "method": "full Release and ASan/UBSan CTest plus 704 new packed in-place layout cases",
+      "evidence": [
+        "tests/assurance/contracts.c",
+        "tests/formal/check_memory.py",
+        "research/results/validation/public-memory-assurance.json",
+        "docs/formal/memory_ko.md"
+      ],
+      "reproduction": "python tests/formal/check_memory.py --build-root build-memory",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "local LSan UNAVAILABLE_PTRACE, not counted as pass",
+        "finite tests do not prove whole C memory/compiler correctness"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },

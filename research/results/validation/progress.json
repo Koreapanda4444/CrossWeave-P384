@@ -134,9 +134,16 @@
   },
   {
     "step": 118,
-    "sha": null,
+    "sha": "ca36ca170f17161c94cf04716474045da7020fd9",
     "message": "test: verify interoperability across three implementations",
     "validation": "Three-language matrix: 520 permutation outputs, 484 AEAD cases, 4356 cross decryptions, 1452 tag rejections; C/Rust six real maximum pairs; Python maximum noncompletion explicitly recorded",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 119,
+    "sha": null,
+    "message": "test: strengthen public API and memory safety verification",
+    "validation": "Release29/29 and ASan/UBSan29/29; 704 packed-layout cases with9024 region comparisons; local LSan runtime ptrace failure explicitly separated",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
