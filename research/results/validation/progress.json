@@ -120,9 +120,16 @@
   },
   {
     "step": 116,
-    "sha": null,
+    "sha": "d8a8953211a51a87aaf05503108eb1a72cfc0daa",
     "message": "docs: consolidate proven and conditional security properties",
     "validation": "Consolidated 229 public theorem inventory, assumption dependencies, explicit conditional bounds and five unresolved obligations; no fixedR security claim",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 117,
+    "sha": null,
+    "message": "feat: add an independent Rust reference implementation",
+    "validation": "Independent safe Rust1.85.1 equation implementation; Debug/Release 4 unit tests each, 8 permutation outputs and 146 immutable AEAD records including rejection; 272 constant bytes checked",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]
