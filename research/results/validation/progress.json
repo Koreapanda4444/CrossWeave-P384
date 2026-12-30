@@ -141,9 +141,16 @@
   },
   {
     "step": 119,
-    "sha": null,
+    "sha": "2a7461b4fe2273bfdc943d72c1b80592d042afa7",
     "message": "test: strengthen public API and memory safety verification",
     "validation": "Release29/29 and ASan/UBSan29/29; 704 packed-layout cases with9024 region comparisons; local LSan runtime ptrace failure explicitly separated",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 120,
+    "sha": null,
+    "message": "test: verify secret data lifecycle and cleanup contracts",
+    "validation": "132 lifecycle paths through production wrappers with actual OpenSSL cleanse, zero-before-free observations; Release and Debug ASan/UBSan passed; GCC-O3 cleanup calls retained",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

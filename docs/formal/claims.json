@@ -397,14 +397,25 @@
       "dependencies": [
         "API-02"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "TESTED",
       "target_classification": "TESTED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "documented live inputs and allocator behavior",
+        "OpenSSL cleanse correctness"
+      ],
+      "method": "132 instrumented paths through actual production wrappers and real OpenSSL cleanse; optimized ELF call audit",
+      "evidence": [
+        "tests/assurance/lifecycle.c",
+        "tests/assurance/lifecycle_hooks.h",
+        "tests/formal/check_cleanup.py",
+        "research/results/validation/secret-lifecycle-assurance.json",
+        "docs/formal/cleanup_ko.md"
+      ],
+      "reproduction": "ctest --test-dir build -R '^secret_lifecycle$'; python tests/formal/check_cleanup.py --build build",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "instrumented finite paths, not whole-program memory proof",
+        "OpenSSL cleanse trusted; register/cache/swap/crash-dump copies not verified",
+        "Rust/Python reference erasure not assured"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
