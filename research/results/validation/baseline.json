@@ -1,136 +1,91 @@
 {
+  "schema_version": 1,
+  "experiment_id": "phase2-baseline-reproduction",
+  "manifest_hash": "48f07fb16a42f229602426e3e0a8d56a4b4d3b6f2ca50213ab1291378679ee8e",
+  "manifest": {
+    "input_model": "existing phase1 deterministic tests and smoke manifests",
+    "planned_count": 29,
+    "targets": [
+      "check-differential",
+      "research-smoke",
+      "benchmark-smoke"
+    ],
+    "release_options": [
+      "BUILD_TESTING=ON",
+      "CRYPTO_BUILD_RESEARCH=ON",
+      "CRYPTO_BUILD_BENCHMARKS=ON"
+    ],
+    "sanitizer_options": [
+      "CRYPTO_ENABLE_SANITIZERS=ON",
+      "ASAN_OPTIONS=detect_leaks=0",
+      "UBSAN_OPTIONS=halt_on_error=1"
+    ]
+  },
+  "git_sha": "651f43064812a3d29821683b71ff4004b1396b80",
+  "core_fingerprint": "e0fd759a7c534df06ba42517f04be9a3c67bbaa5ff2e4eb177b17a94734e639d",
+  "tool_fingerprint": "969556c493b2a899de9d20ce3dc02827b4bd8244235a7ee7f8d078568cd7fe2d",
+  "round_start": null,
+  "round_count": null,
+  "input_model": "existing phase1 deterministic tests and smoke manifests",
+  "dataset_id": "phase1-baseline-reexecution",
+  "seed": "0x43574e4f56303926",
+  "planned_count": 29,
+  "completed_count": 29,
+  "query_count": null,
   "status": "complete",
-  "classification": "REVIEWED",
-  "start_sha": "fe56c880a16901ec0fed3b31a1cfe7fe0ffc0278",
-  "remote_main_sha": "fe56c880a16901ec0fed3b31a1cfe7fe0ffc0278",
-  "start_actual_commits": 112,
-  "logical_steps": [
-    101,
-    128
-  ],
-  "planned_changes": 28,
-  "recorded_utc": "2026-12-30T00:56:12.746336+00:00",
-  "files": {
-    "README.md": {
-      "sha256": "c1f61358e1458c48b0da09e6a7b59200688fa24b19825fb5c47ee883c2aa243f",
-      "bytes": 4172
-    },
-    "README.ko.md": {
-      "sha256": "87beff424eadc9b11f1922d4ef0cf4c4626c621c2ee22a9affa8e1036eab08de",
-      "bytes": 4107
-    },
-    "CMakeLists.txt": {
-      "sha256": "be7ee3c13fff6cea440711d3f3a398ca8a20802b5618a737962948af57c1250f",
-      "bytes": 14487
-    },
-    ".github/workflows/ci.yml": {
-      "sha256": "1a622a433eb71a7681bbe1d671a8b42b7214cec90844189cec6a1f4f84868823",
-      "bytes": 6971
-    },
-    "include/crossweave.h": {
-      "sha256": "c5a3a6be76924c1f21ecd7f7ff1a95ebb3095c48fb079126dc3da10349ee017b",
-      "bytes": 1402
-    },
-    "tests/reference.py": {
-      "sha256": "b4cecf37ccb3e1aad53d8c12044265c68f233a69734995dfd34a3d92f0701059",
-      "bytes": 4815
-    },
-    "tests/vectors.json": {
-      "sha256": "e0b02fe475e9fab2b80a60e33be64536e406b65de73087289ffffdeb4b115580",
-      "bytes": 191216
-    },
-    "docs/spec_ko.md": {
-      "sha256": "e1fcec6b0dcfe93551c11af078765edaa9c3f0b5221bb3bb53ceabae366061a1",
-      "bytes": 15530
-    },
-    "docs/api_ko.md": {
-      "sha256": "3de4b978052a84c65727bddc0087d1c9abd20a70b3c9bd7b67c1f44b84a41866",
-      "bytes": 5024
-    },
-    "docs/implementation_ko.md": {
-      "sha256": "c94ef00f4a9a2afd8ef4898c10333d01e9cd3f23be0034d7abce78500d917629",
-      "bytes": 2435
-    },
-    "docs/security_ko.md": {
-      "sha256": "135c05caa3bd61178c9ab5c28007b3c387ee7c0b012a80fd0cf2b4a9588110fd",
-      "bytes": 1452
-    },
-    "docs/validation_ko.md": {
-      "sha256": "4d78481f7e1eaa4e98c6e6289fdd0ad5aa14d19c2793209703da56b22606d6f8",
-      "bytes": 4610
-    },
-    "docs/research-methodology_ko.md": {
-      "sha256": "e50d7149c10a7048e008111c225b510bd4df7ee1f45cc5402fbc001299bc0215",
-      "bytes": 3152
-    },
-    "docs/performance_ko.md": {
-      "sha256": "5ea9e6100155b9761c65cdb29005fdbce9bcce1945a92c4825bad484df0ee0b7",
-      "bytes": 7754
-    },
-    "research/evidence/catalog.json": {
-      "sha256": "ed3e3c7ae2dcf85dd8f5b0421757b3581ab8cd61d0344bb05fa90d051d00fb21",
-      "bytes": 122967
-    },
-    "research/evidence/normative-sections.json": {
-      "sha256": "704d0e4d3af739168e6c3556f01588c87a6a14acbe8dd588d0aea4ee2aa75585",
-      "bytes": 175
-    },
-    "research/evidence/original-source.tar.gz": {
-      "sha256": "5afe18e8b92f50ec58205f6a4f9a6d021739365ec1c50bebf2c01e2a9d259fa9",
-      "bytes": 358416
-    },
-    "src/crossweave_aead.c": {
-      "sha256": "9b5de6fdecd1a69c382091aa6c000f73f70490e4014adb18bbe95680ea603e0e",
-      "bytes": 3628
-    },
-    "src/crossweave_constants.c": {
-      "sha256": "8040daa8a67567dd9262c28fedb7cd27737451ef41f2ca485f79df026209fff6",
-      "bytes": 1254
-    },
-    "src/crossweave_internal.h": {
-      "sha256": "9c59a1f2e753a0d46424ade79703ad1fd4f11f63fe30fd4605172976da9a802e",
-      "bytes": 2304
-    },
-    "src/crossweave_memory.c": {
-      "sha256": "ea194728ab101f260a876f4405a28c0379a009b8e16770c717f2f5438b30be72",
-      "bytes": 164
-    },
-    "src/crossweave_p384.c": {
-      "sha256": "f03d22e70d67acda106046485cdd0768ff91f6031daa799c06fdc195365feb8d",
-      "bytes": 11741
-    },
-    "src/crossweave_util.c": {
-      "sha256": "b834b9efd3a49edf109ebb2baefd7a02667fbfd589ba97471c5f8703dec7b399",
-      "bytes": 137
-    },
-    "src/crossweave_validate.c": {
-      "sha256": "cdb98cec65648661f531ea6e3929a023a50a79e63152073b36b64cf2b43d12b7",
-      "bytes": 1294
-    }
+  "stop_reason": "all required local baseline commands completed",
+  "elapsed_seconds": {
+    "release": 14.51,
+    "sanitizer": 35.91
   },
-  "immutable_evidence": {
-    "status": "passed",
-    "source_commit": "717abbd51ea366f1ab729b5e1395286a8947699e",
-    "original_source_blobs": 201,
-    "immutable_evidence_files": 117,
-    "live_verified_files": 141,
-    "historical_hashes_replaced": false,
-    "normative_sections_preserved": true
-  },
-  "baseline_ci": {
-    "run_id": 50245069559,
-    "conclusion": "success",
-    "url": "https://github.com/Koreapanda4444/CrossWeave-P384/actions/runs/50245069559"
-  },
-  "environment": {
-    "python": "3.12.16",
-    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "peak_memory_bytes": null,
+  "compiler_or_solver_version": {
     "compiler": "cc (Debian 14.2.0-19) 14.2.0",
-    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
-    "cmake": "cmake version 4.5.1"
+    "cmake": "cmake version 4.5.1",
+    "python": "3.12.16",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026"
   },
-  "existing_history_preserved": true,
-  "baseline_tests": "not yet rerun: step102",
-  "algorithm_version": "normativeP384/P12/P16 and originalAEAD; adopted fixed-round production source unchanged",
-  "research_scope": "functional correctness, explicit conditional security proofs, formalization, interoperability, defensive implementation assurance; historical analysis only preserved"
+  "options": {
+    "input_model": "existing phase1 deterministic tests and smoke manifests",
+    "planned_count": 29,
+    "targets": [
+      "check-differential",
+      "research-smoke",
+      "benchmark-smoke"
+    ],
+    "release_options": [
+      "BUILD_TESTING=ON",
+      "CRYPTO_BUILD_RESEARCH=ON",
+      "CRYPTO_BUILD_BENCHMARKS=ON"
+    ],
+    "sanitizer_options": [
+      "CRYPTO_ENABLE_SANITIZERS=ON",
+      "ASAN_OPTIONS=detect_leaks=0",
+      "UBSAN_OPTIONS=halt_on_error=1"
+    ]
+  },
+  "counts_or_witness": {
+    "release_ctest": 29,
+    "asan_ubsan_ctest": 29,
+    "permutation_checks": 13472,
+    "aead_cases": 400,
+    "research_smoke_status": "complete",
+    "benchmark_correctness_smoke": 5,
+    "initial_default_lsan": "failed: LeakSanitizer does not work under ptrace",
+    "normative_spec_and_header_unchanged": true
+  },
+  "statistical_family": null,
+  "log_p": null,
+  "logs_sha256": {
+    "release": "0aa286c8069deb24ca5312e18c0584a5ccd11897607b817c8196fcaf8d3b6162",
+    "sanitizer": "c0322778d24eb88e1863b22f0c450c68eb562aea3524f49d1ebce498f4b1a041",
+    "initial_lsan": "3178ca8d3354194826b3b950d7a5f1e4782868d99b6057aa9a217e3586dc9e00",
+    "extra": "fc8c4a495f6c82df9f11eb99f11a40dd477f5231af70a1fcb3a74b019bbc9da8"
+  },
+  "limitations": [
+    "Linux GCC local execution only; no new macOS/Windows/Clang result claimed",
+    "Local LeakSanitizer unavailable under ptrace; ASan and UBSan rerun with detect_leaks=0; CI keeps default leak detection",
+    "No new full research or full performance campaign",
+    "Peak memory not measured for baseline CTest process tree"
+  ]
 }

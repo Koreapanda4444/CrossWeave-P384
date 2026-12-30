@@ -12,7 +12,7 @@
 | 길이·포인터·용량·중첩 | src/crossweave_validate.c | argument_contracts, boundaries |
 | 소거·할당·실패 출력 | src/crossweave_util.c, src/crossweave_memory.c, src/crossweave_aead.c | allocation_failures, encryption/decryption API |
 
-`research/evidence/catalog.json`의 원본 경로→현 위치 대응, Git blob·SHA256·size, 원래 소스 archive와 규범 절을 실제 검사했다. 결과 수와 기준 파일 해시는 [baseline.json](../../research/results/validation/baseline.json)에 있다. 기존 생산 코어·C/Python KAT·기존 연구 결과의 바이트는 바뀌지 않았다. 과거 단계별 인계는 삭제된 활성 경로를 새로 만들지 않고 검증된 source archive의 역사적 자료로 식별한다.
+`research/evidence/catalog.json`의 원본 경로→현 위치 대응, Git blob·SHA256·size, 원래 소스 archive와 규범 절을 실제 검사했다. 결과 수와 기준 파일 해시는 [fourth-phase-baseline.json](../../research/results/validation/fourth-phase-baseline.json)에 있다. 기존 생산 코어·C/Python KAT·기존 연구 결과의 바이트는 바뀌지 않았다. 과거 단계별 인계는 삭제된 활성 경로를 새로 만들지 않고 검증된 source archive의 역사적 자료로 식별한다.
 
 기존 CI 실행50245069559는 성공이다. 이는 시작 SHA의 원격 결과이며 이번 로컬 재검증은102번에서 별도 기록한다. 기존44/44 기록을 새 실행으로 표현하지 않는다. 도구 버전은 실행 환경에 기록하고 새 형식 증명·Rust는 기본 라이브러리 의존성으로 넣지 않는다.
 

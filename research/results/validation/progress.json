@@ -1,9 +1,16 @@
 [
   {
     "step": 101,
-    "sha": null,
+    "sha": "676a3d7f4bc875573971769cc00edcb1ab7a0b4f",
     "message": "docs: establish the fourth-phase research baseline",
     "validation": "최신원격fe56c88·실제112개 확인; 기준24파일 hash·201원본blob·117증거·141live·규범절 보존 검증",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 101,
+    "sha": null,
+    "message": "fix: preserve the historical baseline when recording new validation",
+    "validation": "새기준선 파일명 충돌을 원본바이트 복원+고유명으로 수정; 초기Release/Debug27/28 실패 보존,117개 원본증거 재검증",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

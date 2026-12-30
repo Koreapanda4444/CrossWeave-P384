@@ -1,0 +1,16 @@
+{
+  "status": "corrected",
+  "issue": "new baseline record name collided with preserved historical baseline.json in commit676a3d7",
+  "original_restored_from": "fe56c880a16901ec0fed3b31a1cfe7fe0ffc0278",
+  "restored_sha256": "b398ee2778e584245c7ba0281a9f40b46b5c229c42e0568685fe03f018060d1d",
+  "new_record": "fourth-phase-baseline.json",
+  "algorithm_or_vectors_changed": false,
+  "initial_fresh_tests": {
+    "Release": "27/28 passed; evidence_relocation rejected changed historical record",
+    "Debug": "27/28 passed; same rejection"
+  },
+  "initial_logs": {
+    "initial-failure-release.log": "21932e4128e826726fe63c4664d1248658a79e77f04450d1a10b008049d40a5e",
+    "initial-failure-debug.log": "b7932d4de8c66ec51c08732bb7d248f21b269fec0837e11a18ff2a2336d4c96e"
+  }
+}
