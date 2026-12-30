@@ -15,9 +15,16 @@
   },
   {
     "step": 102,
-    "sha": null,
+    "sha": "fae08c0022baf4a0ec2bc6f072a371cbfb1b46de",
     "message": "test: reproduce the public implementation baseline",
     "validation": "새Git없는소스 GCCRelease28/28·Debug28/28; KAT·독립13,472/400대조·최대입력·설치이동·Python없는library 통과",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 103,
+    "sha": null,
+    "message": "docs: define formal claims and proof obligations",
+    "validation": "20개 주장 ID·대상/범위/목표분류·전제·의존 DAG 정의; 중복/순환 없음, 아직증명되지않은 목표를NOT_EVALUATED로 구분",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

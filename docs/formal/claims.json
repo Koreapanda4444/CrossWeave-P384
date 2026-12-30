@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "classifications": [
+    "PROVED",
+    "MACHINE_CHECKED",
+    "CONDITIONAL",
+    "TESTED",
+    "REVIEWED",
+    "OPEN",
+    "NOT_EVALUATED"
+  ],
+  "claims": [
+    {
+      "id": "SER-01",
+      "claim": "LE64 encode/decode are mutual inverses on8bytes and64bits",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 105,
+      "scope": "all words and all8-byte inputs",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "SER-02",
+      "claim": "rotate left/right and fixed-width word semantics",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 105,
+      "scope": "all64-bit words; rotation reduced modulo64",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "SER-03",
+      "claim": "six-lane state representation preserves48bytes",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 105,
+      "scope": "all48-byte states",
+      "dependencies": [
+        "SER-01"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "PER-01",
+      "claim": "lane shears, round and P12/P16 are bidirectional inverses",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 106,
+      "scope": "functional normative model",
+      "dependencies": [
+        "SER-02"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "REF-01",
+      "claim": "adopted fixed-round arithmetic refines normative rounds",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 107,
+      "scope": "actual supported C arithmetic syntax and16 public round cases",
+      "dependencies": [
+        "SER-02"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "AEAD-01",
+      "claim": "AD/message processing consumes each byte once, terminates and always pads one final tail",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 108,
+      "scope": "all finite valid lengths;16byte framing",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "AEAD-02",
+      "claim": "valid ciphertext/tag decrypt to their originating plaintext",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 109,
+      "scope": "all valid key/nonce/AD/plaintext with successful storage",
+      "dependencies": [
+        "AEAD-01",
+        "SER-03"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "API-01",
+      "claim": "invalid input/allocation/authentication failures preserve caller outputs",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 110,
+      "scope": "modeled transaction and actual C contracts",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "API-02",
+      "claim": "plaintext output commit is reachable only after full tag success",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 110,
+      "scope": "modeled transaction; actual C bridge separately tested",
+      "dependencies": [
+        "API-01"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "MACHINE_CHECKED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "SEC-PRIV",
+      "claim": "conditional confidentiality with explicit model assumptions and unresolved obligations",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 113,
+      "scope": "single-user nonce-respecting game; original fixed algorithm distinguished",
+      "dependencies": [
+        "PER-01"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "CONDITIONAL",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "SEC-AUTH",
+      "claim": "conditional authenticity with explicit adaptive verification history",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 114,
+      "scope": "single-user game; replay exclusion and full tags",
+      "dependencies": [
+        "PER-01"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "CONDITIONAL",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "FORM-01",
+      "claim": "formal theorems have audited assumptions and reproducible kernel checks",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 115,
+      "scope": "pinned Lean toolchain and transitive imported code",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "TESTED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "INT-01",
+      "claim": "independent C/Python/Rust implementations agree",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 118,
+      "scope": "recorded deterministic cases and boundary sizes",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "TESTED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "MEM-01",
+      "claim": "public API, overlap and memory-safety contracts pass assurance tests",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 119,
+      "scope": "supported live caller objects; sanitizer limitations explicit",
+      "dependencies": [
+        "API-01"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "TESTED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "CLEAN-01",
+      "claim": "temporary secrets follow cleanup-before-free and authentication-before-release",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 120,
+      "scope": "C execution paths and selected compiled targets",
+      "dependencies": [
+        "API-02"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "TESTED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "CT-01",
+      "claim": "public/secret dataflow follows documented constant-time implementation rules",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 121,
+      "scope": "specified source and binaries; external OpenSSL trust boundary",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "REVIEWED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "PORT-01",
+      "claim": "public installation and package work across tested platforms",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 122,
+      "scope": "actual local/CI targets only",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "TESTED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "CI-01",
+      "claim": "formal and interoperability checks run without changing public dependencies",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 123,
+      "scope": "clean checkout with optional proof/reference tools",
+      "dependencies": [
+        "FORM-01",
+        "INT-01"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "TESTED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "EVID-01",
+      "claim": "historical bytes and claimed evidence remain consistent",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 124,
+      "scope": "catalog-bound records, live archives and normative sections",
+      "dependencies": [],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "TESTED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    },
+    {
+      "id": "REPORT-01",
+      "claim": "bilingual reports correctly connect claims, results and limitations",
+      "algorithm": "CrossWeave-P384 normative P12/P16 and AEAD",
+      "target_step": 126,
+      "scope": "completed records and exact assumptions",
+      "dependencies": [
+        "SEC-PRIV",
+        "SEC-AUTH",
+        "FORM-01",
+        "INT-01",
+        "EVID-01"
+      ],
+      "classification": "NOT_EVALUATED",
+      "target_classification": "REVIEWED",
+      "assumptions": [],
+      "method": "defined obligation; proof or verification will be recorded at target step",
+      "evidence": [],
+      "reproduction": null,
+      "limitations": [
+        "status is not a completed proof; target classification is aspirational"
+      ],
+      "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
+    }
+  ]
+}
