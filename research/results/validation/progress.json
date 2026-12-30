@@ -106,9 +106,16 @@
   },
   {
     "step": 114,
-    "sha": null,
+    "sha": "f28e6ee2cc364ca5a543a0a10713837401de47c1",
     "message": "docs: establish conditional authenticity guarantees",
     "validation": "Lean: 14 tag-fiber/projection/verification-support lemmas; audited axioms; conditional authenticity and verification-enabled privacy with explicit unresolved beta",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 115,
+    "sha": null,
+    "message": "test: validate proof dependencies and formal assumptions",
+    "validation": "Fresh-cache Lean4.19.0 build; 229 public theorems and 8 transitive private helpers; axiom audit, 3 negative trust controls, 8 permutation + 2 AEAD model KATs",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

@@ -314,14 +314,22 @@
       "target_step": 115,
       "scope": "pinned Lean toolchain and transitive imported code",
       "dependencies": [],
-      "classification": "NOT_EVALUATED",
+      "classification": "TESTED",
       "target_classification": "TESTED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "Lean4.19.0 kernel/Std and audited propext,Classical.choice,Quot.sound,Lean.ofReduceBool"
+      ],
+      "method": "fresh-cache full build, theorem-level transitive #print axioms, enforced trust set and negative controls",
+      "evidence": [
+        "tests/formal/check_proofs.py",
+        "docs/formal/assumptions_ko.md",
+        "research/results/validation/formal-assumption-audit.json"
+      ],
+      "reproduction": "python tests/formal/check_proofs.py",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "native boolean checker trust explicitly retained",
+        "handwritten adaptive security game not fully mechanized",
+        "restricted C bridge and compiler/heap correctness outside proof"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     },
