@@ -1,0 +1,42 @@
+{
+  "status": "complete",
+  "classification": "MACHINE_CHECKED shared-permutation identities; REVIEWED formal game definitions",
+  "theorems": [
+    "prefix_suffix_lanes",
+    "actual_shared_permutation",
+    "inverse_suffix_forward",
+    "suffix_inverse_forward",
+    "coupled_inverse_order",
+    "real_p16_matches"
+  ],
+  "assumption_audit": [
+    "'CrossWeave.Security.prefix_suffix_lanes' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.Security.actual_shared_permutation' depends on axioms: [propext, Quot.sound]",
+    "'CrossWeave.Security.inverse_suffix_forward' depends on axioms: [propext,",
+    " Classical.choice,",
+    " Lean.ofReduceBool,",
+    " Quot.sound]",
+    "'CrossWeave.Security.suffix_inverse_forward' depends on axioms: [propext,",
+    " Classical.choice,",
+    " Lean.ofReduceBool,",
+    " Quot.sound]",
+    "'CrossWeave.Security.coupled_inverse_order' depends on axioms: [propext]",
+    "'CrossWeave.Security.real_p16_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  ],
+  "source_sha256": "43b40c03e2a9c39ae8d860254e0b1273a5f4ad435fcdad643ae5bb186dfe7da5",
+  "models": {
+    "R": "actual fixedP12 andQ=rounds12..15; P16=Q(P12)",
+    "I-Q": "one uniformly sampled384bit P, fixed actualQ; P16=Q(P)",
+    "I-PQ": "independent uniformP/Q sampled once; P16 still sharesP"
+  },
+  "single_user": true,
+  "privacy": "IND$ nonce-respecting chosen-plaintext target, paired equal-length LR corollary; verification-enabled target with exclusion of all encryption-origin tuples must be stated separately",
+  "authenticity": "probability of accepted full tuple absent from previous encryption responses; repeated failed verification permitted",
+  "budget": "Q=qP+2(qE+qV)+sigma; sigma counts AD/messageP12 including mandatorytails",
+  "canonical_replay": "same nonce/ad/ciphertext target keeps same expected tag; only exact full encryption-origin tuple excluded from forgery",
+  "limitations": [
+    "definitions and functional identities do not yet establish a security theorem",
+    "uniform idealP assumption is not proven for actualR",
+    "critical ghost-history separation probability is not yet bounded"
+  ]
+}

@@ -78,9 +78,16 @@
   },
   {
     "step": 110,
-    "sha": null,
+    "sha": "12c0e7e655611cd822e72bce194ffdf18a888d03",
     "message": "test: verify authenticated output and failure contracts",
     "validation": "15 Lean transaction theorems: error priority, failure atomicity, authenticated release and preserved suffix;6/6 C contract tests passed",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 111,
+    "sha": null,
+    "message": "docs: formalize security definitions and assumptions",
+    "validation": "Defined single-user privacy/authenticity games, replay/nonce/budget assumptions;6 Lean identities preserve P16=Q(P12) and inverse ordering",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

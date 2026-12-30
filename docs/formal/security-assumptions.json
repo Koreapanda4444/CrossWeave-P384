@@ -1,0 +1,54 @@
+{
+  "assumptions": [
+    {
+      "id": "K-UNIFORM",
+      "meaning": "uniform128bit key independent of adversary and sampled primitive",
+      "status": "caller/model assumption"
+    },
+    {
+      "id": "N-UNIQUE",
+      "meaning": "all encryption nonces distinct per key; verification nonce reuse allowed",
+      "status": "game restriction"
+    },
+    {
+      "id": "LENGTH",
+      "meaning": "well-formed key/nonce/tag16bytes; AD/message<=2^24; LR alternatives same length",
+      "status": "valid-call condition"
+    },
+    {
+      "id": "P-IDEAL",
+      "meaning": "one uniformly selected384bit permutation with consistent forward/inverse table",
+      "status": "ideal-model definition, not actualR guarantee"
+    },
+    {
+      "id": "Q-COUPLED",
+      "meaning": "P16=Q(P12), inverse=P12^-1(Q^-1); actualQ or independently sampledQ is fixed within game",
+      "status": "functional identity/model definition"
+    },
+    {
+      "id": "GHOST-CANONICAL",
+      "meaning": "proof owner/phase/offset IDs correspond to actual semantic query prefixes/targets and cannot be relabeled to hide collisions",
+      "status": "simulation obligation"
+    },
+    {
+      "id": "SEP-PRIV",
+      "meaning": "unexpected reuse/exposure of private privacy-critical P-table edges is a named Bad event; its probability must be bounded separately",
+      "status": "required unproved quantitative obligation"
+    },
+    {
+      "id": "SEP-AUTH",
+      "meaning": "critical finalization edge separation; intentional prefix/identical-target replay is memoized, not a fresh independent tag",
+      "status": "required simulation/quantitative obligation"
+    },
+    {
+      "id": "OBSERVATIONS",
+      "meaning": "only outputs/status/allowed public permutation responses are observed; timing/physical leakage excluded from this game",
+      "status": "explicit observation boundary"
+    },
+    {
+      "id": "BOUNDS",
+      "meaning": "finite transcript budgets qE,qV,qP,qQ,sigma are fixed/upper bounded before the game",
+      "status": "resource hypothesis"
+    }
+  ]
+}
