@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "classification": "TESTED",
+  "toolchain": "Lean4.19.0",
+  "source_parent_sha": "a764d1f213c9c6bdb1a5d548e202b4f7e6c6a061",
+  "model": "actual64-bit/384-bit pure normative P12/P16 and AEAD; explicit input lengths/errors",
+  "permutation_kats": 8,
+  "aead_kats": 2,
+  "output": "Lean normative model:8 permutation KATs and2 AEAD KATs passed",
+  "elapsed_seconds": 0.2630488190043252,
+  "sources": {
+    "proofs/CrossWeave.lean": "7eb5980cd624d8aa992eefcd48b82bcb5ffe9d89f0644621eaf688fd1c9af8da",
+    "proofs/lakefile.toml": "a0834b87e44ab31c4d5bc006ed4a8795b92588011f96b5d7a741a2eb69f24aeb",
+    "proofs/lake-manifest.json": "8b60d2529be5d08119254c17cb9139367b5f9d27e674a1db784ffbd2cfa740ad",
+    "proofs/SpecCheck.lean": "b31829c9ee8eaf43e3954fd071d9d666bd8b3e71e0e8c0718fcfe03a1d392005",
+    "proofs/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "proofs/CrossWeave/Spec.lean": "18aa85ceb3dd5181bf6fb5d0e90e1c2afb9ba6b2ee157a91b03ba93417e14470"
+  },
+  "commands": [
+    "cd proofs && lake build",
+    "cd proofs && lake exe spec-check"
+  ],
+  "proof_claims_completed": 0,
+  "limitations": [
+    "executable definition/KAT evidence, not yet a universal theorem",
+    "no C pointer/allocation/cleanse or binary model",
+    "natural-round helper is total outside normative0..15 using explicit zero fallback; public model calls only12/16"
+  ]
+}

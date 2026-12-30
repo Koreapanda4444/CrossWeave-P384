@@ -22,9 +22,16 @@
   },
   {
     "step": 103,
-    "sha": null,
+    "sha": "a764d1f213c9c6bdb1a5d548e202b4f7e6c6a061",
     "message": "docs: define formal claims and proof obligations",
     "validation": "20개 주장 ID·대상/범위/목표분류·전제·의존 DAG 정의; 중복/순환 없음, 아직증명되지않은 목표를NOT_EVALUATED로 구분",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 104,
+    "sha": null,
+    "message": "feat: formalize the normative CrossWeave specification",
+    "validation": "Lean4.19.0/Std의 실제64bit·384bit 순열/AEAD 함수명세 빌드; 기존순열KAT8·AEAD2 일치; 포인터/할당/소거의 모델외부경계 명시",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

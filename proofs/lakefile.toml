@@ -1,0 +1,10 @@
+name = "crossweave_proofs"
+version = "0.1.0"
+defaultTargets = ["CrossWeave", "spec-check"]
+
+[[lean_lib]]
+name = "CrossWeave"
+
+[[lean_exe]]
+name = "spec-check"
+root = "SpecCheck"
