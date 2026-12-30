@@ -4,7 +4,7 @@
 
 [보안 모델](security-model_ko.md)의 단일 사용자 게임을 사용한다. 정상 암호화에서 받은 정확한 `(nonce, AD, ciphertext, tag)`의 재전송은 위조가 아니다. 검증은 같은 nonce나 ciphertext의 반복을 허용한다. 라이브러리 자체에는 replay 상태가 없다. 태그 전체128bit를 비교하며, 실패 시 평문을 반환하지 않는 규범 함수를 대상으로 한다.
 
-N=2^384, T=2^128이고 P는 공개 고정 전단사 Q와 독립인 균등 무작위 순열이다. P16은 Q∘P다. q는 init/final을 포함한 기본 P 호출 총 상한이다. V는 최종 제출까지 포함한 모든 검증 시도 수다. 최종 제출을 별도로 세는 게임이라면 V=qV+1로 바꿔야 한다. B(q)=q(q−1)/(2N)이다.
+N=2^384, T=2^128이고 P는 공개 고정 전단사 Q와 독립인 균등 무작위 순열이다. P16은 Q∘P다. q는 init/final을 포함한 기본 P 호출 총 상한이다. V는 최종 제출까지 포함한 모든 검증 시도 수다. 최종 제출을 별도로 세는 게임이라면 V=qV+1로 바꾸고 q에도 그 최종 검증의 init/data/final P 호출을 포함해야 한다. B(q)=q(q−1)/(2N)이다.
 
 기밀성 문서와 달리 **인증 critical edge는 최종 tag를 만드는 P edge**다. owner는 canonical `(nonce, AD, ciphertext)`이고 phase=final, offset=0이다. 같은 target에 대한 반복 검증은 같은 edge/tag를 재사용한다. AD와 ciphertext의 공통 prefix 재계산, 초기화의 정상 재사용 자체를 bad로 세지 않는다.
 

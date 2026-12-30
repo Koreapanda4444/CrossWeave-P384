@@ -540,14 +540,22 @@
         "INT-01",
         "EVID-01"
       ],
-      "classification": "NOT_EVALUATED",
+      "classification": "REVIEWED",
       "target_classification": "REVIEWED",
-      "assumptions": [],
-      "method": "defined obligation; proof or verification will be recorded at target step",
-      "evidence": [],
-      "reproduction": null,
+      "assumptions": [
+        "recorded proof/model scope and actual validation environments"
+      ],
+      "method": "standalone bilingual17-section synthesis with explicit source links and automated numeric/source consistency review",
+      "evidence": [
+        "docs/reports/CrossWeave-P384_Research_Report.en.md",
+        "docs/reports/CrossWeave-P384_Research_Report.ko.md",
+        "research/results/validation/bilingual-report-review.json"
+      ],
+      "reproduction": "python tests/formal/check_final_review.py; python tests/formal/check_evidence.py",
       "limitations": [
-        "status is not a completed proof; target classification is aspirational"
+        "no external expert review or peer-reviewed publication",
+        "academic novelty not established",
+        "actual fixedR security and useful quantitative beta unresolved"
       ],
       "existing_result": "existing C/Python tests and historical analyses remain separate; none re-counted as new formal proofs"
     }

@@ -183,9 +183,16 @@
   },
   {
     "step": 125,
-    "sha": null,
+    "sha": "0a9e908f2d3ed2997b8543f702b4cb37bcd34de8",
     "message": "docs: record final verification and unresolved limitations",
     "validation": "Separate-process evidence review reconciled theorem/KAT/interop/test counts, preserved source fingerprints, seven actual CI successes and leak status; internal review distinguished from absent external expert review",
+    "self_sha": "commit introducing this row; resolved in next commit or git log"
+  },
+  {
+    "step": 126,
+    "sha": null,
+    "message": "docs: publish the consolidated CrossWeave research report",
+    "validation": "Standalone Korean and English17-section technical reports; numeric tokens and source/claim links checked; real CI evidence and historical performance separated; unresolved beta/fixedR/expert-review limits explicit",
     "self_sha": "commit introducing this row; resolved in next commit or git log"
   }
 ]

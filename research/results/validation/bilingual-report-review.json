@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "languages": [
+    "English",
+    "Korean"
+  ],
+  "sections_each": 17,
+  "claims": [
+    "functional229 public theorems",
+    "conditional ideal-model security",
+    "actual validation with limits"
+  ],
+  "numeric_tokens_cross_checked": true,
+  "full_round_security_claimed": false,
+  "academic_novelty_established": false,
+  "peer_review": "not performed",
+  "PDF": "not generated; Markdown authoritative"
+}
